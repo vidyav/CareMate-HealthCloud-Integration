@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify Stairs</description>
+        <isActive>true</isActive>
+        <name>Specify Stairs</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify Stairs</questionText>
+        <responseValues>Railing
+Single stair case
+2 stair cases with landing
+Straight stair case
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_SpecifyStairs</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify Stairs</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

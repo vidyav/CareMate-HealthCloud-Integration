@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DocumentTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <documentGenerationMechanism>ServerSide</documentGenerationMechanism>
+    <fileExtension>docx</fileExtension>
+    <hasBatchableSection>false</hasBatchableSection>
+    <isActive>false</isActive>
+    <isSectionProcessed>false</isSectionProcessed>
+    <name>sampleAccountStatementTemplate</name>
+    <namespace>acc_statement_docgen</namespace>
+    <shouldDisplayUnmappedToken>false</shouldDisplayUnmappedToken>
+    <shouldExtractEmbeddedTmplToken>false</shouldExtractEmbeddedTmplToken>
+    <status>Draft</status>
+    <tokenMappingMethodType>OmniDataTransform</tokenMappingMethodType>
+    <tokenMappingType>JSON</tokenMappingType>
+    <type>MicrosoftWord</type>
+    <uniqueName>sampleAccountStatementTemplate_1</uniqueName>
+    <usageType>Account_Statement</usageType>
+    <versionNumber>1</versionNumber>
+</DocumentTemplate>

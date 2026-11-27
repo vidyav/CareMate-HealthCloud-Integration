@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Other Skin integrity</description>
+        <isActive>true</isActive>
+        <name>Other Skin integrity</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other Skin integrity</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_OtherSkinintegrity</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Other Skin integrity</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

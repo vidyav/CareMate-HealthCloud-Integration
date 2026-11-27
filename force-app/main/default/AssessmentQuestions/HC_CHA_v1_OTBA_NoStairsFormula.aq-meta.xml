@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>No Stairs Formula</description>
+        <isActive>true</isActive>
+        <name>No Stairs Formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>No Stairs Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_NoStairsFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>No Stairs Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

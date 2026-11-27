@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Articular Observations</description>
+        <isActive>true</isActive>
+        <name>Articular Observations</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Articular Observations</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>EditBlock</dataType>
+    <developerName>HC_CHA_v1_OTBA_ArticularObservations</developerName>
+    <name>Articular Observations</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

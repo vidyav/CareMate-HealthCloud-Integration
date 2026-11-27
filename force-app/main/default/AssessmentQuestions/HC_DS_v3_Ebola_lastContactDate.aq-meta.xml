@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the date of last contact with the hospital.</helpText>
+        <isActive>true</isActive>
+        <name>lastContactDate</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Date of last contact with hospital</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Ebola_lastContactDate</developerName>
+    <name>lastContactDate</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RevenueManagementSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <enableAdvCreateOrdersFromQuote>true</enableAdvCreateOrdersFromQuote>
+    <enableAdvancedDetailLinePricing>false</enableAdvancedDetailLinePricing>
+    <enableAsIsRenewals>false</enableAsIsRenewals>
+    <enableAsynchronousQuoteOpportunitySync>false</enableAsynchronousQuoteOpportunitySync>
+    <enableAutoAddDerivedAsset>false</enableAutoAddDerivedAsset>
+    <enableConfigurePriceScale>false</enableConfigurePriceScale>
+    <enableCoreCPQ>true</enableCoreCPQ>
+    <enableDeltaPricing>false</enableDeltaPricing>
+    <enableFullEscalationHydration>false</enableFullEscalationHydration>
+    <enableGroupRampMultiSchedulePref>false</enableGroupRampMultiSchedulePref>
+    <enableGroupRampPref>false</enableGroupRampPref>
+    <enableRampDeal>false</enableRampDeal>
+    <enableRevInstPricingDefaultPref>false</enableRevInstPricingDefaultPref>
+    <enableRevUnifiedSetup>false</enableRevUnifiedSetup>
+    <enableRevenueAdjustment>false</enableRevenueAdjustment>
+    <enableSalesPriceAmendments>false</enableSalesPriceAmendments>
+    <enableSkipRenewalOptionalChildren>false</enableSkipRenewalOptionalChildren>
+    <enableTransactionCloning>false</enableTransactionCloning>
+    <enableTransactionProcessor>false</enableTransactionProcessor>
+    <groupsEnabled>false</groupsEnabled>
+    <hidePriceRefreshNtfcn>false</hidePriceRefreshNtfcn>
+    <rampUpliftType>false</rampUpliftType>
+    <relaxUniqueCipValidation>false</relaxUniqueCipValidation>
+    <skipOrgSttPricing>false</skipOrgSttPricing>
+</RevenueManagementSettings>

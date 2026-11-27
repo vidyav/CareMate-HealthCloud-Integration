@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>HomeHealth_PSG</label>
+    <permissionSets>force__AnalyticsStoreUser</permissionSets>
+    <permissionSets>force__ContextServiceAdminPsl</permissionSets>
+    <permissionSets>force__ContextServiceRuntimePsl</permissionSets>
+    <permissionSets>force__DocGenDesigner</permissionSets>
+    <permissionSets>force__DocGenRuntime</permissionSets>
+    <permissionSets>force__DocGenUser</permissionSets>
+    <permissionSets>force__ManageHomeHealthPsl</permissionSets>
+    <permissionSets>force__PricingAndBillingPSL</permissionSets>
+    <permissionSets>force__RevLifecycleManagementPlaceOrderApi</permissionSets>
+    <permissionSets>force__RevenueLifecycleManagementBillingAdmin</permissionSets>
+    <permissionSets>force__RevenueLifecycleManagementBillingCreateInvoiceFromBillingScheduleApi</permissionSets>
+    <permissionSets>force__RevenueLifecycleManagementBillingCustomerService</permissionSets>
+    <permissionSets>force__RevenueLifecycleManagementBillingOperations</permissionSets>
+    <permissionSets>force__RevenueLifecycleManagementCreateBillingScheduleFromBillingTransactionApi</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

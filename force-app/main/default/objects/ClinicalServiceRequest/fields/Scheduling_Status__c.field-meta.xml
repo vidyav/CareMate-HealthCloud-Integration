@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scheduling_Status__c</fullName>
+    <label>Scheduling Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AWAITING_SCHEDULING</fullName>
+                <default>false</default>
+                <label>Awaiting Scheduling</label>
+            </value>
+            <value>
+                <fullName>PATIENT_NOTIFIED</fullName>
+                <default>false</default>
+                <label>Patient Notified</label>
+            </value>
+            <value>
+                <fullName>BOOKING_IN_PROGRESS</fullName>
+                <default>false</default>
+                <label>Booking In Progress</label>
+            </value>
+            <value>
+                <fullName>BOOKED</fullName>
+                <default>false</default>
+                <label>Booked</label>
+            </value>
+            <value>
+                <fullName>SNOOZED</fullName>
+                <default>false</default>
+                <label>Snoozed</label>
+            </value>
+            <value>
+                <fullName>DECLINED</fullName>
+                <default>false</default>
+                <label>Declined</label>
+            </value>
+            <value>
+                <fullName>NEEDS_STAFF</fullName>
+                <default>false</default>
+                <label>Needs Staff</label>
+            </value>
+            <value>
+                <fullName>REOPENED</fullName>
+                <default>false</default>
+                <label>Reopened</label>
+            </value>
+            <value>
+                <fullName>COMPLETED</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>CANCELLED</fullName>
+                <default>false</default>
+                <label>Cancelled</label>
+            </value>
+            <value>
+                <fullName>ON_HOLD</fullName>
+                <default>false</default>
+                <label>On Hold</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

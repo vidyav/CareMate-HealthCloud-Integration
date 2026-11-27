@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Augmentative And Alternative Communication</description>
+        <isActive>true</isActive>
+        <name>Augmentative And Alternative Communication</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Augmentative And Alternative Communication</questionText>
+        <responseValues>Current User
+Non-Current User
+High-Tech
+Low-Tech</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_AugmentativeAndAlternativeCommunication</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Augmentative And Alternative Communication</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

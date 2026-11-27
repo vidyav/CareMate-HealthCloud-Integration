@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Clinician Cell number</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>What is the cell phone number of the clinician?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Cmm_Clinician_Cell_number</developerName>
+    <name>Clinician Cell number</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

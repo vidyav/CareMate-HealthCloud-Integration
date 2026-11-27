@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Cough</description>
+        <isActive>true</isActive>
+        <name>Cough</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Cough</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_Cough</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Cough</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

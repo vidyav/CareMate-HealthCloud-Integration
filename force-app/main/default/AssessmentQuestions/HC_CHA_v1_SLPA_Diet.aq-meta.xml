@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Diet</description>
+        <isActive>true</isActive>
+        <name>Diet</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Diet</questionText>
+        <responseValues>Regular Diet
+Diabetic
+Low Sodium
+Low Cholesterol
+Low Fat
+High Protein
+Renal Diet
+Gluten Free
+Lactose Free
+Vegetarian
+Vegan
+Soft
+Liquid
+Pureed
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_Diet</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Diet</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

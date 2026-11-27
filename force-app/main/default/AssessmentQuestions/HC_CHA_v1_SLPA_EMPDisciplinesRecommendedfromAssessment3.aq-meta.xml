@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>EMP Discipline(s) Recommended from Assessment 3</description>
+        <isActive>true</isActive>
+        <name>EMP Discipline(s) Recommended from Assessment 3</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;table style=\&quot;border-collapse: collapse;padding:5px;\&quot; border=\&quot;1\&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;td width=&quot;350&quot; style=\&quot;padding:5px;\&quot;&gt;Oxygen In The Home&lt;/td&gt;&lt;td width=&quot;300&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_OxygenInTheHome%&lt;/td&gt;&lt;td width=&quot;250&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforOxygenInTheHome%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Presence Of Gag Reflex&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_PresenceOfGagReflex%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforPresenceOfGagReflex%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Difficulty Swallowing&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_DifficultySwallowing%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforDifficultySwallowing%&lt;/td&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;/table&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_SLPA_EMPDisciplinesRecommendedfromAssessment3</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>EMP Discipline(s) Recommended from Assessment 3</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

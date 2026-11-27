@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the states traveled to.</helpText>
+        <isActive>true</isActive>
+        <name>domestic_travel_states</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Domestic Travel: States traveled to:</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_domestic_travel_stat</developerName>
+    <name>domestic_travel_states</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

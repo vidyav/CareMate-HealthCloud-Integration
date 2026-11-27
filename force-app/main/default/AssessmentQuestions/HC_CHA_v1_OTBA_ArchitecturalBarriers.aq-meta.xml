@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Architectural Barriers</description>
+        <isActive>true</isActive>
+        <name>Architectural Barriers</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Architectural Barriers</questionText>
+        <responseValues>No barriers
+Narrow door ways
+Narrow hallways
+Thresholds
+Multi-level home
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_ArchitecturalBarriers</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Architectural Barriers</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

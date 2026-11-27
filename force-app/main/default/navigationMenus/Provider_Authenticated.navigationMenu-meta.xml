@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NavigationMenu xmlns="http://soap.sforce.com/2006/04/metadata">
+    <container>Provider Network Management Portal</container>
+    <containerType>Network</containerType>
+    <label>Provider - Authenticated</label>
+    <navigationMenuItem>
+        <label>New Provider Application</label>
+        <position>1</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/new-provider-application</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Roster File</label>
+        <position>2</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/roster-file</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <defaultListViewId>Roster_Cases</defaultListViewId>
+        <label>Case</label>
+        <position>3</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>Case</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <defaultListViewId>All_CaseRelatedFiles</defaultListViewId>
+        <label>Case Related File</label>
+        <position>4</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>CaseRelatedFile</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+</NavigationMenu>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Copying - Phrase/Sentence</description>
+        <isActive>true</isActive>
+        <name>Copying - Phrase/Sentence</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Copying - Phrase/Sentence</questionText>
+        <responseValues>Normal
+Mild
+Moderate
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_CopyingPhraseSentence</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Copying - Phrase/Sentence</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

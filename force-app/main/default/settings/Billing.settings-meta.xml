@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BillingSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <billingContextDefinition>BillingContext__stdctx</billingContextDefinition>
+    <billingContextSourceMapping>OrderEntitiesMapping</billingContextSourceMapping>
+    <defaultBillingTreatment>1BTkO0000000cTVWAY</defaultBillingTreatment>
+    <defaultInvPreviewTemplate>2dtkO0000003zWoQAI</defaultInvPreviewTemplate>
+    <defaultInvoiceDocTemplate>2dtkO0000003zWnQAI</defaultInvoiceDocTemplate>
+    <defaultLegalEntity>0fwkO0000000cA9QAI</defaultLegalEntity>
+    <defaultTaxTreatment>1ttkO0000008NQrQAM</defaultTaxTreatment>
+    <enableAutomaticRefunds>false</enableAutomaticRefunds>
+    <enableBillingDisputeManagement>false</enableBillingDisputeManagement>
+    <enableBillingForecast>false</enableBillingForecast>
+    <enableBillingSetup>true</enableBillingSetup>
+    <enableConvertedCrMemoCrMemoLnAppln>true</enableConvertedCrMemoCrMemoLnAppln>
+    <enableCrMemoApplicationToPostedInvoices>false</enableCrMemoApplicationToPostedInvoices>
+    <enableDunningOrchestration>false</enableDunningOrchestration>
+    <enableEnhancedPaymentData>false</enableEnhancedPaymentData>
+    <enableFailedPaymentsRetry>false</enableFailedPaymentsRetry>
+    <enableForeignExchangeTrxnJrnlCreation>false</enableForeignExchangeTrxnJrnlCreation>
+    <enableInvoiceEmailDelivery>false</enableInvoiceEmailDelivery>
+    <enableInvoicePdfGeneration>true</enableInvoicePdfGeneration>
+    <enableMilestoneBillingForAmend>false</enableMilestoneBillingForAmend>
+    <enableNegInvoiceLnConversionToCrMemoLn>false</enableNegInvoiceLnConversionToCrMemoLn>
+    <enablePaymentApplicationToPostedInvoices>true</enablePaymentApplicationToPostedInvoices>
+    <enablePaymentSchedulesAndItemsCreation>true</enablePaymentSchedulesAndItemsCreation>
+    <enableTransactionJournalCreation>false</enableTransactionJournalCreation>
+    <enableTransactionsApplicationToInvoices>false</enableTransactionsApplicationToInvoices>
+    <enableTrxnAmountsStorageInCorpCurrency>false</enableTrxnAmountsStorageInCorpCurrency>
+</BillingSettings>

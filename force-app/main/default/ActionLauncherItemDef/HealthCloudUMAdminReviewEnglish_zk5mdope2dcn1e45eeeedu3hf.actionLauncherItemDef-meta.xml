@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionLauncherItemDef xmlns="http://soap.sforce.com/2006/04/metadata">
+    <identifier>_zk5mdope2dcn1e45eeeedu3hf</identifier>
+    <itemActionType>Omniscript</itemActionType>
+    <itemCategory>fileBased</itemCategory>
+    <itemLanguage>English</itemLanguage>
+    <masterLabel>HealthCloudUM/AdminReview/English</masterLabel>
+    <subType>AdminReview</subType>
+    <type>HealthCloudUM</type>
+</ActionLauncherItemDef>

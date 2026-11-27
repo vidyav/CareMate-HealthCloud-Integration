@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProductSpecificationType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Represents a product specification type for the travel involved in patient home healthcare visits.</description>
+    <masterLabel>Home Health Inventory</masterLabel>
+</ProductSpecificationType>

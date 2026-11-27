@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Color in Dependent Position</description>
+        <isActive>true</isActive>
+        <name>Color in Dependent Position</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Color in Dependent Position</questionText>
+        <responseValues>Normal
+Pale white 
+Red
+Blue
+Purple
+Black
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_ColorinDependentPosition</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Color in Dependent Position</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

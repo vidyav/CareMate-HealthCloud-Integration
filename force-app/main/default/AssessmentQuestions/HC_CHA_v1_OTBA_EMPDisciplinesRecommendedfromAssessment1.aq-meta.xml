@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>EMP Discipline(s) Recommended from Assessment 1</description>
+        <isActive>true</isActive>
+        <name>EMP Discipline(s) Recommended from Assessment 1</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;strong&gt;EMP Discipline(s) Recommended from Assessment&lt;/strong&gt;&lt;table style=\&quot;border-collapse: collapse;padding:5px;\&quot; border=\&quot;1\&quot;&gt; &lt;thead&gt;&lt;tr&gt;&lt;th  style=\&quot;padding:5px;\&quot;&gt;Question&lt;/th&gt;&lt;th style=\&quot;padding:5px;\&quot;&gt;Answer&lt;/th&gt;&lt;th style=\&quot;padding:5px;\&quot;&gt;Discipline&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width=&quot;350&quot; style=\&quot;padding:5px;\&quot;&gt;Difficulty using the stairs&lt;/td&gt;&lt;td  width=&quot;300&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_Difficultyusingthestairs%&lt;/td&gt;&lt;td width=&quot;250&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_FormulaforDifficultyusingthestairs%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Difficulty with Vision&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_DifficultywithVision%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_FormulaForDifficultywithVision%&lt;/td&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/html&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_OTBA_EMPDisciplinesRecommendedfromAssessment1</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>EMP Discipline(s) Recommended from Assessment 1</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

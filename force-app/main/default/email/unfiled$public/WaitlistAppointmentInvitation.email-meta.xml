@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Email template to notify patients on a waitlist when an appointment is available.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Waitlist Appointment Invitation</name>
+    <style>none</style>
+    <subject>Action Required: Waitlist Appointment Available</subject>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

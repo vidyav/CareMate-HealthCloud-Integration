@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select if the case consumed bush meat.</helpText>
+        <isActive>true</isActive>
+        <name>bushMeatConsumption</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>In the 21 days prior to symptom onset, did the case consume bush meat?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Ebola_bushMeatConsumption</developerName>
+    <name>bushMeatConsumption</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

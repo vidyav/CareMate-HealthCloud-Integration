@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Repetition - Phrases/Sentences</description>
+        <isActive>true</isActive>
+        <name>Repetition - Phrases/Sentences</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Repetition - Phrases/Sentences</questionText>
+        <responseValues>Normal
+Mild
+Moderate
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_RepetitionPhrasesSentences</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Repetition - Phrases/Sentences</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Impaired Breathing/Swallowing Coordination</description>
+        <isActive>true</isActive>
+        <name>Impaired Breathing/Swallowing Coordination</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Impaired Breathing/Swallowing Coordination</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_ImpairedBreathingSwallowingCoordination</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Impaired Breathing/Swallowing Coordination</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

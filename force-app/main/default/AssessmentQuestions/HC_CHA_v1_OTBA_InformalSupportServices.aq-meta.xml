@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Informal Support Services</description>
+        <isActive>true</isActive>
+        <name>Informal Support Services</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Informal Support Services</questionText>
+        <responseValues>House Cleaning 
+Meals
+Personal Care
+Errands
+Transportation 
+Companionship</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_InformalSupportServices</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Informal Support Services</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

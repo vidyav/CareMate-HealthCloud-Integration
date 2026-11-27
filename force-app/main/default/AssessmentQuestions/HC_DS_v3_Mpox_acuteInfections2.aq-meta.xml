@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Indicate if the individual has been diagnosed with any other acute infections.</helpText>
+        <isActive>true</isActive>
+        <name>acuteInfections</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Has this individual been diagnosed with any acute infections other than monkeypox during this current illness/or within the last three weeks?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_acuteInfections2</developerName>
+    <name>acuteInfections</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

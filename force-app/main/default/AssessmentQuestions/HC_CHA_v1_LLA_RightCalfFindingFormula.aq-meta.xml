@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Right Calf Finding Formula</description>
+        <isActive>true</isActive>
+        <name>Right Calf Finding Formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Right Calf Finding Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_RightCalfFindingFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Right Calf Finding Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

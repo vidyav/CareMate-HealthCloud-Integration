@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Vaccine 1 Reason</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If you have received any vaccination, please specify the reason:</questionText>
+        <responseValues>Pre-exposure
+Post-exposure
+Routine pre-exposure
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_Vaccine_1_Reason</developerName>
+    <name>Vaccine 1 Reason</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

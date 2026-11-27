@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select if the exposure occurred in Canada.</helpText>
+        <isActive>true</isActive>
+        <name>exposureInCanada</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Did the exposure occur in Canada?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Ebola_exposureInCanada</developerName>
+    <name>exposureInCanada</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

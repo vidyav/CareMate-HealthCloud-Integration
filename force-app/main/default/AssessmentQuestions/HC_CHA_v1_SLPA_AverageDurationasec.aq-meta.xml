@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Average Duration: /a/ (sec.)</description>
+        <isActive>true</isActive>
+        <name>Average Duration: /a/ (sec.)</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Average Duration: /a/ (sec.)</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Integer</dataType>
+    <developerName>HC_CHA_v1_SLPA_AverageDurationasec</developerName>
+    <formulaResponseDataType>Decimal</formulaResponseDataType>
+    <name>Average Duration: /a/ (sec.)</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

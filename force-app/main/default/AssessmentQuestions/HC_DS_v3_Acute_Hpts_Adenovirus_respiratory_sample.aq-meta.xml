@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Adenovirus – respiratory sample</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Adenovirus – respiratory sample</questionText>
+        <responseValues>Detected
+Not detected
+Not tested
+Pending</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Acute_Hpts_Adenovirus_respiratory_sample</developerName>
+    <name>Adenovirus – respiratory sample</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

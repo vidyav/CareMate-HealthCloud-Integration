@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Current Drink Thickness</description>
+        <isActive>true</isActive>
+        <name>Current Drink Thickness</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Current Drink Thickness</questionText>
+        <responseValues>Level 0-Thin
+Level 1-Slightly Thick/ Syrup
+Level 2-Mildly Thick/ Nectar
+Level 3-Moderately Thick/ Honey
+Level 4-Extremely Thick/ Pudding</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_CurrentDrinkThickness</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Current Drink Thickness</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Formula For Communication Difficulties</description>
+        <isActive>true</isActive>
+        <name>Formula For Communication Difficulties</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Formula For Communication Difficulties</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_FormulaForCommunicationDifficulties</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Formula For Communication Difficulties</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>On Hold</fullName>
+        <default>false</default>
+        <label>On Hold</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Escalated</fullName>
+        <default>false</default>
+        <label>Escalated</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed</fullName>
+        <default>false</default>
+        <label>Closed</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>New</fullName>
+        <default>true</default>
+        <label>New</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Intake</fullName>
+        <default>false</default>
+        <label>Intake</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Admin Review</fullName>
+        <default>false</default>
+        <label>Admin Review</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Nurse Review</fullName>
+        <default>false</default>
+        <label>Nurse Review</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>P2P Review</fullName>
+        <default>false</default>
+        <label>P2P Review</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>MD Review</fullName>
+        <default>false</default>
+        <label>MD Review</label>
+        <closed>false</closed>
+    </standardValue>
+</StandardValueSet>

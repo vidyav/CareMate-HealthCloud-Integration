@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Monofilament testing finding</description>
+        <isActive>true</isActive>
+        <name>Monofilament testing finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Monofilament testing finding</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Monofilamenttestingfinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Monofilament testing finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

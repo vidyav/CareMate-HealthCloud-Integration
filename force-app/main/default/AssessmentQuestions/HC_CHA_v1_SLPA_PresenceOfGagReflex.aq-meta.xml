@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Presence Of Gag Reflex</description>
+        <isActive>true</isActive>
+        <name>Presence Of Gag Reflex</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Presence Of Gag Reflex</questionText>
+        <responseValues>No
+Yes
+Not Evaluated</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_PresenceOfGagReflex</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Presence Of Gag Reflex</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

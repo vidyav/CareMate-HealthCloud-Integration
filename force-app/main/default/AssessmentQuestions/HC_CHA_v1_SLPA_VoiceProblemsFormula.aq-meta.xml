@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Voice Problems Formula</description>
+        <isActive>true</isActive>
+        <name>Voice Problems Formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Voice Problems Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_VoiceProblemsFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Voice Problems Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

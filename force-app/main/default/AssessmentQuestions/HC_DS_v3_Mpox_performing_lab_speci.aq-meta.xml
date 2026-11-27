@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the specimen IDs.</helpText>
+        <isActive>true</isActive>
+        <name>performing_lab_specimen_ids</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Performing lab specimen IDs (i.e. a laboratory generated number that identifies the specimen related to this test):</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_performing_lab_speci</developerName>
+    <name>performing_lab_specimen_ids</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

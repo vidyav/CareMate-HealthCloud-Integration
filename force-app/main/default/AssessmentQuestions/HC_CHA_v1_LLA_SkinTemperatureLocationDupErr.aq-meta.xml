@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin Temperature Location Text Block</description>
+        <isActive>true</isActive>
+        <name>Skin Temperature Location Text Block</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;p style=&quot;color: red;&quot;&gt;&lt;strong&gt;ERROR! &lt;/strong&gt;Duplicate Entries are not allowed for Location. Hit the &lt;strong&gt;&apos;Cancel&apos; &lt;/strong&gt;button to Abort.&lt;/p&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinTemperatureLocationDupErr</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Skin Temperature Location Text Block</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

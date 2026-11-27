@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Body Location</description>
+        <isActive>true</isActive>
+        <name>Body Location</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Body Location</questionText>
+        <responseValues>Right knee 
+Left Knee
+Right Ankle
+Left Ankle 
+Right Great Toe
+Great left Toe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>HC_CHA_v1_LLA_BodyLocation</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Body Location</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

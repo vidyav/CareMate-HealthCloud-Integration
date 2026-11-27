@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the highest reported temperature.</helpText>
+        <isActive>true</isActive>
+        <name>highestTemperature</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Highest temperature</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Decimal</dataType>
+    <developerName>HC_DS_v3_Ebola_highestTemperature</developerName>
+    <name>highestTemperature</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

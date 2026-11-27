@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Travel Address 2</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>What is the travel destination, share address as well?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_WestNile_Travel_Address_2</developerName>
+    <name>Travel Address 2</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

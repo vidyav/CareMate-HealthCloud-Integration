@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Appetite</description>
+        <isActive>true</isActive>
+        <name>Appetite</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Appetite</questionText>
+        <responseValues>Normal
+Increased
+Decreased
+Absent</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_Appetite</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Appetite</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

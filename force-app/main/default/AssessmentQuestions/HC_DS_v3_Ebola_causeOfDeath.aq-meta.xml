@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Please select the most appropriate cause of death.</helpText>
+        <isActive>true</isActive>
+        <name>causeOfDeath</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>What is the cause of death?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Ebola_causeOfDeath</developerName>
+    <name>causeOfDeath</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

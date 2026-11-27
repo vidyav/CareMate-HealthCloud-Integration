@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Indicate whether you had a rash during your illness.</helpText>
+        <isActive>true</isActive>
+        <name>rashDuringIllness</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Did you have a rash during the course of your illness?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_rashDuringIllness2</developerName>
+    <name>rashDuringIllness</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

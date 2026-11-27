@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Lip Closure</description>
+        <isActive>true</isActive>
+        <name>Lip Closure</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Lip Closure</questionText>
+        <responseValues>No Abnormalities
+Impaired Range
+Impaired Strength</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_LipClosure</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Lip Closure</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

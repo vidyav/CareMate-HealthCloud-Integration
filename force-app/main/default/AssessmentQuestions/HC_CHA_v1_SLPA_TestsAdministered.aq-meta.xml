@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Test(s) Administered</description>
+        <isActive>true</isActive>
+        <name>Test(s) Administered</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Test(s) Administered</questionText>
+        <responseValues>BDAE-3
+Boston Naming Test
+DO-80
+MT-86
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_TestsAdministered</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Test(s) Administered</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>PSG for Provider Search and IAM feature</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>ProviderSearch_IAM_PSG</label>
+    <permissionSets>force__CriteriaBasedSearchAndFilterPsl</permissionSets>
+    <permissionSets>force__HcProviderMatchingAssistive</permissionSets>
+    <permissionSets>force__HcProviderMatchingAutonomous</permissionSets>
+    <permissionSets>force__HealthCloudAppointmentManagement</permissionSets>
+    <permissionSets>force__HealthCloudFoundation</permissionSets>
+    <permissionSets>force__HealthCloudPRM</permissionSets>
+    <permissionSets>force__HealthCloudProviderSearch</permissionSets>
+    <permissionSets>force__HealthCloudProviderSearchDpe</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Motor Signs</description>
+        <isActive>true</isActive>
+        <name>Motor Signs</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Motor Signs</questionText>
+        <responseValues>Cough
+Soft/Hard Glottal Attack
+Shouting/Yelling
+Throat Clearing
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_MotorSigns</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Motor Signs</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

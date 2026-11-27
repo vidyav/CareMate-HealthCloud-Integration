@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Nurse Practitioner</description>
+        <isActive>true</isActive>
+        <name>Nurse Practitioner</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Nurse Practitioner</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_NursePractitioner</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Nurse Practitioner</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

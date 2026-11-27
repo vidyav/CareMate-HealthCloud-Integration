@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Abdominal ultrasound scan Date of test</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Date of test</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>DateTime</dataType>
+    <developerName>HC_DS_v3_Acute_Hpts_Abdominal_ultrasound_scan_Date_of_test</developerName>
+    <name>Abdominal ultrasound scan Date of test</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

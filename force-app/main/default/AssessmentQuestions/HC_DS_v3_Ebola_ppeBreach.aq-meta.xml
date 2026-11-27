@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select if there was a safety breach while using PPE.</helpText>
+        <isActive>true</isActive>
+        <name>ppeBreach</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, was there a safety breach?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Ebola_ppeBreach</developerName>
+    <name>ppeBreach</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

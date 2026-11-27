@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Prosody: Atypical Pauses (Between Words)</description>
+        <isActive>true</isActive>
+        <name>Prosody: Atypical Pauses (Between Words)</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Prosody: Atypical Pauses (Between Words)</questionText>
+        <responseValues>Normal
+Mild
+Mild To Moderate
+Moderate
+Moderate To Severe
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_ProsodyAtypicalPausesBetweenWords</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Prosody: Atypical Pauses (Between Words)</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

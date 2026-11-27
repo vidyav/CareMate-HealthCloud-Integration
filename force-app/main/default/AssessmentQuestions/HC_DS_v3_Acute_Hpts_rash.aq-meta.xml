@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Check if rash is present.</helpText>
+        <isActive>true</isActive>
+        <name>rash</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Is rash present?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Checkbox</dataType>
+    <developerName>HC_DS_v3_Acute_Hpts_rash</developerName>
+    <name>rash</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

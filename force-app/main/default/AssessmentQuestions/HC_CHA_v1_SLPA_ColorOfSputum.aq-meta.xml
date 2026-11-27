@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Color Of Sputum</description>
+        <isActive>true</isActive>
+        <name>Color Of Sputum</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Color Of Sputum</questionText>
+        <responseValues>Clear
+White
+Light Yellow
+Yellow
+Dark Yellow
+Light Green
+Green
+Dark Green
+Light Brown
+Brown
+Dark Brown
+Grey
+Rust Colored
+Dark Blood
+Frank Blood
+Blood Streaked
+Creamy
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_ColorOfSputum</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Color Of Sputum</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

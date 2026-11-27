@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Please enter the name of the person reporting.</helpText>
+        <isActive>true</isActive>
+        <name>personReportingName</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Person Reporting: Name</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_WestNile_personReportingName</developerName>
+    <name>personReportingName</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

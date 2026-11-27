@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Departure Date</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Departure Date</questionText>
+        <status>Active</status>
+        <versionNumber>2</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_ProSurv_Departure_Date</developerName>
+    <name>Departure Date</name>
+    <questionCategory>Demographic</questionCategory>
+    <relatedQuestion>HC_DS_v3_ProSurv_TRAVEL_DURING_EXPOSURE_PERIOD</relatedQuestion>
+</AssessmentQuestion>

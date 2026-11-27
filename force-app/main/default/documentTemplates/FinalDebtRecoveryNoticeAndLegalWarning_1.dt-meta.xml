@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DocumentTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <documentGenerationMechanism>ServerSide</documentGenerationMechanism>
+    <extractOmniDataTransformName>GetDataForDebtRecoveryFinalNotice</extractOmniDataTransformName>
+    <fileExtension>docx</fileExtension>
+    <hasBatchableSection>false</hasBatchableSection>
+    <isActive>false</isActive>
+    <isSectionProcessed>false</isSectionProcessed>
+    <mapperOmniDataTransformName>TransformDataForDebtRecoveryFinalNotice</mapperOmniDataTransformName>
+    <name>FinalDebtRecoveryNoticeAndLegalWarning</name>
+    <namespace>fsc_cp_docgen</namespace>
+    <shouldDisplayUnmappedToken>false</shouldDisplayUnmappedToken>
+    <shouldExtractEmbeddedTmplToken>false</shouldExtractEmbeddedTmplToken>
+    <status>Draft</status>
+    <tokenMappingMethodType>OmniDataTransform</tokenMappingMethodType>
+    <tokenMappingType>JSON</tokenMappingType>
+    <type>MicrosoftWord</type>
+    <uniqueName>FinalDebtRecoveryNoticeAndLegalWarning_1</uniqueName>
+    <versionNumber>1</versionNumber>
+</DocumentTemplate>

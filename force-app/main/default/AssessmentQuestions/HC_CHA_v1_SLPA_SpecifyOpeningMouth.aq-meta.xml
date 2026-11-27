@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify Opening Mouth</description>
+        <isActive>true</isActive>
+        <name>Specify Opening Mouth</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify Opening Mouth</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_CHA_v1_SLPA_SpecifyOpeningMouth</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify Opening Mouth</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

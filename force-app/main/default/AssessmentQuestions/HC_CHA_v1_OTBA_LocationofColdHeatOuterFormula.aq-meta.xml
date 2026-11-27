@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>LocationofColdHeatOuterFormula</description>
+        <isActive>true</isActive>
+        <name>LocationofColdHeatOuterFormula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>LocationofColdHeatOuterFormula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_LocationofColdHeatOuterFormula</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>LocationofColdHeatOuterFormula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

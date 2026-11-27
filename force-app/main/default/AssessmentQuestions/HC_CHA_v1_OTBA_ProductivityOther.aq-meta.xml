@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Productivity Other</description>
+        <isActive>true</isActive>
+        <name>Productivity Other</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_ProductivityOther</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Productivity Other</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Reflex Location</description>
+        <isActive>true</isActive>
+        <name>Reflex Location</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Reflex Location</questionText>
+        <responseValues>Right Biceps
+Left Biceps
+Right brachioradialis
+Left brachioradialis
+Right Triceps
+Left Triceps
+Right patellar
+Left patellar
+Right Achilles tendon
+Left Achilles tendon
+Right plantaris tendon
+Left plantaris tendon</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_ReflexLocation</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Reflex Location</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

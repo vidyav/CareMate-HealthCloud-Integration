@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Delayed response issues noted Specify issues</description>
+        <isActive>true</isActive>
+        <name>Delayed response issues noted Specify issues</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify issues</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_DelayedresponseissuesnotedSpecifyissues</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Delayed response issues noted Specify issues</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Provide details if &apos;Other&apos; was selected for race.</helpText>
+        <isActive>true</isActive>
+        <name>otherRace</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If you selected other for race, please specify:</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_otherRace1</developerName>
+    <name>otherRace</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Range of Motion</description>
+        <isActive>true</isActive>
+        <name>Range of Motion</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Range of Motion</questionText>
+        <responseValues>Flexion
+Lateral Flexion
+Extension
+Hyperextension
+Abduction
+Adduction
+Rotation
+Internal Rotation
+External Rotation
+Supination
+Pronation
+Deviation
+Tuck
+Pinch
+Grip
+Inversion
+Eversion
+Opposition
+Dorsiflexion
+Plantar Flexion</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_RangeofMotion</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Range of Motion</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

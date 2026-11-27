@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Do you feel unusually tired or fatigued, even with adequate rest?</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Do you feel unusually tired or fatigued, even with adequate rest?</questionText>
+        <responseValues>Yes
+No</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>Do_you_feel_unusually_tired_or_fatigued_even_with_adequate_rest</developerName>
+    <name>Do you feel unusually tired or fatigued, even with adequate rest?</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

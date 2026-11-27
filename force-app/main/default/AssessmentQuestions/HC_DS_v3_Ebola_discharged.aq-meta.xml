@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select if the case was discharged from the hospital.</helpText>
+        <isActive>true</isActive>
+        <name>discharged</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Case discharged from the hospital?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Ebola_discharged</developerName>
+    <name>discharged</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

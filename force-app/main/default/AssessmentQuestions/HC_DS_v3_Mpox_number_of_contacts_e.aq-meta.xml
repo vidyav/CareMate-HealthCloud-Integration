@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the number of contacts exposed.</helpText>
+        <isActive>true</isActive>
+        <name>number_of_contacts_exposed</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Please provide the number of identified contacts this case may have exposed (either named or anonymous):</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Integer</dataType>
+    <developerName>HC_DS_v3_Mpox_number_of_contacts_e</developerName>
+    <name>number_of_contacts_exposed</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

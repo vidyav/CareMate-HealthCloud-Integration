@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Tongue Tip Elevation formula</description>
+        <isActive>true</isActive>
+        <name>Tongue Tip Elevation formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Tongue Tip Elevation formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_TongueTipElevationformula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Tongue Tip Elevation formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

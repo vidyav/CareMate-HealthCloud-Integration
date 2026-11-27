@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>Calls an action that generates a unique signature link for the assessment envelope record passed into the flow.</description>
+        <name>GenerateSignatureLink</name>
+        <label>Generate Signature Link</label>
+        <locationX>1282</locationX>
+        <locationY>1106</locationY>
+        <actionName>generateAssessmentEnvelopeSignature</actionName>
+        <actionType>generateAssessmentEnvelopeSignature</actionType>
+        <connector>
+            <targetReference>SendGuestAssessmentEmail</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>assessmentEnvelopeId</name>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>generateAssessmentEnvelopeSignature</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <actionCalls>
+        <description>Calls an action that sends an email to RecipientEmail notifying them about an assessment that they need to complete.</description>
+        <name>SendAssessmentEmail</name>
+        <label>Send Assessment Email</label>
+        <locationX>754</locationX>
+        <locationY>1106</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <faultConnector>
+            <targetReference>SetErrorMessageSendAssessmentEmail</targetReference>
+        </faultConnector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>RecipientEmail</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <stringValue>{!$Organization.Name}: You have a new assessment to complete</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>EmailBodyTextTemplate</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <description>Calls an action that generates and sends an email with a subject of &quot;{!$Organization.Name}: You have a new Assessment to complete.&quot; and a body of EmailBody and and sends an email to RecipientEmail. To customize the email subject, change the value in the Subject input parameter. To customize the body of the email, change the value in EmailBody.</description>
+        <name>SendGuestAssessmentEmail</name>
+        <label>Send Guest Assessment Email</label>
+        <locationX>1282</locationX>
+        <locationY>1214</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <faultConnector>
+            <isGoTo>true</isGoTo>
+            <targetReference>SetErrorMessageSendAssessmentEmail</targetReference>
+        </faultConnector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>EmailBody</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>RecipientEmail</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <stringValue>{!$Organization.Name}: You have a new Assessment to complete.</stringValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Sets AccountId to the account ID of Assessment Envelope from GetAssessmentEnvelopeRecord.</description>
+        <name>SetAccountIdIsAccount</name>
+        <label>Set Account ID</label>
+        <locationX>1238</locationX>
+        <locationY>350</locationY>
+        <assignmentItems>
+            <assignToReference>AccountId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>GetAssessmentEnvelopeRecord.AccountId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>GetRelatedAccountRecord</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Sets errorMessage to &quot;No recipient found&quot;.</description>
+        <name>SetErrorMessage</name>
+        <label>Set Error Message</label>
+        <locationX>1172</locationX>
+        <locationY>1790</locationY>
+        <assignmentItems>
+            <assignToReference>errorMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>No recipient found</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <description>Sets the errorMessage variable to the error message for when an error occurs while sending the assessment email.</description>
+        <name>SetErrorMessageSendAssessmentEmail</name>
+        <label>Set Assessment Email Error Message</label>
+        <locationX>1018</locationX>
+        <locationY>1214</locationY>
+        <assignmentItems>
+            <assignToReference>errorMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>We couldn’t send the assessment email. Try again later or contact your Salesforce admin for help.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <description>Sets RecipientEmail to the email of Contact from GetContactRecord.</description>
+        <name>SetRecipientEmailIsContact</name>
+        <label>Set Recipient Email</label>
+        <locationX>50</locationX>
+        <locationY>566</locationY>
+        <assignmentItems>
+            <assignToReference>RecipientEmail</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>GetContactRecord.Email</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>HasNotNullRecipientEmail</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Sets RecipientEmail to the email address of Contact Point Email from GetContactPointEmailRecord.</description>
+        <name>SetRecipientEmailIsContactPointEmail</name>
+        <label>Set Recipient Email</label>
+        <locationX>490</locationX>
+        <locationY>782</locationY>
+        <assignmentItems>
+            <assignToReference>RecipientEmail</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>GetContactPointEmailRecord.EmailAddress</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>HasNotNullRecipientEmail</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Sets RecipientEmail to the person email of Account from GetRelatedAccountRecord.</description>
+        <name>SetRecipientEmailIsPersonAccount</name>
+        <label>Set Recipient Email</label>
+        <locationX>1414</locationX>
+        <locationY>782</locationY>
+        <assignmentItems>
+            <assignToReference>RecipientEmail</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>GetRelatedAccountRecord.PersonEmail</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>HasNotNullRecipientEmail</targetReference>
+        </connector>
+    </assignments>
+    <constants>
+        <description>Stores the prefix for the Request Reference Record field in an assessment envelope. The default value is 184.</description>
+        <name>CareProgramSiteKeyPrefix</name>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>184</stringValue>
+        </value>
+    </constants>
+    <constants>
+        <description>The URL of the Experience Cloud site that hosts the Assessment component.</description>
+        <name>ExperienceCloudSiteUrl</name>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>https://updatethisurl.internal.site.com/mypage</stringValue>
+        </value>
+    </constants>
+    <decisions>
+        <description>Determines whether RecipientEmail has a value set.</description>
+        <name>HasNotNullRecipientEmail</name>
+        <label>Has a Recipient Email?</label>
+        <locationX>1414</locationX>
+        <locationY>890</locationY>
+        <defaultConnector>
+            <targetReference>SetErrorMessage</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No (Default)</defaultConnectorLabel>
+        <rules>
+            <name>HasRecipientEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>RecipientEmail</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>IsRequestReferenceRecordACareProgramSite</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Determines whether Contact from GetContactRecord has an associated contact email.</description>
+        <name>HasValidContactEmail</name>
+        <label>Has Valid Contact Email?</label>
+        <locationX>182</locationX>
+        <locationY>458</locationY>
+        <defaultConnector>
+            <targetReference>SetErrorMessage</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No (Default)</defaultConnectorLabel>
+        <rules>
+            <name>HasContactEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetContactRecord.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>SetRecipientEmailIsContact</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Determines whether the request reference record is a care program site by checking if Request Reference ID of the record in Assessment Envelope from GetAssessmentEnvelopeRecord was set to True and starts with CareProgramSiteKeyPrefix.</description>
+        <name>IsRequestReferenceRecordACareProgramSite</name>
+        <label>Is Request Reference Record a Care Program Site?</label>
+        <locationX>1018</locationX>
+        <locationY>998</locationY>
+        <defaultConnector>
+            <targetReference>GenerateSignatureLink</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>IsACareProgramSite</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetAssessmentEnvelopeRecord.RequestReferenceId</leftValueReference>
+                <operator>WasSet</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>GetAssessmentEnvelopeRecord.RequestReferenceId</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <elementReference>CareProgramSiteKeyPrefix</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>SendAssessmentEmail</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Determines the type of record in Assessment Envelope from GetAssessmentEnvelopeRecord.</description>
+        <name>IsWhatTypeOfRecord</name>
+        <label>Type of Record?</label>
+        <locationX>1172</locationX>
+        <locationY>242</locationY>
+        <defaultConnector>
+            <targetReference>SetErrorMessage</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Other (Default)</defaultConnectorLabel>
+        <rules>
+            <name>IsContact</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetAssessmentEnvelopeRecord.ContactId</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <stringValue>003</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>GetContactRecord</targetReference>
+            </connector>
+            <label>Contact</label>
+        </rules>
+        <rules>
+            <name>IsAccount</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetAssessmentEnvelopeRecord.AccountId</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <stringValue>001</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>SetAccountIdIsAccount</targetReference>
+            </connector>
+            <label>Account</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Determines whether the email address of Contact Point Email from GetContactPointEmailRecord was set and what type of email is valid for the email envelope assessment.</description>
+        <name>WhichEmailAddressSet</name>
+        <label>Which Email Address Set?</label>
+        <locationX>1238</locationX>
+        <locationY>674</locationY>
+        <defaultConnector>
+            <targetReference>SetErrorMessage</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Other (Default)</defaultConnectorLabel>
+        <rules>
+            <name>IsContactPointEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetContactPointEmailRecord.EmailAddress</leftValueReference>
+                <operator>WasSet</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>SetRecipientEmailIsContactPointEmail</targetReference>
+            </connector>
+            <label>Contact Point Email</label>
+        </rules>
+        <rules>
+            <name>IsPersonAccountEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>GetRelatedAccountRecord.PersonEmail</leftValueReference>
+                <operator>WasSet</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>SetRecipientEmailIsPersonAccount</targetReference>
+            </connector>
+            <label>Person Account Email</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Send Assessment Envelope Email {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Send Assessment Envelope Email</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Gets an assessment envelope record with an ID that matches the ID passed into the flow and stores the result in the Assessment Envelope from GetAssessmentEnvelopeRecord record variable.</description>
+        <name>GetAssessmentEnvelopeRecord</name>
+        <label>Get Assessment Envelope Record</label>
+        <locationX>1172</locationX>
+        <locationY>134</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>IsWhatTypeOfRecord</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AssessmentEnvelope</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Gets a primary contact point email record with a parent ID that matches the ID of Account from GetRelatedAccountRecord. Stores the result in the Contact Point Email from GetContactPointEmailRecord record variable.</description>
+        <name>GetContactPointEmailRecord</name>
+        <label>Get Contact Point Email Record</label>
+        <locationX>1238</locationX>
+        <locationY>566</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>WhichEmailAddressSet</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>ParentId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>GetRelatedAccountRecord.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsPrimary</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContactPointEmail</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Gets a contact record with an ID that matches the contact ID of Assessment Envelope from GetAssessmentEnvelopeRecord. Stores the ID, Email, and AccountId fields in the Contact from GetContactRecord record variable.</description>
+        <name>GetContactRecord</name>
+        <label>Get Contact Record</label>
+        <locationX>182</locationX>
+        <locationY>350</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>HasValidContactEmail</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>GetAssessmentEnvelopeRecord.ContactId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Contact</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Email</queriedFields>
+        <queriedFields>AccountId</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Gets an account record with an ID that matches AccountId and stores the result in the Account from GetRelatedAccountRecord</description>
+        <name>GetRelatedAccountRecord</name>
+        <label>Get Related Account Record</label>
+        <locationX>1238</locationX>
+        <locationY>458</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>GetContactPointEmailRecord</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>AccountId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Account</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <sourceTemplate>discoveryframework__EmailAssessment</sourceTemplate>
+    <start>
+        <locationX>1046</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>GetAssessmentEnvelopeRecord</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <description>Stores the body of the email to send to EmailRecipient. To customize the email body, change the value of this text template.</description>
+        <name>EmailBody</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>&lt;div style=&quot;font-family: Segoe UI;font-size: 16px;color:black;&quot;&gt;&lt;p&gt;Hello {!GetRelatedAccountRecord.Name},&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Your provider has requested some additional information from you before your next visit. The information will be used to provide better service and save you time during your visit.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;a style=&quot;display:block; margin-left: auto; margin-right:auto; width: 40%; max-width: 350px; height:25px; color: white; background: #0176d3; border: 1px solid #c9c9c9; padding:10px; text-align: center; border-radius:5px; line-height: 25px; text-decoration: none;&quot; href=&quot;{!ExperienceCloudSiteUrl}?signature={!GenerateSignatureLink.signature}&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;Complete Assessments&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;{!$Organization.Name}&lt;/p&gt;&lt;/div&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <description>Stores the body of email notifying the recipient about a new assessment that they need to complete. To customize the email body, change the body of this text template.</description>
+        <name>EmailBodyTextTemplate</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>&lt;p&gt;&amp;lt;p&amp;gt;Hi {!GetRelatedAccountRecord.Name},&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;br&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Complete the &amp;lt;a href=&quot;{!ExperienceCloudSiteUrl}&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&amp;gt;assessment&amp;lt;/a&amp;gt; requested by &amp;lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);&quot;&amp;gt;{!$Organization.Name}&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;br&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);&quot;&amp;gt;Thanking you, &amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);&quot;&amp;gt;{!$User.FirstName} {!$User.LastName}&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&lt;/p&gt;</text>
+    </textTemplates>
+    <variables>
+        <description>Stores the account ID associated with the assessment envelope record.</description>
+        <name>AccountId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Stores a value when no email is sent because the assessment envelope email had no recipient and is returned as output from the flow.</description>
+        <name>errorMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <description>Store the email to be used to send the assessment envelope email.</description>
+        <name>RecipientEmail</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Stores the ID of the assessment envelope record that&apos;s passed into the flow.</description>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

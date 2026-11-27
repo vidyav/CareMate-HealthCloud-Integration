@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Activities of DL Comments1</description>
+        <isActive>true</isActive>
+        <name>Activities of DL Comments1</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Comments</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_ActivitiesofDLComments1</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Activities of DL Comments1</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Lie to Sit</description>
+        <isActive>true</isActive>
+        <name>Lie to Sit</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Lie to Sit</questionText>
+        <responseValues>Independent
+Independent with Aids 
+Assist
+Dependent</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_LietoSit</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Lie to Sit</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

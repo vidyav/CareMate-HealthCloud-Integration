@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Vaccine 3 manufacturer</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Who is the Manufacturer of vaccination 3?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_Vaccine_3_manufacturer</developerName>
+    <name>Vaccine 3 manufacturer</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

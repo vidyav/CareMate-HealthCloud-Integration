@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Proprioception finding</description>
+        <isActive>true</isActive>
+        <name>Proprioception finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Proprioception finding</questionText>
+        <responseValues>Normal
+Abnormal</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Proprioceptionfinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Proprioception finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

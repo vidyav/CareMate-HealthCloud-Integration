@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Please enter the date when the rash first appeared.</helpText>
+        <isActive>true</isActive>
+        <name>rashOnsetDate</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, what was the date of rash onset (in other words, the date the rash first appeared)?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Mpox_rashOnsetDate1</developerName>
+    <name>rashOnsetDate</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

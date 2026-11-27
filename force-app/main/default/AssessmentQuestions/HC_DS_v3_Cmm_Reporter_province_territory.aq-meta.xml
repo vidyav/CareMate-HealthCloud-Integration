@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Reporter province territory</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>What is the province or territory?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Cmm_Reporter_province_territory</developerName>
+    <name>Reporter province territory</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

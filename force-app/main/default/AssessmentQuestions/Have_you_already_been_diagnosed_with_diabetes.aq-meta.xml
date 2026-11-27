@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Have you already been diagnosed with diabetes?</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Have you already been diagnosed with diabetes?</questionText>
+        <responseValues>Type 1 Diabetes
+Type 2 Diabetes
+Gestational Diabetes
+Not Sure</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>Have_you_already_been_diagnosed_with_diabetes</developerName>
+    <name>Have you already been diagnosed with diabetes?</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

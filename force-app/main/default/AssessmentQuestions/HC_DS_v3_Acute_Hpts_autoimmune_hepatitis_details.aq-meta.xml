@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>autoimmune hepatitis details</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Autoimmune hepatitis details</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Acute_Hpts_autoimmune_hepatitis_details</developerName>
+    <name>autoimmune hepatitis details</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

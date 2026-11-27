@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Please specify any other infections diagnosed.</helpText>
+        <isActive>true</isActive>
+        <name>specifyInfections</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, please specify infections</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_specifyInfections4</developerName>
+    <name>specifyInfections</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Date of mine contact</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, specify date of last direct contact.</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Ebola_Date_of_mine_contact</developerName>
+    <name>Date of mine contact</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Current Augmentative And Alternative Communication Board/Device</description>
+        <isActive>true</isActive>
+        <name>Current Augmentative And Alternative Communication Board/Device</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Current Augmentative And Alternative Communication Board/Device</questionText>
+        <responseValues>Tablet
+Laptop
+Desktop Computer
+Communication Board
+Letter Board
+Boogie Board
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_CurrentAugmentativeAndAlternativeCommunicationBoardDevice</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Current Augmentative And Alternative Communication Board/Device</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

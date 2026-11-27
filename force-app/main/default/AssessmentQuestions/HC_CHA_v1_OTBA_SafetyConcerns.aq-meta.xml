@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Safety Concerns</description>
+        <isActive>true</isActive>
+        <name>Safety Concerns</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Safety Concerns</questionText>
+        <responseValues>Stairs into home
+Stairs within home
+Cluttered
+Hoarding
+Inadequate heat
+Inadequate cooling
+Inadequate lighting
+Improper Medication storage
+Access to firearms/weapons
+Pets
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_SafetyConcerns</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Safety Concerns</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

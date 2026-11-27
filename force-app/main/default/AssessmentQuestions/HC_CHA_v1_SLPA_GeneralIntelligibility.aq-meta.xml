@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>General: Intelligibility</description>
+        <isActive>true</isActive>
+        <name>General: Intelligibility</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>General: Intelligibility</questionText>
+        <responseValues>Normal
+Mild
+Mild To Moderate
+Moderate
+Moderate To Severe
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_GeneralIntelligibility</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>General: Intelligibility</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

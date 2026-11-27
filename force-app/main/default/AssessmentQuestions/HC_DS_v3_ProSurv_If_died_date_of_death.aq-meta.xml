@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>If died, date of death</description>
+        <isActive>true</isActive>
+        <name>If died, date of death</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If died, date of death</questionText>
+        <status>Active</status>
+        <versionNumber>2</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_ProSurv_If_died_date_of_death</developerName>
+    <name>If died, date of death</name>
+    <questionCategory>Demographic</questionCategory>
+    <relatedQuestion>HC_DS_v3_ProSurv_OUTCOME_AT_TIME_OF_REPORTING</relatedQuestion>
+</AssessmentQuestion>

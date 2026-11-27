@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentConfiguration xmlns="http://soap.sforce.com/2006/04/metadata">
+    <configuration>Send</configuration>
+    <masterLabel>Send Assessment Envelope Email</masterLabel>
+    <resolution>Send_Assessment_Envelope_Email</resolution>
+    <type>DiscoveryFramework</type>
+</AssessmentConfiguration>

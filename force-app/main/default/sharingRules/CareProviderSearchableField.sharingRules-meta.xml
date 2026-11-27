@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Care_Provider_Searchable_Field_Sharing_Rule_ACPU</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Care Provider Searchable Field Sharing Rule ACPU</label>
+        <sharedTo>
+            <allCustomerPortalUsers></allCustomerPortalUsers>
+        </sharedTo>
+        <criteriaItems>
+            <field>Name</field>
+            <operation>notEqual</operation>
+            <value></value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingGuestRules>
+        <fullName>Care_Provider_Searchable_Field_Sharing_Rule_PS</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Care Provider Searchable Field Sharing Rule PS</label>
+        <sharedTo>
+            <guestUser>Provider_Search</guestUser>
+        </sharedTo>
+        <criteriaItems>
+            <field>CreatedById</field>
+            <operation>startsWith</operation>
+            <value>005</value>
+        </criteriaItems>
+        <includeHVUOwnedRecords>false</includeHVUOwnedRecords>
+    </sharingGuestRules>
+</SharingRules>

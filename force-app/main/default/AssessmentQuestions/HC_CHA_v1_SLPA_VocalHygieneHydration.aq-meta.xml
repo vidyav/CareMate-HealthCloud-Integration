@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Vocal Hygiene-Hydration</description>
+        <isActive>true</isActive>
+        <name>Vocal Hygiene-Hydration</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Vocal Hygiene-Hydration</questionText>
+        <responseValues>Adequate
+Inadequate</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_VocalHygieneHydration</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Vocal Hygiene-Hydration</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

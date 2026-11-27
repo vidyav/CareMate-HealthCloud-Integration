@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Majority of time spent</description>
+        <isActive>true</isActive>
+        <name>Majority of time spent</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Majority of time spent</questionText>
+        <responseValues>Bed
+Chair
+Wheelchair
+Lift chair</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Majorityoftimespent</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Majority of time spent</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Location of Cold/Heat sensation</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Location of Cold/Heat sensation</questionText>
+        <responseValues>Abdomen-Anterior-Left
+Abdomen-Anterior-Right
+Ankle-Anterior-Left
+Ankle-Anterior-Right
+Ankle-Lateral-Left
+Ankle-Lateral-Right
+Ankle-Posterior-Left
+Ankle-Posterior-Right
+Buttock-Posterior-Left
+Buttock-Posterior-Right
+Chest-Anterior-Left
+Chest-Anterior-Right
+Elbow-Anterior-Left
+Elbow-Anterior-Right
+Elbow-Lateral-Left
+Elbow-Lateral-Right
+Elbow-Posterior-Left
+Elbow-Posterior-Right
+Flank-Lateral-Left
+Flank-Lateral-Right
+Foot-Anterior-Left
+Foot-Anterior-Right
+Foot-Lateral-Left
+Foot-Lateral-Right
+Foot-Posterior-Left
+Foot-Posterior-Right
+Forearm-Anterior-Left
+Forearm-Anterior-Right
+Forearm-Lateral-Left
+Forearm-Lateral-Right
+Forearm-Posterior-Left
+Forearm-Posterior-Right
+Hand-Anterior-Left
+Hand-Anterior-Right
+Hand-Lateral-Left
+Hand-Lateral-Right
+Hand-Posterior-Left
+Hand-Posterior-Right
+Head-Anterior-Left
+Head-Anterior-Right
+Head-Lateral-Left
+Head-Lateral-Right
+Head-Posterior-Left
+Head-Posterior-Right
+Hip-Lateral-Left
+Hip-Lateral-Right
+Knee-Anterior-Left
+Knee-Anterior-Right
+Knee-Lateral-Left
+Knee-Lateral-Right
+Knee-Posterior-Left
+Knee-Posterior-Right
+Lower Back-Posterior-Left
+Lower Back-Posterior-Right
+Lower Leg-Anterior-Left
+Lower Leg-Anterior-Right
+Lower Leg-Lateral-Left
+Lower Leg-Lateral-Right
+Lower Leg-Posterior-Left
+Lower Leg-Posterior-Right
+Neck-Anterior-Left
+Neck-Anterior-Right
+Neck-Lateral-Left
+Neck-Lateral-Right
+Neck-Posterior-Left
+Neck-Posterior-Right
+Pelvis-Anterior-Left
+Pelvis-Anterior-Right
+Perineum
+Sacral Coccyx-Posterior
+Shoulder-Anterior-Left
+Shoulder-Anterior-Right
+Shoulder-Lateral-Left
+Shoulder-Lateral-Right
+Shoulder-Posterior-Left
+Shoulder-Posterior-Right
+Upper Arm-Anterior-Left
+Upper Arm-Anterior-Right
+Upper Arm-Lateral-Left
+Upper Arm-Lateral-Right
+Upper Arm-Posterior-Left
+Upper Arm-Posterior-Right
+Upper Back-Posterior-Left
+Upper Back-Posterior-Right
+Upper Thigh-Anterior-Left
+Upper Thigh-Anterior-Right
+Upper Thigh-Lateral-Left
+Upper Thigh-Lateral-Right
+Upper Thigh-Posterior-Left
+Upper Thigh-Posterior-Right
+Wrist-Anterior-Left
+Wrist-Anterior-Right
+Wrist-Lateral-Left
+Wrist-Lateral-Right
+Wrist-Posterior-Left
+Wrist-Posterior-Right</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>HC_CHA_v1_OTBA_LocationofColdHeatsensation</developerName>
+    <name>Location of Cold/Heat sensation</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

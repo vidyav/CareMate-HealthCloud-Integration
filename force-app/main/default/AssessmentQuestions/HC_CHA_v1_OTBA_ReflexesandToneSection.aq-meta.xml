@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Reflexes and Tone Section</description>
+        <isActive>true</isActive>
+        <name>Reflexes and Tone Section</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;h3&gt; Reflexes and Tone&lt;/h3&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_OTBA_ReflexesandToneSection</developerName>
+    <name>Reflexes and Tone Section</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

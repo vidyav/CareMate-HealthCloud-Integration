@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Finding</description>
+        <isActive>true</isActive>
+        <name>Finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Finding</questionText>
+        <responseValues>Normal range
+Painful
+Hypo-mobile
+Hypermobile
+Hard end feel
+Soft end feel
+Contracture
+Poor muscle tone
+Increased muscle tone</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_Finding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

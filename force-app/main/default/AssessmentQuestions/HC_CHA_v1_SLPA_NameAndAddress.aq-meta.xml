@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Name And Address</description>
+        <isActive>true</isActive>
+        <name>Name And Address</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Name And Address</questionText>
+        <responseValues>Normal
+Mild
+Moderate
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_NameAndAddress</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Name And Address</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

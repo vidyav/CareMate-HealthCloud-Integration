@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the date of first exposure to confirmed cases.</helpText>
+        <isActive>true</isActive>
+        <name>firstExposureDate</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Date of first exposure</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Ebola_firstExposureDate</developerName>
+    <name>firstExposureDate</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

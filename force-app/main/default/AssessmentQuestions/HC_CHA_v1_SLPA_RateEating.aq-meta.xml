@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Rate - Eating</description>
+        <isActive>true</isActive>
+        <name>Rate - Eating</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Rate - Eating</questionText>
+        <responseValues>Normal
+Impaired</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_RateEating</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Rate - Eating</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

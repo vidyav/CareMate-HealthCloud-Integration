@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>EMP Discipline(s) Recommended from Assessment 2</description>
+        <isActive>true</isActive>
+        <name>EMP Discipline(s) Recommended from Assessment 2</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;table style=\&quot;border-collapse: collapse;padding:5px;\&quot; border=\&quot;1\&quot;&gt;&lt;tr&gt;&lt;td width=&quot;350&quot; style=\&quot;padding:5px;\&quot;&gt;Vision&lt;/td&gt;&lt;td width=&quot;300&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_WithVision%&lt;/td&gt;&lt;td width=&quot;250&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforVision%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Diagnosed With Recent Pneumonia&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_DiagnosedWithRecentPneumonia%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforDiagnosedWithRecentPneumonia%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Reported Shortness Of Breath At Rest&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_ReportedShortnessOfBreathAtRest%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforReportedShortnessOfBreathAtRest%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Observed Shortness Of Breath At Rest&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_ObservedShortnessOfBreathAtRest%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforObservedShortnessOfBreathAtRest%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_SLPA_EMPDisciplinesRecommendedfromAssessment2</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>EMP Discipline(s) Recommended from Assessment 2</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

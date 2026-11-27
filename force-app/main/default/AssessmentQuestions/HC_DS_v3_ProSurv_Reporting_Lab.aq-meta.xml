@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Reporting Lab</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Reporting Lab</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_DS_v3_ProSurv_Reporting_Lab</developerName>
+    <name>Reporting Lab</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

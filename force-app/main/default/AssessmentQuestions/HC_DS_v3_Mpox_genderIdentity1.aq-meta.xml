@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select the gender identity of the individual.</helpText>
+        <isActive>true</isActive>
+        <name>genderIdentity</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Do you currently describe yourself as male, female, or transgender?</questionText>
+        <responseValues>Male
+Female
+Transgender Female
+Transgender Male
+Another gender identity
+Declined to answer</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_genderIdentity1</developerName>
+    <name>genderIdentity</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Role within your household</description>
+        <isActive>true</isActive>
+        <name>Role within your household</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Role within your household</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Rolewithinyourhousehold</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Role within your household</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

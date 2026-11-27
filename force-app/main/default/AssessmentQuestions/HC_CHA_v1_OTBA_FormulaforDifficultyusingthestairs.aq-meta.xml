@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Formula for Difficulty using the stairs</description>
+        <isActive>true</isActive>
+        <name>Formula for Difficulty using the stairs</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Formula for Difficulty using the stairs</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_FormulaforDifficultyusingthestairs</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Formula for Difficulty using the stairs</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

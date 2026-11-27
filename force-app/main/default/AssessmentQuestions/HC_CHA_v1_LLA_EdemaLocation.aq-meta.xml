@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Edema (Location)</description>
+        <isActive>true</isActive>
+        <name>Edema (Location)</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Edema (Location)</questionText>
+        <responseValues>Right Foot 
+Left Foot
+Right Ankle
+Left Ankle
+Right lower leg
+Left Lower leg</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_EdemaLocation</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Edema (Location)</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

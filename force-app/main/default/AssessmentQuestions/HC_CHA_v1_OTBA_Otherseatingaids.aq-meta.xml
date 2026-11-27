@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Other seating aids</description>
+        <isActive>true</isActive>
+        <name>Other seating aids</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other seating aids</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Otherseatingaids</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Other seating aids</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

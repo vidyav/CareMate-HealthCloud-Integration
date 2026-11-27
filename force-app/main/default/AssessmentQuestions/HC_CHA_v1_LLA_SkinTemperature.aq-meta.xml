@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin Temperature</description>
+        <isActive>true</isActive>
+        <name>Skin Temperature</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Temperature</questionText>
+        <responseValues>Hot 
+Warm
+Cool
+Cold</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinTemperature</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Skin Temperature</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

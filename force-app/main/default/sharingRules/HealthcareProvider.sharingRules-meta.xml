@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingGuestRules>
+        <fullName>Healthcare_Provider_Sharing_Rule_PS</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Healthcare Provider Sharing Rule PS</label>
+        <sharedTo>
+            <guestUser>Provider_Search</guestUser>
+        </sharedTo>
+        <criteriaItems>
+            <field>CreatedById</field>
+            <operation>notEqual</operation>
+            <value></value>
+        </criteriaItems>
+        <includeHVUOwnedRecords>false</includeHVUOwnedRecords>
+    </sharingGuestRules>
+    <sharingOwnerRules>
+        <fullName>Healthcare_Provider_Sharing_Rule_ACPU</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Healthcare Provider Sharing Rule ACPU</label>
+        <sharedTo>
+            <allCustomerPortalUsers></allCustomerPortalUsers>
+        </sharedTo>
+        <sharedFrom>
+            <allInternalUsers></allInternalUsers>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

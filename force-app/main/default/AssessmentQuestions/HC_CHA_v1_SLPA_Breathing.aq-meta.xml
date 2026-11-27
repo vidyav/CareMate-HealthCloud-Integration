@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Breathing</description>
+        <isActive>true</isActive>
+        <name>Breathing</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Breathing</questionText>
+        <responseValues>Normal
+Clavicular
+Thoracic
+Diaphragmatic
+Effortful
+Audible</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_Breathing</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Breathing</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

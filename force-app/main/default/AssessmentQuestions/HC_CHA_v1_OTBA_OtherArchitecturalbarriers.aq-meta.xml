@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Other Architectural barriers</description>
+        <isActive>true</isActive>
+        <name>Other Architectural barriers</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other Architectural barriers</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_OtherArchitecturalbarriers</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Other Architectural barriers</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

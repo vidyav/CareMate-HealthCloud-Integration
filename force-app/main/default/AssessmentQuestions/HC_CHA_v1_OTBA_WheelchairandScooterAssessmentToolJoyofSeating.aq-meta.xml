@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Wheelchair and Scooter Assessment Tool - Joy of Seating</description>
+        <isActive>true</isActive>
+        <name>Wheelchair and Scooter Assessment Tool - Joy of Seating</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Wheelchair and Scooter Assessment Tool - Joy of Seating</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_WheelchairandScooterAssessmentToolJoyofSeating</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Wheelchair and Scooter Assessment Tool - Joy of Seating</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

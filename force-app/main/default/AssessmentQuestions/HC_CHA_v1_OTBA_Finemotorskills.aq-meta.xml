@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Fine motor skills</description>
+        <isActive>true</isActive>
+        <name>Fine motor skills</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Fine motor skills</questionText>
+        <responseValues>Intact 
+Impaired</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Finemotorskills</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Fine motor skills</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

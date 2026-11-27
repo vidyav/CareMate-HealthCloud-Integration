@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Fluency Concerns</description>
+        <isActive>true</isActive>
+        <name>Fluency Concerns</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Fluency Concerns</questionText>
+        <responseValues>Fluent
+Non Fluent</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_FluencyConcerns</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Fluency Concerns</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

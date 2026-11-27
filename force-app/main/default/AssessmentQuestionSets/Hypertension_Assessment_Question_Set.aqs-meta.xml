@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionDeveloperNames>Do_you_experience_shortness_of_breath_or_difficulty_breathing_during_normal_acti</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Do_you_feel_unusually_tired_or_fatigued_even_with_adequate_rest</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Have_you_noticed_any_changes_in_your_vision_such_as_blurriness_or_seeing_spots</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Have_you_been_diagnosed_with_high_blood_pressure</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Do_you_have_a_reliable_mode_of_transportation</assessmentQuestionDeveloperNames>
+    <developerName>Hypertension_Assessment_Question_Set</developerName>
+    <name>Hypertension Assessment Question Set</name>
+</AssessmentQuestionSet>

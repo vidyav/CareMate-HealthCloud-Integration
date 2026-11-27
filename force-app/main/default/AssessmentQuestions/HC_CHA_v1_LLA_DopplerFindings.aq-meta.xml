@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Doppler Findings</description>
+        <isActive>true</isActive>
+        <name>Doppler Findings</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Doppler Findings</questionText>
+        <responseValues>Audible
+Diminished 
+Not Audible</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_DopplerFindings</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Doppler Findings</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

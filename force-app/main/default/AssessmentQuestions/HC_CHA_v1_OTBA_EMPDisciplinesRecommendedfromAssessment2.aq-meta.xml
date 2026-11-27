@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>EMP Discipline(s) Recommended from Assessment 2</description>
+        <isActive>true</isActive>
+        <name>EMP Discipline(s) Recommended from Assessment 2</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;table style=\&quot;border-collapse: collapse;padding:5px;\&quot; border=\&quot;1\&quot;&gt; &lt;thead&gt;&lt;tr&gt;&lt;td  width=&quot;350&quot; style=\&quot;padding:5px;\&quot;&gt;Communication Difficulties&lt;/td&gt;&lt;td width=&quot;300&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_CommunicationDifficulties%&lt;/td&gt;&lt;td width=&quot;250&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_FormulaForCommunicationDifficulties%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Hearing&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_Hearing%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_FormulaForHearing%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Reported shortness of breath at rest&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_Reportedshortnessofbreathatrest%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_OTBA_FormulaForReportedshortnessofbreathatrest%&lt;/td&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;/table&gt;&lt;/html&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_OTBA_EMPDisciplinesRecommendedfromAssessment2</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>EMP Discipline(s) Recommended from Assessment 2</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

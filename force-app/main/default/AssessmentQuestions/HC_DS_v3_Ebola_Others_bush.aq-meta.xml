@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Others_bush</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Others Specify</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Ebola_Others_bush</developerName>
+    <name>Others_bush</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

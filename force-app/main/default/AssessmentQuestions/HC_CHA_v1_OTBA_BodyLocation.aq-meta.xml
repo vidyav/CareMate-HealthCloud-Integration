@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Body Location</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Body Location</questionText>
+        <responseValues>Cervical spine
+Right Shoulder
+Left Shoulder
+Right Elbow
+Left Elbow
+Lumbar spine
+Sacroiliac joint
+Right Hip
+Left Hip
+Right Knee
+Left Knee
+Right Ankle
+Left Ankle
+Left Wrist
+Carpometacarpal Joint Left Thumb
+Metacarpophalangeal Joint Left Thumb
+Interphalangeal Joint Left Thumb
+Metacarpophalangeal Joint Left Index Finger
+Proximal Interphalangeal Joint Left Index Finger
+Distal Interphalangeal Joint Left Index Finger
+Metacarpophalangeal Joint Left Middle Finger
+Proximal Interphalangeal Joint Left Middle Finger
+Distal Interphalangeal Joint Left Middle Finger
+Metacarpophalangeal Joint Left Ring Finger
+Proximal Interphalangeal Joint Left Ring Finger
+Distal Interphalangeal Joint Left Ring Finger
+Metacarpophalangeal Joint Left Little Finger
+Proximal Interphalangeal Joint Left Little Finger
+Distal Interphalangeal Joint Left Little Finger
+Right Wrist
+Carpometacarpal Joint Right Thumb
+Metacarpophalangeal Joint Right Thumb
+Interphalangeal Joint Right Thumb
+Metacarpophalangeal Joint Right Index Finger
+Proximal Interphalangeal Joint Right Index Finger
+Distal Interphalangeal Joint Right Index Finger
+Metacarpophalangeal Joint Right Middle Finger
+Proximal Interphalangeal Joint Right Ring Finger
+Distal Interphalangeal Joint Right Middle Finger
+Metacarpophalangeal Joint Right Ring Finger
+Proximal Interphalangeal Joint Right Middle Finger
+Distal Interphalangeal Joint Right Ring Finger
+Metacarpophalangeal Joint Right Little Finger
+Proximal Interphalangeal Joint Right Little Finger
+Distal Interphalangeal Joint Right Little Finger
+Subtalar Joint Left
+Calaneocuboidal Joint Left
+Talonavicular Joint Left
+First Tarsometatarsal Joint Left
+First Metatarsophalangeal Joint Left
+Interphalangeal Joint Left
+Second Tarsometatarsal Joint Left
+Second Metatarsophalangeal Joint Left
+Second Proximal Interphalangeal Joint Left
+Second Distal Interphalangeal Joint Left
+Third Tarsometatarsal Joint Left
+Third Metatarsophalangeal Joint Left
+Third Proximal Interphalangeal Joint Left
+Third Distal Interphalangeal Joint Left
+Fourth Tarsometatarsal Joint Left
+Fourth Metatarsophalangeal Joint Left
+Fourth Proximal Interphalangeal Joint Left
+Fourth Distal Interphalangeal Joint Left
+Fifth Tarsometatarsal Joint Left
+Fifth Metatarsophalangeal Joint Left
+Fifth Proximal Interphalangeal Joint Left
+Fifth Distal Interphalangeal Joint Left
+Subtalar Joint Right
+Calaneocuboidal Joint Right
+Talonavicular Joint Right
+First Tarsometatarsal Joint Right
+First Metatarsophalangeal Joint Right
+Interphalangeal Joint Right
+Second Tarsometatarsal Joint Right
+Second Metatarsophalangeal Joint Right
+Second Proximal Interphalangeal Joint Right
+Second Distal Interphalangeal Joint Right
+Third Tarsometatarsal Joint Right
+Third Metatarsophalangeal Joint Right
+Third Proximal Interphalangeal Joint Right
+Third Distal Interphalangeal Joint Right
+Fourth Tarsometatarsal Joint Right
+Fourth Metatarsophalangeal Joint Right
+Fourth Proximal Interphalangeal Joint Right
+Fourth Distal Interphalangeal Joint Right
+Fifth Tarsometatarsal Joint Right
+Fifth Metatarsophalangeal Joint Right
+Fifth Proximal Interphalangeal Joint Right
+Fifth Distal Interphalangeal Joint Right</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>HC_CHA_v1_OTBA_BodyLocation</developerName>
+    <name>Body Location</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

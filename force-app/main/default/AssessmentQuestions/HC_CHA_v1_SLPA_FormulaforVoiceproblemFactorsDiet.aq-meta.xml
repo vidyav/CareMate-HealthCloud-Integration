@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Formula for Voice problem Factors Diet</description>
+        <isActive>true</isActive>
+        <name>Formula for Voice problem Factors Diet</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Formula for Voice problem Factors Diet</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_FormulaforVoiceproblemFactorsDiet</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Formula for Voice problem Factors Diet</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

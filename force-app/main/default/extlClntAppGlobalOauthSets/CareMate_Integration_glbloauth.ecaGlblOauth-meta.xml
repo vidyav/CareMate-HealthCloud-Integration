@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>https://login.salesforce.com/services/oauth2/callback</callbackUrl>
+    <certificate>MIIEnjCCA4agAwIBAgIOAaIRLc6TAAAAAAOUMvEwDQYJKoZIhvcNAQELBQAwgYEx
+GjAYBgNVBAMMEUNhcmVNYXRlX0pXVF9DZXJ0MRgwFgYDVQQLDA8wMERrTzAwMDAw
+MHU3eTUxFzAVBgNVBAoMDlNhbGVzZm9yY2UuY29tMRYwFAYDVQQHDA1TYW4gRnJh
+bmNpc2NvMQswCQYDVQQIDAJDQTELMAkGA1UEBhMCVVMwHhcNMjYxMTI1MDUyOTA0
+WhcNMjcxMTI1MDAwMDAwWjCBgTEaMBgGA1UEAwwRQ2FyZU1hdGVfSldUX0NlcnQx
+GDAWBgNVBAsMDzAwRGtPMDAwMDAwdTd5NTEXMBUGA1UECgwOU2FsZXNmb3JjZS5j
+b20xFjAUBgNVBAcMDVNhbiBGcmFuY2lzY28xCzAJBgNVBAgMAkNBMQswCQYDVQQG
+EwJVUzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALWXLWbNv5tApIIb
+zF7pejw6llRJNsLWuTTrynXrgl9YpCHewXomh+5CVuAsJM9DfHitK42a1taSVIwh
+46cQsmYc/C1r2XuIVFjsbwuGrDt4n4AOuSR9zWlMIOyZ6q27qHwtK+6fdvnbxJgy
+ZUnUr4Jriq5rrgIbM+45RnJ+BZG/zmK1CW7vk2Ngv2BzGu/dM5uItATenSlQiOGY
+v4nMexRhxPN/oRSlQZ3oR+Ehgj5m0zu7ne0yx3pY26/b4+BZMdrFPwoPrC6GVmQA
+59YAvibxqtiYGgQlP1NrcSI8NiqwXKXGEP0JruXZqESOpSrpMlRPy7D95kxMpKrr
+ThK3bWECAwEAAaOCARAwggEMMB0GA1UdDgQWBBQM9Fua9+bVxdfx5DqiijGcypwZ
+azAcBgNVHREEFTATghFDYXJlTWF0ZV9KV1RfQ2VydDAPBgNVHRMBAf8EBTADAQH/
+MIG7BgNVHSMEgbMwgbCAFAz0W5r35tXF1/HkOqKKMZzKnBlroYGHpIGEMIGBMRow
+GAYDVQQDDBFDYXJlTWF0ZV9KV1RfQ2VydDEYMBYGA1UECwwPMDBEa08wMDAwMDB1
+N3k1MRcwFQYDVQQKDA5TYWxlc2ZvcmNlLmNvbTEWMBQGA1UEBwwNU2FuIEZyYW5j
+aXNjbzELMAkGA1UECAwCQ0ExCzAJBgNVBAYTAlVTgg4BohEtzpMAAAAAA5Qy8TAN
+BgkqhkiG9w0BAQsFAAOCAQEAMUf6477dNxz0kI1BQbvSX84O5SBg7pzCwMbnfhd3
+PKa4Mq5ODpP937Av0hQNjju4oiRAzC+Zev2dTpFu2lfuVQ94EnfFrS0tMtGVAmx9
+4Ys84rMn+5zzove0OOJsyGM1XaiiojhvO1X99j7rpSAjPYpOHb7+D75ZoIpyNeW/
+e0YiyjwuEMf0//l+O1VfQLfe/D8Xjwhlx5X2NrzknuGdWOcEK7SAklauubRtBIvt
+kuIr26pjk6D4D1hWCFaHhxLf/lu7nk3VKDrML0DqjDwRYJ8TE36Kt5NGCVoHUoMQ
+59iZZri42r7q7v0nLw0Xk9bwwumpmi8eiZP+U8yNquQqzA==</certificate>
+    <consumerKey>3MVG9VAXcltyIR65_A7hOMwBzCtotQ2vxPnARX9EMjRMAZVcyqcWoRoRItN2IrJFIniloEh70.uuMDNRR.3eb</consumerKey>
+    <externalClientApplication>CareMate_Integration</externalClientApplication>
+    <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>
+    <isCodeCredFlowEnabled>false</isCodeCredFlowEnabled>
+    <isCodeCredPostOnly>false</isCodeCredPostOnly>
+    <isConsumerSecretOptional>true</isConsumerSecretOptional>
+    <isDPopEnabled>false</isDPopEnabled>
+    <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+    <isEnforceRefreshTokenTTL>true</isEnforceRefreshTokenTTL>
+    <isIntrospectAllTokens>false</isIntrospectAllTokens>
+    <isMtlsEnabled>false</isMtlsEnabled>
+    <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+    <isPkceRequired>true</isPkceRequired>
+    <isRefreshTokenRotationEnabled>true</isRefreshTokenRotationEnabled>
+    <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+    <isSecretRequiredForTokenExchange>true</isSecretRequiredForTokenExchange>
+    <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+    <label>CareMate_Integration_glbloauth</label>
+    <shouldRotateConsumerKey>false</shouldRotateConsumerKey>
+    <shouldRotateConsumerSecret>false</shouldRotateConsumerSecret>
+</ExtlClntAppGlobalOauthSettings>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Naming/Labeling</description>
+        <isActive>true</isActive>
+        <name>Naming/Labeling</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Naming/Labeling</questionText>
+        <responseValues>Normal
+Mild
+Moderate
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_NamingLabeling</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Naming/Labeling</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>AssessmentTask</itemEntityType>
+            <name>Name</name>
+            <valueLiteral>PPE Safety Inspection</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>AssessmentTask</itemEntityType>
+            <name>AssessmentTaskDefinitionId</name>
+            <valueLiteral>0Z4kO0000000N6HSAU</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>1</displayOrder>
+        <isRequired>true</isRequired>
+        <itemEntityType>AssessmentTask</itemEntityType>
+        <name>PPE Safety Inspection</name>
+        <uniqueName>PPE_Safety_Inspection_f776dca3_6a17_11f1_bf34_751c8cd63981</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <description>Includes tasks for inspecting PPE for damage, verifying proper fit, confirming functionality, and checking for compliance with safety standards.</description>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>PPE Safety Checklist</name>
+    <status>Final</status>
+    <targetEntityType>Visit</targetEntityType>
+    <uniqueName>PPE_Safety_Checklist_e06a2233_6a17_11f1_bf34_8501486b347f</uniqueName>
+</ActionPlanTemplate>

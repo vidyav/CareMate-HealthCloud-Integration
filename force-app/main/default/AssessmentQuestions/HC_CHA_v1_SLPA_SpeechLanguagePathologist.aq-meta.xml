@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Speech-Language Pathologist</description>
+        <isActive>true</isActive>
+        <name>Speech-Language Pathologist</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Speech-Language Pathologist</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_SpeechLanguagePathologist</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Speech-Language Pathologist</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>EMP Discipline(s) Recommended from Assessment 5</description>
+        <isActive>true</isActive>
+        <name>EMP Discipline(s) Recommended from Assessment 5</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;table style=\&quot;border-collapse: collapse;padding:5px;\&quot; border=\&quot;1\&quot;&gt;&lt;tr&gt;&lt;td width=&quot;350&quot; style=\&quot;padding:5px;\&quot;&gt;Any UNINTENTIONAL Weight Loss In The Past 6 Months?&lt;/td&gt;&lt;td width=&quot;300&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_AnyUNINTENTIONALWeightLossInThePast6Months%&lt;/td&gt;&lt;td width=&quot;250&quot; style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforAnyUNINTENTIONALWeightLossInThePast6Months%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Decreased Nutritional Intake FOR MORE THAN A WEEK?&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_DecreasedNutritionalIntake%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforDecreasedNutritionalIntakeFORMORETHANAWEEK%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;Diet(Speech and Voice Assessment)&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_SpeechandVoiceAssessmentDiet%&lt;/td&gt;&lt;td style=\&quot;padding:5px;\&quot;&gt;%HC_CHA_SLPA_FormulaforVoiceproblemFactorsDiet%&lt;/td&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;/table&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_SLPA_EMPDisciplinesRecommendedfromAssessment5</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>EMP Discipline(s) Recommended from Assessment 5</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

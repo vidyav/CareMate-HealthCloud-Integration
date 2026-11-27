@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify Proprioception finding</description>
+        <isActive>true</isActive>
+        <name>Specify Proprioception finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify Proprioception finding</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_SpecifyProprioceptionfinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify Proprioception finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

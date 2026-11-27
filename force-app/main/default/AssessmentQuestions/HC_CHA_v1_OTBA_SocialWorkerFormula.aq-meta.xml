@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Social Worker</description>
+        <isActive>true</isActive>
+        <name>Social Worker</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Social Worker</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_SocialWorkerFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Social Worker Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

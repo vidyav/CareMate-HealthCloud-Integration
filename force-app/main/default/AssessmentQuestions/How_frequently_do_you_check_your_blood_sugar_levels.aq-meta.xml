@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>How frequently do you check your blood sugar levels?</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>How frequently do you check your blood sugar levels?</questionText>
+        <responseValues>Very often
+Somewhat often
+When I remember to
+Rarely or never</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>How_frequently_do_you_check_your_blood_sugar_levels</developerName>
+    <name>How frequently do you check your blood sugar levels?</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

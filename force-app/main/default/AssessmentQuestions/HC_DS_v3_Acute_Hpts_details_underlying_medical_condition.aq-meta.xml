@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>details underlying medical condition</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, details: (diagnosis, date of diagnosis, medication)</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Acute_Hpts_details_underlying_medical_condition</developerName>
+    <name>details underlying medical condition</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

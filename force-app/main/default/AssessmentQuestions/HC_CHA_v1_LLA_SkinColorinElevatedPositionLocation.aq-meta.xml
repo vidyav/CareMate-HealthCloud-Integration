@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin Color in Elevated Position Location</description>
+        <isActive>true</isActive>
+        <name>Skin Color in Elevated Position Location</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Location</questionText>
+        <responseValues>Anterior Right Lower Leg
+Posterior Right Lower Leg
+Lateral Right Lower Leg
+Anterior Left Lower Leg
+Posterior Left Lower Leg
+Lateral Left Lower Leg
+Anterior Right Foot
+Posterior Right Foot
+Lateral Right Foot
+Anterior Left Foot
+Posterior Left Foot
+Lateral Left Foot
+Right Toes
+Left Toes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinColorinElevatedPositionLocation</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Skin Color in Elevated Position Location</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

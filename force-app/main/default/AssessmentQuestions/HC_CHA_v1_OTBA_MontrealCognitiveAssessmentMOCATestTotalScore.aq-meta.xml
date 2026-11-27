@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Montreal Cognitive Assessment (MOCA) Test-Total Score</description>
+        <isActive>true</isActive>
+        <name>Montreal Cognitive Assessment (MOCA) Test-Total Score</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Montreal Cognitive Assessment (MOCA) Test-Total Score</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Decimal</dataType>
+    <developerName>HC_CHA_v1_OTBA_MontrealCognitiveAssessmentMOCATestTotalScore</developerName>
+    <formulaResponseDataType>Decimal</formulaResponseDataType>
+    <name>Montreal Cognitive Assessment (MOCA) Test-Total Score</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

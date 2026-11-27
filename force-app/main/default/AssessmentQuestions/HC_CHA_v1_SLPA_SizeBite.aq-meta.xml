@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Size - Bite</description>
+        <isActive>true</isActive>
+        <name>Size - Bite</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Size - Bite</questionText>
+        <responseValues>Normal
+Impaired</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_SizeBite</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Size - Bite</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

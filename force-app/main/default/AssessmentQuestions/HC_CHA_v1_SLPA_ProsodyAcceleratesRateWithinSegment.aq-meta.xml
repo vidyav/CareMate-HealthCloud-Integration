@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Prosody: Accelerates Rate (Within Segment)</description>
+        <isActive>true</isActive>
+        <name>Prosody: Accelerates Rate (Within Segment)</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Prosody: Accelerates Rate (Within Segment)</questionText>
+        <responseValues>Normal
+Mild
+Mild To Moderate
+Moderate
+Moderate To Severe
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_ProsodyAcceleratesRateWithinSegment</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Prosody: Accelerates Rate (Within Segment)</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

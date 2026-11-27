@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Measured Limb (Ankle/Calf)</description>
+        <helpText>For ankle measure 10 cm up from heel for both right and left measurements.      For calf measure 30 cm up from heel for right and left measurements.</helpText>
+        <isActive>true</isActive>
+        <name>Measured Limb (Ankle/Calf)</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Measured Limb (Ankle/Calf)</questionText>
+        <responseValues>Right Ankle
+Left Ankle
+Right Calf
+Left Calf</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>HC_CHA_v1_LLA_AnkleAndCalfCircumferenceMeasurements</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Measured Limb (Ankle/Calf)</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

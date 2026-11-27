@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>occupation</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Occupation</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_DS_v3_ProSurv_occupation</developerName>
+    <name>occupation</name>
+    <questionCategory>Demographic</questionCategory>
+    <relatedQuestion>HC_DS_v3_ProSurv_INTERVENTIONS</relatedQuestion>
+</AssessmentQuestion>

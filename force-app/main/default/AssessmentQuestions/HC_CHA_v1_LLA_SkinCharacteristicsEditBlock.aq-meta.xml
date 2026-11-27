@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin Characteristics Edit Block</description>
+        <isActive>true</isActive>
+        <name>Skin Characteristics Edit Block</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Skin Characteristics Observation</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>EditBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinCharacteristicsEditBlock</developerName>
+    <name>Skin Characteristics Edit Block</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

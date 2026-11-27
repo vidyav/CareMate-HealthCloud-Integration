@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IntegrationProviderDef xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <developerName>MCG</developerName>
+    <fileBasedApexClass>healthcloudext.HealthCareICMExternalService</fileBasedApexClass>
+    <integrationProviderAttributes>
+        <dataType>String</dataType>
+        <developerName>edition</developerName>
+        <label>Edition</label>
+        <required>true</required>
+        <stringValue>29</stringValue>
+        <trueOrFalseValue>false</trueOrFalseValue>
+    </integrationProviderAttributes>
+    <integrationProviderAttributes>
+        <dataType>String</dataType>
+        <developerName>named_credential</developerName>
+        <label>Named Credential</label>
+        <required>true</required>
+        <stringValue>MCG</stringValue>
+        <trueOrFalseValue>false</trueOrFalseValue>
+    </integrationProviderAttributes>
+    <providerLabel>MCG</providerLabel>
+    <type>Apex</type>
+</IntegrationProviderDef>

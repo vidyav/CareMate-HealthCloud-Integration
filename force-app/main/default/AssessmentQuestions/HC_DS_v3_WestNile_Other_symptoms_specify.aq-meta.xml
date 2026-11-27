@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Other symptoms, specify</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other symptoms, specify</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_WestNile_Other_symptoms_specify</developerName>
+    <name>Other symptoms, specify</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

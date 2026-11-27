@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <description>Automate common business tasks and assist users in their flow of work. Agentforce Employee Agent can search knowledge articles and other data sources. Customize it further to meet your employees’ business needs.</description>
+    <localActionLinks>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jWs000000twkv</genAiFunctionName>
+    </localActionLinks>
+    <localTopicLinks>
+        <genAiPluginName>DiseaseSurveillanceCaseMgmt_16jWs000000twkv</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>DiseaseSurveillanceCaseMgmt_16jWs000000twkv</fullName>
+        <aiPluginUtterances>
+            <developerName>utterance1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 1</masterLabel>
+            <utterance>Classify the case according to the disease definition criteria.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 2</masterLabel>
+            <utterance>Classify this case.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 3</masterLabel>
+            <utterance>Classify this case based on laboratory findings and disease definition.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 4</masterLabel>
+            <utterance>Check if this case meets the criteria for confirmation.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 5</masterLabel>
+            <utterance>Determine the status of this infectious disease case.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance6</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 6</masterLabel>
+            <utterance>Is this case confirmed or suspected?</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance7</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 7</masterLabel>
+            <utterance>Summarise the Investigation</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance8</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>utterance 8</masterLabel>
+            <utterance>Summarise the Case</utterance>
+        </aiPluginUtterances>
+        <canEscalate>false</canEscalate>
+        <description>Assists case investigators, case intake specialists, and admin managers in performing key tasks, such as case reporting, assignment, classification, managing duplicates, and summarizing public health cases and disease investigations.</description>
+        <developerName>DiseaseSurveillanceCaseMgmt_16jWs000000twkv</developerName>
+        <genAiPluginInstructions>
+            <description>1. Check the value of the currentObjectApiName context variable. If the value is Case and currentRecordId isn&apos;t empty, then retrieve the currentCaseId from the context variable currentRecordId. 2. Use currentCaseId for any references to &quot;same case&quot;, &quot;current case ID&quot;, or &quot;this case&quot; in other instructions or utterances. 3. If currentObjectApiName isn&apos;t Case or if currentRecordId is empty, ask the user to provide a case number or case ID. 4. Use the QueryRecords action to find the correct Record ID and use the Case ID in the other instructions.</description>
+            <developerName>Instruction1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Follow this instruction in the given order if a user asks for case classification. 1. If currentRecordId from the context variable of the Case object is empty, ask the user to provide a case number or case ID. 2. Use the QueryRecords action to get the correct Record ID and use the Case ID in the subsequent step. 3. Use the Case ID to call the DiseaseSurveillanceCaseClsfn action.</description>
+            <developerName>Instruction2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 2</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Always make sure that the case data is complete and accurate before proceeding with tasks such as reporting, classification, or assignment.</description>
+            <developerName>Instruction3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 3</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Don&apos;t assume duplicate cases or classification status; instead, base your suggestions solely on the factual information provided in the prompt.</description>
+            <developerName>Instruction4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 4</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If a conclusive result can&apos;t be determined, inform the user that the outcome is indeterminate and explain the reasoning behind this conclusion.</description>
+            <developerName>Instruction5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 5</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Follow this instruction in the given order if a user asks for a case summary. Check for an existing Case Record ID. If the Case Record ID is not available, ask the user to provide either a Case Number or a Case ID. Use the provided information to identify the record and set it as currentCaseId. Invoke the DiseaseSurveillanceCaseSummary action with currentCaseId. Show the summary after removing all instances of \n from the output.</description>
+            <developerName>Instruction6</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 6</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Follow this instruction in the given order if a user asks for a investigation summary. Check for an existing Disease Investigation Record ID. If the Disease Investigation Record ID is unavailable, prompt the user to provide a Disease Investigation Name or ID. Use the provided input to find the record and assign it to currentInvestigationID. Call the DiseaseInvestigationSummary action with currentInvestigationID. Show the summary after removing all instances of \n from the output.</description>
+            <developerName>Instruction7</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 7</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Follow this instruction in the given order if a user asks for a summary. Call getRecordDetails for the context variable currentRecordId. Check the recordObjectName to determine the type of record - If the recordObjectName is &quot;Case&quot;, invoke the DiseaseSurveillanceCaseSummary action. If the recordObjectName is &quot;DiseaseInvestigation&quot;, invoke the DiseaseInvestigationSummary action. If neither &quot;Case&quot; nor &quot;DiseaseInvestigation&quot; is available, ask the user to clarify whether they want a case or investigation summary.</description>
+            <developerName>Instruction8</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 8</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>UpdateRecordFields_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>IdentifyRecordByName_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>DiseaseSurveillanceCaseClsfn_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>QueryRecords_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>ExtractFieldsAndValuesFromUserInput_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>GetRecordDetails_179Ws000000ZVvN</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>DiseaseSurveillanceCaseClsfn_179Ws000000ZVvN</fullName>
+            <description>Suggests a classification for an infectious disease case as either Confirmed, Suspected, or Probable based on the lab findings and the criteria in the disease definition.</description>
+            <developerName>DiseaseSurveillanceCaseClsfn_179Ws000000ZVvN</developerName>
+            <invocationTarget>industries_hls_einstein__classifyCase</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>DiseaseSurveillanceCaseClsfn</localDeveloperName>
+            <masterLabel>Classify Disease Surveillance Cases</masterLabel>
+            <source>industries_hls_einstein__DiseaseSurveillanceCaseClsfn</source>
+        </localActions>
+        <localActions>
+            <fullName>IdentifyRecordByName_179Ws000000ZVvN</fullName>
+            <description>Searches for Salesforce CRM records by name and returns a list of matching Salesforce CRM record IDs.</description>
+            <developerName>IdentifyRecordByName_179Ws000000ZVvN</developerName>
+            <invocationTarget>identifyRecordByName</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>IdentifyRecordByName</localDeveloperName>
+            <masterLabel>Identify Record by Name</masterLabel>
+            <source>EmployeeCopilot__IdentifyRecordByName</source>
+        </localActions>
+        <localActions>
+            <fullName>UpdateRecordFields_179Ws000000ZVvN</fullName>
+            <description>Updates fields on a Salesforce CRM record. The action ExtractFieldsAndValuesFromUserInput must be called prior to this action to extract the record&apos;s fields and values.</description>
+            <developerName>UpdateRecordFields_179Ws000000ZVvN</developerName>
+            <invocationTarget>einsteinCopilotUpdateRecord</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>true</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>UpdateRecordFields</localDeveloperName>
+            <masterLabel>Update Record</masterLabel>
+            <progressIndicatorMessage>Making updates</progressIndicatorMessage>
+            <source>EmployeeCopilot__UpdateRecordFields</source>
+        </localActions>
+        <localActions>
+            <fullName>GetRecordDetails_179Ws000000ZVvN</fullName>
+            <description>Generates a text blob containing record details, including object fields and values and records from related lists.</description>
+            <developerName>GetRecordDetails_179Ws000000ZVvN</developerName>
+            <invocationTarget>getDataForGrounding</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetRecordDetails</localDeveloperName>
+            <masterLabel>Get Record Details</masterLabel>
+            <progressIndicatorMessage>Getting details</progressIndicatorMessage>
+            <source>EmployeeCopilot__GetRecordDetails</source>
+        </localActions>
+        <localActions>
+            <fullName>ExtractFieldsAndValuesFromUserInput_179Ws000000ZVvN</fullName>
+            <description>Extracts Salesforce CRM record fields and their corresponding field values from the user input. This action must run before updateRecord to convert user input to a Salesforce sObject.</description>
+            <developerName>ExtractFieldsAndValuesFromUserInput_179Ws000000ZVvN</developerName>
+            <invocationTarget>getRecordFieldsAndValues</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>ExtractFieldsAndValuesFromUserInput</localDeveloperName>
+            <masterLabel>Extract Fields And Values From User Input</masterLabel>
+            <progressIndicatorMessage>Preparing your changes</progressIndicatorMessage>
+            <source>EmployeeCopilot__ExtractFieldsAndValuesFromUserInput</source>
+        </localActions>
+        <localActions>
+            <fullName>QueryRecords_179Ws000000ZVvN</fullName>
+            <description>Finds and retrieves Salesforce CRM records based on user input and specific conditions, such as field values. This action automatically identifies the correct records and object type. e.g. &apos;Find all open opportunities created in the last 5 days sorted by created date.&apos;</description>
+            <developerName>QueryRecords_179Ws000000ZVvN</developerName>
+            <invocationTarget>queryRecords</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>QueryRecords</localDeveloperName>
+            <masterLabel>Query Records</masterLabel>
+            <source>EmployeeCopilot__QueryRecords</source>
+        </localActions>
+        <localDeveloperName>DiseaseSurveillanceCaseMgmt</localDeveloperName>
+        <masterLabel>Disease Surveillance Case Management</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to assist users in managing cases, including reporting, assignment, classification, duplicate detection, resolution, public health case summarization, and investigation summarization. You validate data, provide compliant reporting, offer task guidance, and escalate complex issues as needed. You don’t handle tasks that are not related to disease surveillance and case management.</scope>
+        <source>industries_hls_einstein__DiseaseSurveillanceCaseMgmt</source>
+    </localTopics>
+    <masterLabel>Disease Surveillance Agent</masterLabel>
+    <plannerActions>
+        <fullName>AnswerQuestionsWithKnowledge_16jWs000000twkv</fullName>
+        <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+        <developerName>AnswerQuestionsWithKnowledge_16jWs000000twkv</developerName>
+        <invocationTarget>streamKnowledgeSearch</invocationTarget>
+        <invocationTargetType>standardInvocableAction</invocationTargetType>
+        <isConfirmationRequired>false</isConfirmationRequired>
+        <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+        <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+        <masterLabel>Answer Questions with Knowledge</masterLabel>
+        <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+        <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+    </plannerActions>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

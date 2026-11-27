@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Ankle Calf Circum Measurement Count</description>
+        <isActive>true</isActive>
+        <name>Ankle Calf Circum Msmt Count</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Ankle Calf Circum Msmt Count</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_AnkleCalfCircumMsmtCount</developerName>
+    <formulaResponseDataType>Integer</formulaResponseDataType>
+    <name>Ankle Calf Circum Msmt Count</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Left Ankle Location Dup Formula1</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Left Ankle Location Dup Formula1</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_LeftAnkleLocation_Dup_Formula1</developerName>
+    <formulaResponseDataType>Integer</formulaResponseDataType>
+    <name>Left Ankle Location Dup Formula1</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

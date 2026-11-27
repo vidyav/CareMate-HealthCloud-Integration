@@ -1,0 +1,85 @@
+{
+  "type" : "experience__navigationMenu",
+  "title" : "menu",
+  "contentBody" : {
+    "experience:navigationMenuMixin" : {
+      "definition" : "experience/navigationMenuItems",
+      "children" : [ {
+        "attributes" : {
+          "icon" : {
+            "name" : "Schedule",
+            "source" : {
+              "type" : "SLDS",
+              "value" : "utility:event"
+            }
+          },
+          "label" : "Schedule"
+        },
+        "target" : {
+          "attributes" : {
+            "pageName" : "Schedule"
+          },
+          "definition" : "experience/namedPage"
+        },
+        "definition" : "experience/navigationMenuItem"
+      }, {
+        "attributes" : {
+          "icon" : {
+            "name" : "Inventory",
+            "source" : {
+              "type" : "SLDS",
+              "value" : "utility:products"
+            }
+          },
+          "label" : "Inventory"
+        },
+        "target" : {
+          "attributes" : {
+            "pageName" : "Inventory"
+          },
+          "definition" : "experience/namedPage"
+        },
+        "definition" : "experience/navigationMenuItem"
+      }, {
+        "attributes" : {
+          "icon" : {
+            "name" : "Notifications",
+            "source" : {
+              "type" : "SLDS",
+              "value" : "utility:notification"
+            }
+          },
+          "label" : "Notifications"
+        },
+        "target" : {
+          "attributes" : {
+            "pageName" : "Notifications"
+          },
+          "definition" : "experience/namedPage"
+        },
+        "definition" : "experience/navigationMenuItem"
+      }, {
+        "attributes" : {
+          "icon" : {
+            "name" : "listView",
+            "source" : {
+              "type" : "SLDS",
+              "value" : "utility:salesforce1"
+            }
+          },
+          "label" : "Broadcasted Visits"
+        },
+        "target" : {
+          "attributes" : {
+            "objectApiName" : "ScheduleBrdcstApptResource",
+            "filterName" : "BroadcastedApptResource",
+            "createNewRecord" : false
+          },
+          "definition" : "experience/objectPage"
+        },
+        "definition" : "experience/navigationMenuItem"
+      } ]
+    }
+  },
+  "urlName" : "menu"
+}

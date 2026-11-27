@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Characteristics</description>
+        <isActive>true</isActive>
+        <name>Characteristics</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Characteristics</questionText>
+        <responseValues>Dry
+Flaky
+Itchy
+Rash present
+Fragile
+Weepy
+Shiny
+Hairless
+Mottled
+Moist
+Waxy
+Inflammation
+Healed wound
+Scar
+Blister present
+Wound present
+Blanching on elevation
+Dependent rubor
+Hemosiderin staining
+Woody fibrosis
+Venous dermatitis Atrophie blanche
+Contact dermatitis
+Ankle flare
+Varicosities
+Hyperkeratosis
+Papillomatosis
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_LLA_Characteristics</developerName>
+    <name>Characteristics</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin integrity</description>
+        <isActive>true</isActive>
+        <name>Skin integrity</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Skin integrity</questionText>
+        <responseValues>Intact
+Abrasion
+Blister
+Bruised
+Incision
+Laceration
+Lesion
+Puncture
+Peeling
+Wound
+Rash
+Scar
+Burn
+Pressure Ulcer
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_Skinintegrity</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Skin integrity</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

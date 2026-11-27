@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Formula For Reported shortness of breath at rest</description>
+        <isActive>true</isActive>
+        <name>Formula For Reported shortness of breath at rest</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Formula For Reported shortness of breath at rest</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_FormulaForReportedshortnessofbreathatrest</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Formula For Reported shortness of breath at rest</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

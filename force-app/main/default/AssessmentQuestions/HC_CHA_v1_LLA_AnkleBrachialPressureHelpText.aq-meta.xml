@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Help Text</description>
+        <isActive>true</isActive>
+        <name>Ankle Brachial Pressure Index (ABPI) Reference</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;html&gt;&lt;body&gt;&lt;table width= 400 border=1px&gt;&lt;h3&gt;Ankle Brachial Pressure Index (ABPI) Reference&lt;/h3&gt; &lt;tr&gt;&lt;th padding= 10px text-align= left &gt;ABPI&lt;/th&gt; &lt;th&gt;Disease Severity&lt;/th&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;Greater than 1.40&lt;/td&gt; &lt;td&gt;Arterial calcification may be present&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;1.00 - 1.40&lt;/td&gt; &lt;td&gt;Normal Range&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;0.91 - 0.99&lt;/td&gt; &lt;td&gt;Borderline peripheral arterial disease&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;0.70 - 0.90&lt;/td&gt; &lt;td&gt;Mild peripheral arterial disease&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;0.41 - 0.69&lt;/td&gt; &lt;td&gt;Moderate peripheral arterial disease&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;Less than 0.40&lt;/td&gt; &lt;td&gt;Severe peripheral arterial disease&lt;/td&gt; &lt;/tr&gt;&lt;/table&gt;&lt;/body&gt;&lt;/html&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_AnkleBrachialPressureHelpText</developerName>
+    <name>Ankle Brachial Pressure Index (ABPI) Reference</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

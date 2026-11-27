@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Closing Mouth Formula</description>
+        <isActive>true</isActive>
+        <name>Closing Mouth Formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Closing Mouth Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_ClosingMouthFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Closing Mouth Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

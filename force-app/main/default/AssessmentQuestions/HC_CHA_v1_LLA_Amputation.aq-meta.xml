@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Amputation</description>
+        <isActive>true</isActive>
+        <name>Amputation</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Amputation</questionText>
+        <responseValues>No amputation
+Right
+Left
+Leg above knee
+Leg below knee
+Foot
+Great toe
+Second toe
+Third toe
+Fourth toe
+Fifth toe
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_LLA_Amputation</developerName>
+    <name>Amputation</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

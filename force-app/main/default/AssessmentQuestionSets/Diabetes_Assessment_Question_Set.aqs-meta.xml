@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionDeveloperNames>Have_you_already_been_diagnosed_with_diabetes</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Have_you_noticed_any_changes_in_your_vision_such_as_blurriness_or_seeing_spots</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>How_frequently_do_you_check_your_blood_sugar_levels</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>How_often_do_you_exercise_to_achieve_optimal_blood_sugar_levels</assessmentQuestionDeveloperNames>
+    <assessmentQuestionDeveloperNames>Do_you_have_a_reliable_mode_of_transportation</assessmentQuestionDeveloperNames>
+    <developerName>Diabetes_Assessment_Question_Set</developerName>
+    <name>Diabetes Assessment Question Set</name>
+</AssessmentQuestionSet>

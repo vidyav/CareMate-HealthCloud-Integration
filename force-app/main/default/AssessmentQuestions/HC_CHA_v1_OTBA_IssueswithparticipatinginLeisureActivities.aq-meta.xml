@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Issues with participating in Leisure Activities</description>
+        <isActive>true</isActive>
+        <name>Issues with participating in Leisure Activities</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Issues with participating in Leisure Activities</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_IssueswithparticipatinginLeisureActivities</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Issues with participating in Leisure Activities</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

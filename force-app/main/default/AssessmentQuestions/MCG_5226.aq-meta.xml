@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>5226</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>5226</questionText>
+        <responseValues>5226</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Select</dataType>
+    <developerName>MCG_5226</developerName>
+    <name>5226</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

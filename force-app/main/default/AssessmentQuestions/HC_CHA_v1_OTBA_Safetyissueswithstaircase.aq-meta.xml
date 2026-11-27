@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Safety issues with staircase</description>
+        <isActive>true</isActive>
+        <name>Safety issues with staircase</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Safety issues with staircase</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Safetyissueswithstaircase</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Safety issues with staircase</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

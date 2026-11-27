@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>ICM_PSG</label>
+    <permissionSets>Custom_Action_Plans</permissionSets>
+    <permissionSets>force__CRMUserPsl</permissionSets>
+    <permissionSets>force__CarePlansPermissionSetLicense</permissionSets>
+    <permissionSets>force__EinsteinAnalyticsPlusAdmin</permissionSets>
+    <permissionSets>force__HealthCloudFoundation</permissionSets>
+    <permissionSets>force__OmniStudioAdmin</permissionSets>
+    <permissionSets>force__OmniStudioUser</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

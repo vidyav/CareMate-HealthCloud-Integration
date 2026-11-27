@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Closing Mouth</description>
+        <isActive>true</isActive>
+        <name>Closing Mouth</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Closing Mouth</questionText>
+        <responseValues>No Abnormalities
+Deviation To Right
+Deviation To Left
+Impaired Range
+Impaired Strength</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_ClosingMouth</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Closing Mouth</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

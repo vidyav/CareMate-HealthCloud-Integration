@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Assessment Completion Date</description>
+        <isActive>true</isActive>
+        <name>Assessment Completion Date</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Assessment Completion Date</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_CHA_v1_OTBA_AssessmentCompletionDate</developerName>
+    <name>Assessment Completion Date</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Cold/Heat sensation finding</description>
+        <isActive>true</isActive>
+        <name>Cold/Heat sensation finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Cold/Heat sensation finding</questionText>
+        <responseValues>Normal
+Cold sensation absent
+Heat sensation absent</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_ColdHeatsensationfinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Cold/Heat sensation finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

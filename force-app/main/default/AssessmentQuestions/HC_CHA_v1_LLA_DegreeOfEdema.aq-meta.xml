@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Degree of Edema</description>
+        <helpText>+1 Trace=2mm, +2 Moderate=4mm, +3 Deep=6mm, +4 Very deep=8mm</helpText>
+        <isActive>true</isActive>
+        <name>Degree of Edema</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Degree of Edema</questionText>
+        <responseValues>Nonpitting
++1 Trace
++2 Moderate
++3 Deep
++4 Very deep</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_DegreeOfEdema</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Degree of Edema</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

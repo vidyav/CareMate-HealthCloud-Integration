@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Ankle and Calf Circumference Measurements Edit Block</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Ankle and Calf Circumference Measurements</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>EditBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_AnkleandCalfCircumferenceMeasurementsEditBlock</developerName>
+    <name>Ankle and Calf Circumference Measurements Edit Block</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

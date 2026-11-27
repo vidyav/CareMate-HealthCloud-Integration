@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the number of transgender male partners.</helpText>
+        <isActive>true</isActive>
+        <name>numberOfTransgenderMalePartners</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, indicate the number of transgender male partner(s):</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Integer</dataType>
+    <developerName>HC_DS_v3_Mpox_numberOfTransgenderM1</developerName>
+    <name>numberOfTransgenderMalePartners</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

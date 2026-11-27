@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select the number of female partners.</helpText>
+        <isActive>true</isActive>
+        <name>female_partners</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, number of female partners or description if no number is provided:</questionText>
+        <responseValues>1
+2-4
+5-9
+10+
+Refused to answer</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Integer</dataType>
+    <developerName>HC_DS_v3_Mpox_female_partners</developerName>
+    <name>female_partners</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

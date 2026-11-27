@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Location of Sharp/Dull discrimination Formula Result</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Location of Sharp/Dull discrimination Formula Result</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_OTBA_LocationofSharpDul_discriminationFormulaResult</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Location of Sharp/Dull discrimination Formula Result</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

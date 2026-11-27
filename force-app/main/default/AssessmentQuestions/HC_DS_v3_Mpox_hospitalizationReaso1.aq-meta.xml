@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Select all reasons for hospitalization.</helpText>
+        <isActive>true</isActive>
+        <name>hospitalizationReason</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, what was the reason for the hospitalization? (choose all that apply)</questionText>
+        <responseValues>Breathing problems requiring mechanical ventilation
+Breathing problems not requiring mechanical ventilation
+Treatment for secondary infection
+Pain control
+Disseminated disease
+Exacerbation of underlying condition (e.g. autoimmune or skin condition)
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_DS_v3_Mpox_hospitalizationReaso1</developerName>
+    <name>hospitalizationReason</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

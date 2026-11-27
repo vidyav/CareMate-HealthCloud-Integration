@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Articulation: Phoneme Repetition</description>
+        <isActive>true</isActive>
+        <name>Articulation: Phoneme Repetition</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Articulation: Phoneme Repetition</questionText>
+        <responseValues>Normal
+Mild
+Mild To Moderate
+Moderate
+Moderate To Severe
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_ArticulationPhonemeRepetition</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Articulation: Phoneme Repetition</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

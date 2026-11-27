@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Range of Motion Finding</description>
+        <isActive>true</isActive>
+        <name>Range of Motion Finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Range of Motion Finding</questionText>
+        <responseValues>Normal
+Decreased</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_RangeOfMotionFinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Range of Motion Finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

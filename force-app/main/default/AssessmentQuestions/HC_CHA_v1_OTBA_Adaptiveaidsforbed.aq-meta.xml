@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Adaptive aids for bed</description>
+        <isActive>true</isActive>
+        <name>Adaptive aids for bed</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Adaptive aids for bed</questionText>
+        <responseValues>No aids
+Cushion 
+Back rest
+Wedge
+Pillow(s) 
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_Adaptiveaidsforbed</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Adaptive aids for bed</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

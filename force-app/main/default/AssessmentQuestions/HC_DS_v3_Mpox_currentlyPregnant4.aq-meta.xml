@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Indicate if you are currently pregnant.</helpText>
+        <isActive>true</isActive>
+        <name>currentlyPregnant</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Are you currently pregnant?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_currentlyPregnant4</developerName>
+    <name>currentlyPregnant</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

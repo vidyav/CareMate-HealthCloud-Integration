@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Ankle and Calf Circumference Measurements Findings - Right Ankle Finding</description>
+        <isActive>true</isActive>
+        <name>Ankle and Calf Circumference Measurements Findings</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Findings (cm)</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Decimal</dataType>
+    <developerName>HC_CHA_v1_LLA_AnkleandCalfCircumferenceMeasurementsFindings</developerName>
+    <formulaResponseDataType>Decimal</formulaResponseDataType>
+    <name>Ankle and Calf Circumference Measurements Findings</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

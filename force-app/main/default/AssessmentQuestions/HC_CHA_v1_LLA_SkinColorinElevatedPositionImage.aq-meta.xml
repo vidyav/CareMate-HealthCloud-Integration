@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Skin Color in Elevated Position Image</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;img src=&quot;https://nexturn-b--c.vf.force.com/resource/1717753638000/HC_CHCA_LLA_FullBody?&quot; title=&quot;Full Body Image&quot;&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinColorinElevatedPositionImage</developerName>
+    <name>Skin Color in Elevated Position Image</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Issues In Pointing/Using Finger/Stylus Formula</description>
+        <isActive>true</isActive>
+        <name>Issues In Pointing/Using Finger/Stylus Formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Issues In Pointing/Using Finger/Stylus Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_IssuesInPointingUsingFingerStylusFormula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Issues In Pointing/Using Finger/Stylus Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

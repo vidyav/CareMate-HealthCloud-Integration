@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>antibioticUse</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Anitbiotic Use</questionText>
+        <responseValues>Yes
+No
+U</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_ProSurv_antibioticUse</developerName>
+    <name>antibioticUse</name>
+    <questionCategory>Demographic</questionCategory>
+    <relatedQuestion>HC_DS_v3_ProSurv_HOSPITALIZATION</relatedQuestion>
+</AssessmentQuestion>

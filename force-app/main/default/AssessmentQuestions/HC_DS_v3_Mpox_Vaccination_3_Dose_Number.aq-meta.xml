@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Vaccination 3 Dose Number</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>What is the Dose number of Vaccination 3?</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Mpox_Vaccination_3_Dose_Number</developerName>
+    <name>Vaccination 3 Dose Number</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

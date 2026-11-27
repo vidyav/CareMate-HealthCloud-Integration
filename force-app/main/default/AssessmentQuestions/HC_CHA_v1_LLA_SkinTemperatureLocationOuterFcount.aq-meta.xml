@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>HC_CHCA_LLA_SkinTemperatureLocationOuterFcount</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Skin Temperature Location Outer Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinTemperatureLocationOuterFcount</developerName>
+    <formulaResponseDataType>Integer</formulaResponseDataType>
+    <name>HC_CHCA_LLA_SkinTemperatureLocationOuterFcount</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

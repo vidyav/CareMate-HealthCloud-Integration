@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>exclusionLifted</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Exclusion Lifted</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_ProSurv_exclusionLifted</developerName>
+    <name>exclusionLifted</name>
+    <questionCategory>Demographic</questionCategory>
+    <relatedQuestion>HC_DS_v3_ProSurv_INTERVENTIONS</relatedQuestion>
+</AssessmentQuestion>

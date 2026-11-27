@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConversationServiceIntegrationSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <enableConvoCatchUpForAgents>false</enableConvoCatchUpForAgents>
+    <enableConvoCatchUpForServiceAssistant>false</enableConvoCatchUpForServiceAssistant>
+    <enableConvoCatchUpForSupervisors>false</enableConvoCatchUpForSupervisors>
+    <enableEndUserLanguageDetection>false</enableEndUserLanguageDetection>
+    <enableGCPTranslationContextForAgents>false</enableGCPTranslationContextForAgents>
+    <enableGCPTranslationForAgents>false</enableGCPTranslationForAgents>
+    <enableTranslationForAgents>false</enableTranslationForAgents>
+    <enableTranslationReporting>false</enableTranslationReporting>
+    <enableWriteWithAiForAgents>false</enableWriteWithAiForAgents>
+</ConversationServiceIntegrationSettings>

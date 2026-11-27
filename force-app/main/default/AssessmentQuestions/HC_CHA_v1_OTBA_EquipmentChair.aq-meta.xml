@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Equipment - Chair</description>
+        <isActive>true</isActive>
+        <name>Equipment - Chair</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Equipment - Chair</questionText>
+        <responseValues>No Equipment
+Sliding board
+Grab bar
+Super pole
+Pivot disc
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_EquipmentChair</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Equipment - Chair</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

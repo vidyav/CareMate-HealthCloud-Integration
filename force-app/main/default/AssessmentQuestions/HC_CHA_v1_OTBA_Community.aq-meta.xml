@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Community</description>
+        <isActive>true</isActive>
+        <name>Community</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Community</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Community</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Community</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

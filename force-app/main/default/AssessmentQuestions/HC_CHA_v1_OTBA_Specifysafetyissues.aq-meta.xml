@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify safety issues</description>
+        <isActive>true</isActive>
+        <name>Specify safety issues</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify safety issues</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Specifysafetyissues</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify safety issues</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

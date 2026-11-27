@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin integrity requires intervention</description>
+        <isActive>true</isActive>
+        <name>Skin integrity requires intervention</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Skin integrity requires intervention</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Skinintegrityrequiresintervention</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Skin integrity requires intervention</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Stereognosis finding</description>
+        <isActive>true</isActive>
+        <name>Stereognosis finding</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Stereognosis finding</questionText>
+        <responseValues>Normal
+Impaired
+Absent</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Stereognosisfinding</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Stereognosis finding</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Toenail Assessment Image</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;img src=&quot;https://nexturn-b--c.vf.force.com/resource/1717760457000/HC_CHCA_LLA_Foot?&quot; title=&quot;Foot Image&quot;&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_ToenailAssessmentImage</developerName>
+    <name>Toenail Assessment Image</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

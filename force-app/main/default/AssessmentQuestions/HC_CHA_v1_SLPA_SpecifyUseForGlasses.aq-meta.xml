@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify Use For Glasses</description>
+        <isActive>true</isActive>
+        <name>Specify Use For Glasses</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify Use For Glasses</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_CHA_v1_SLPA_SpecifyUseForGlasses</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify Use For Glasses</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

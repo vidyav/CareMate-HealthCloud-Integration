@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Entered-in-error Reason</description>
+        <isActive>true</isActive>
+        <name>Entered-in-error Reason</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Entered-in-error Reason</questionText>
+        <responseValues>Incorrect Patient
+Incorrect Assessment
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_EnteredinerrorReason</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Entered-in-error Reason</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

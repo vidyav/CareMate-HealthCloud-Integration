@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DocumentTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <docTempTokens>{&quot;documentTemplateTokens&quot;:[{&quot;name&quot;:&quot;quoteTotalAmount&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;category&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;currency&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;serviceName&quot;},{&quot;tokenPath&quot;:&quot;quoteList&quot;,&quot;name&quot;:&quot;quoteAmount&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;unitCount&quot;},{&quot;name&quot;:&quot;benefitTotalAmount&quot;},{&quot;name&quot;:&quot;netBalance&quot;},{&quot;tokenPath&quot;:&quot;quoteList&quot;,&quot;name&quot;:&quot;quoteName&quot;},{&quot;tokenPath&quot;:&quot;quoteList&quot;,&quot;name&quot;:&quot;currency&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;benefitAmount&quot;},{&quot;name&quot;:&quot;currency&quot;},{&quot;tokenPath&quot;:&quot;quoteList&quot;,&quot;name&quot;:&quot;status&quot;},{&quot;tokenPath&quot;:&quot;benefitList&quot;,&quot;name&quot;:&quot;unitAmount&quot;}]}</docTempTokens>
+    <documentGenerationMechanism>ServerSide</documentGenerationMechanism>
+    <fileExtension>docx</fileExtension>
+    <hasBatchableSection>false</hasBatchableSection>
+    <isActive>true</isActive>
+    <isSectionProcessed>false</isSectionProcessed>
+    <name>HomeHealthPatientBudget</name>
+    <shouldDisplayUnmappedToken>false</shouldDisplayUnmappedToken>
+    <shouldExtractEmbeddedTmplToken>false</shouldExtractEmbeddedTmplToken>
+    <status>Active</status>
+    <tokenMappingMethodType>OmniDataTransform</tokenMappingMethodType>
+    <tokenMappingType>JSON</tokenMappingType>
+    <type>MicrosoftWord</type>
+    <uniqueName>HomeHealthPatientBudget_1</uniqueName>
+    <versionNumber>1</versionNumber>
+</DocumentTemplate>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Indicate if the individual&apos;s viral load was undetectable.</helpText>
+        <isActive>true</isActive>
+        <name>viralLoadStatus</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If HIV positive, was the individual&apos;s viral load undetectable when it was last checked?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_viralLoadStatus4</developerName>
+    <name>viralLoadStatus</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

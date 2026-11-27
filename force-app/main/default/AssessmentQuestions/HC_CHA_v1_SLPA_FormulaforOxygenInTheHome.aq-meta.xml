@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Formula for Oxygen In The Home</description>
+        <isActive>true</isActive>
+        <name>Formula for Oxygen In The Home</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Formula for Oxygen In The Home</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_SLPA_FormulaforOxygenInTheHome</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Formula for Oxygen In The Home</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>Calls an action that gets the suggested assessment metadata such as the OmniProcess and External Assessment Definition records, creates a PDF from the retrieved data, and attaches the PDF to a content document.</description>
+        <name>CreateAsmtMetadataDoc</name>
+        <label>Create Assessment Metadata Document</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>createAsmtMetadataPdf</actionName>
+        <actionType>createAsmtMetadataPdf</actionType>
+        <connector>
+            <targetReference>SetOrgValueToNewContentDoc</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>contentDocumentId</name>
+            <value>
+                <elementReference>GetContentDocIdFromOrgValue.contentDocumentId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>createAsmtMetadataPdf</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <actionCalls>
+        <description>Calls an action that gets the content document ID that’s stored in the SuggestedAssmtExportDocId org value.</description>
+        <name>GetContentDocIdFromOrgValue</name>
+        <label>Get Content Document ID from Org Value</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>getSuggestedAsmtExptDocId</actionName>
+        <actionType>getSuggestedAsmtExptDocId</actionType>
+        <connector>
+            <targetReference>CreateAsmtMetadataDoc</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <nameSegment>getSuggestedAsmtExptDocId</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <actionCalls>
+        <description>Calls an action that sets the SuggestedAssmtExportDocId org value to the ID of the newly generated content document.</description>
+        <name>SetOrgValueToNewContentDoc</name>
+        <label>Set Org Value to New Content Document</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>setSuggestedAsmtExptDocId</actionName>
+        <actionType>setSuggestedAsmtExptDocId</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>contentDocumentId</name>
+            <value>
+                <elementReference>CreateAsmtMetadataDoc.contentDocumentId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>setSuggestedAsmtExptDocId</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>Create Assessment Metadata Library Document Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Create Assessment Metadata Library Document Flow</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <sourceTemplate>hc_genai_sug_assmt__CreateAssmtPdf</sourceTemplate>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>GetContentDocIdFromOrgValue</targetReference>
+        </connector>
+        <schedule>
+            <dayOfMonthToRun>0</dayOfMonthToRun>
+            <frequency>Daily</frequency>
+            <frequencyNumber>0</frequencyNumber>
+            <startDate>2026-06-01</startDate>
+            <startTime>06:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

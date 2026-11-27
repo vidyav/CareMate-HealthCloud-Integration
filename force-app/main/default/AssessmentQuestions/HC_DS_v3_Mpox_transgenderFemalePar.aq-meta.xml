@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Provide a description if the number of transgender female partners is not specified.</helpText>
+        <isActive>true</isActive>
+        <name>transgenderFemalePartnersDescription</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If yes, number of transgender female partners or description if no number is provided:</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_transgenderFemalePar</developerName>
+    <name>transgenderFemalePartnersDescription</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>HC_CHCA_OTBA_SpecifylocationTextBlock</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>&lt;p style=&quot;color: red;&quot;&gt;&lt;strong&gt;ERROR! &lt;/strong&gt;Duplicate Entries are not allowed for Specify location. Hit the &lt;strong&gt;&apos;Cancel&apos; &lt;/strong&gt;button to Abort.&lt;/p&gt;</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextBlock</dataType>
+    <developerName>HC_CHA_v1_OTBA_SpecifylocationTextBlock</developerName>
+    <name>HC_CHCA_OTBA_SpecifylocationTextBlock</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

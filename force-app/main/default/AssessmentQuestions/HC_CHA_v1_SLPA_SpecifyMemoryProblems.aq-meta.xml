@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Specify Memory Problems</description>
+        <isActive>true</isActive>
+        <name>Specify Memory Problems</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Specify Memory Problems</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_CHA_v1_SLPA_SpecifyMemoryProblems</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Specify Memory Problems</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Skin Color in Elevated Position Edit Block</description>
+        <isActive>true</isActive>
+        <name>Skin Color in Elevated Position Edit Block</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Skin Color in Elevated Position Observation</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>EditBlock</dataType>
+    <developerName>HC_CHA_v1_LLA_SkinColorinElevatedPositionEditBlock</developerName>
+    <name>Skin Color in Elevated Position Edit Block</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

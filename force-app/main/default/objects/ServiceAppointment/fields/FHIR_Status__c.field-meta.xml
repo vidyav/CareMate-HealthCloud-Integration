@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FHIR_Status__c</fullName>
+    <label>FHIR Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BOOKED</fullName>
+                <default>false</default>
+                <label>BOOKED</label>
+            </value>
+            <value>
+                <fullName>ARRIVED</fullName>
+                <default>false</default>
+                <label>ARRIVED</label>
+            </value>
+            <value>
+                <fullName>FULFILLED</fullName>
+                <default>false</default>
+                <label>FULFILLED</label>
+            </value>
+            <value>
+                <fullName>NOSHOW</fullName>
+                <default>false</default>
+                <label>NOSHOW</label>
+            </value>
+            <value>
+                <fullName>CANCELLED</fullName>
+                <default>false</default>
+                <label>CANCELLED</label>
+            </value>
+            <value>
+                <fullName>ENTERED_IN_ERROR</fullName>
+                <default>false</default>
+                <label>ENTERED_IN_ERROR</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

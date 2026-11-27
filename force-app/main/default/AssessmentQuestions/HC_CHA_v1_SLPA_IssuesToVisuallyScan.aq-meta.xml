@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Issues To Visually Scan</description>
+        <isActive>true</isActive>
+        <name>Issues To Visually Scan</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Issues To Visually Scan</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_IssuesToVisuallyScan</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Issues To Visually Scan</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

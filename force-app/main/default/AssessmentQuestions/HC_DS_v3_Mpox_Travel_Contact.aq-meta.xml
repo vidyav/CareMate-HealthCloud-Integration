@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Travel_Contact</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Did you have intimate or sexual contact with new partners on trip?</questionText>
+        <responseValues>Yes
+No
+Unknown</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_DS_v3_Mpox_Travel_Contact</developerName>
+    <name>Travel_Contact</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

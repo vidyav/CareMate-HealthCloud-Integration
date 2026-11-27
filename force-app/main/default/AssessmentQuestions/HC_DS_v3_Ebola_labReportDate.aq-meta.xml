@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter the date when the lab report was received.</helpText>
+        <isActive>true</isActive>
+        <name>labReportDate</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Lab Report Date</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Date</dataType>
+    <developerName>HC_DS_v3_Ebola_labReportDate</developerName>
+    <name>labReportDate</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

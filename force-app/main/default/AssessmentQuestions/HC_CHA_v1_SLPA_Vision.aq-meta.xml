@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Vision</description>
+        <isActive>true</isActive>
+        <name>Vision</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Vision</questionText>
+        <responseValues>Glasses
+Contact Lens
+Implants
+Prosthesis Right
+Prosthesis Left
+Impaired Right
+Impaired Left
+Impairment Both
+Blind Right Eye
+Blind Left Eye
+Blind Both Eyes
+Visual Neglect Right Eye
+Visual Neglect Left Eye
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_SLPA_Vision</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Vision</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Tone Result</description>
+        <isActive>true</isActive>
+        <name>Tone Result</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Tone Result</questionText>
+        <responseValues>Normal tone
+Hypertonicity
+Hypotonicity
+Flaccid</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_ToneResult</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Tone Result</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

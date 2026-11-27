@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Sensation formula</description>
+        <isActive>true</isActive>
+        <name>Sensation formula</name>
+        <optionSourceResponseValue>true</optionSourceResponseValue>
+        <questionText>Sensation formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_Sensationformula</developerName>
+    <formulaResponseDataType>Boolean</formulaResponseDataType>
+    <name>Sensation formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

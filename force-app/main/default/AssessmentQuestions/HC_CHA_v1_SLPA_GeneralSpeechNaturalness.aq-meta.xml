@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>General: Speech Naturalness</description>
+        <isActive>true</isActive>
+        <name>General: Speech Naturalness</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>General: Speech Naturalness</questionText>
+        <responseValues>Normal
+Mild
+Mild To Moderate
+Moderate
+Moderate To Severe
+Severe</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_GeneralSpeechNaturalness</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>General: Speech Naturalness</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

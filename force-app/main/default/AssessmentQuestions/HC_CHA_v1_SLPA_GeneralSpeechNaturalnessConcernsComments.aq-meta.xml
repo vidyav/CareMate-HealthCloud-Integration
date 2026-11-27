@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Concerns/Comments</description>
+        <isActive>true</isActive>
+        <name>General: Speech Naturalness Concerns/Comments</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Concerns/Comments</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_CHA_v1_SLPA_GeneralSpeechNaturalnessConcernsComments</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>General: Speech Naturalness Concerns/Comments</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

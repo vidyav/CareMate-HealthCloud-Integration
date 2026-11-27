@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Color in Elevated Position</description>
+        <isActive>true</isActive>
+        <name>Color in Elevated Position</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Color in Elevated Position</questionText>
+        <responseValues>Normal
+Pale 
+Red
+Blue
+Purple
+Black
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_ColorinElevatedPosition</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Color in Elevated Position</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

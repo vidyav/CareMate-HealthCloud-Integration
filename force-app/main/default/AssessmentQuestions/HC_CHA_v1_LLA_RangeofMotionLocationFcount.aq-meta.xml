@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Range of Motion Location Formula</description>
+        <isActive>true</isActive>
+        <name>Range of Motion Location Formula</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Range of Motion Location Formula</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Formula</dataType>
+    <developerName>HC_CHA_v1_LLA_RangeofMotionLocationFcount</developerName>
+    <formulaResponseDataType>Integer</formulaResponseDataType>
+    <name>Range of Motion Location Formula</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

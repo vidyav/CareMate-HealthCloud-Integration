@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Difficulties using the telephone</description>
+        <isActive>true</isActive>
+        <name>Difficulties using the telephone</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Difficulties using the telephone</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Difficultiesusingthetelephone</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Difficulties using the telephone</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

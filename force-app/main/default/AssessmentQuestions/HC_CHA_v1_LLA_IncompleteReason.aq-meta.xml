@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <isActive>true</isActive>
+        <name>Incomplete Reason</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Incomplete Reason</questionText>
+        <responseValues>Language barrier
+Communication barrier (i.e. hearing issues)
+Insufficient time/ capacity
+Cognitive barrier
+No phone
+No answer
+Urgent Patient Needs
+Cancelled at patient’s request
+Cancelled at referral source
+Change in patient condition - hospitalized
+Change in patient condition - deceased
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_LLA_IncompleteReason</developerName>
+    <name>Incomplete Reason</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

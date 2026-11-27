@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Enter additional details.</helpText>
+        <isActive>true</isActive>
+        <name>additional_details_location_of_exposure</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Please provide any additional details on the location of exposure (e.g., health care setting, large gathering, private party):</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_additional_details_l</developerName>
+    <name>additional_details_location_of_exposure</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>

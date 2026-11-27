@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Other bed aids</description>
+        <isActive>true</isActive>
+        <name>Other bed aids</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Other bed aids</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>TextArea</dataType>
+    <developerName>HC_CHA_v1_OTBA_Otherbedaids</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Other bed aids</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

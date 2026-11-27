@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Consistency Of Sputum</description>
+        <isActive>true</isActive>
+        <name>Consistency Of Sputum</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Consistency Of Sputum</questionText>
+        <responseValues>Frothy
+Thin
+Thick
+Tenacious
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_ConsistencyOfSputum</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Consistency Of Sputum</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

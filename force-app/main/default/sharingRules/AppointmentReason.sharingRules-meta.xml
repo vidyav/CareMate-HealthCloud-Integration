@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingGuestRules>
+        <fullName>Appointment_Reasons_Sharing_Settings_Guest</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Appointment Reasons Sharing Settings Guest</label>
+        <sharedTo>
+            <guestUser>SelfService</guestUser>
+        </sharedTo>
+        <criteriaItems>
+            <field>IsActive</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <includeHVUOwnedRecords>false</includeHVUOwnedRecords>
+    </sharingGuestRules>
+</SharingRules>

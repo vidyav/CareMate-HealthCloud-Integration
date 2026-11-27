@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Drink Thickness Assessment</description>
+        <isActive>true</isActive>
+        <name>Drink Thickness Assessment</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Drink Thickness Assessment</questionText>
+        <responseValues>Level 0-Thin
+Level 1-Slightly Thick/Syrup
+Level 2-Mildly Thick/Nectar
+Level 3-Moderately Thick/Honey
+Level 4-Extremely Thick/Pudding</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_SLPA_DrinkThicknessAssessment</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Drink Thickness Assessment</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Observed shortness of breath with activity</description>
+        <isActive>true</isActive>
+        <name>Observed shortness of breath with activity</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Observed shortness of breath with activity</questionText>
+        <responseValues>No
+Yes</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Radio</dataType>
+    <developerName>HC_CHA_v1_OTBA_Observedshortnessofbreathwithactivity</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Observed shortness of breath with activity</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

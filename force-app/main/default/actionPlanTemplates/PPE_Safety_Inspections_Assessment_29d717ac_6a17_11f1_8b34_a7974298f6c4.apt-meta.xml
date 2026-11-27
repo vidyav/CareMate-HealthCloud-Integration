@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>OmniAssessmentTask</itemEntityType>
+            <name>Name</name>
+            <valueLiteral>PPE Safety Inspection Assessment</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>OmniAssessmentTask</itemEntityType>
+            <name>DefinitionReferenceId</name>
+            <valueLiteral>0oskO0000000Hs5QAE</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>OmniAssessmentTask</itemEntityType>
+            <name>UniqueName</name>
+            <valueLiteral>PPE_Safety_Inspection_Assessment_51a49a6c_ce97_11ef_b8b1_89c560846682</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>1</displayOrder>
+        <isRequired>true</isRequired>
+        <itemEntityType>OmniAssessmentTask</itemEntityType>
+        <name>PPE Safety Inspection Assessment</name>
+        <uniqueName>PPE_Safety_Inspection_Assessment_bb011bec_6a17_11f1_9512_e1e968a4c3c1</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <description>PPE Safety Checklist based on Discovery Framework Assessments (Dynamic)</description>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>PPE Safety Inspections Assessment</name>
+    <status>Final</status>
+    <targetEntityType>Visit</targetEntityType>
+    <uniqueName>PPE_Safety_Inspections_Assessment_29d717ac_6a17_11f1_8b34_a7974298f6c4</uniqueName>
+</ActionPlanTemplate>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <description>Vocational</description>
+        <isActive>true</isActive>
+        <name>Vocational</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>Vocational</questionText>
+        <responseValues>Working
+Retired
+Volunteer
+Other</responseValues>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Multiselect</dataType>
+    <developerName>HC_CHA_v1_OTBA_Vocational</developerName>
+    <formulaResponseDataType>Text</formulaResponseDataType>
+    <name>Vocational</name>
+    <questionCategory>Health</questionCategory>
+</AssessmentQuestion>

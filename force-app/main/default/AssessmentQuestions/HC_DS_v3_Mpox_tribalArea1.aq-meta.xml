@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssessmentQuestion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assessmentQuestionVersion>
+        <helpText>Specify the tribal area if applicable.</helpText>
+        <isActive>true</isActive>
+        <name>tribalArea</name>
+        <optionSourceResponseValue>false</optionSourceResponseValue>
+        <questionText>If you reside in a Tribal Area, please specify:</questionText>
+        <status>Active</status>
+        <versionNumber>1</versionNumber>
+    </assessmentQuestionVersion>
+    <dataType>Text</dataType>
+    <developerName>HC_DS_v3_Mpox_tribalArea1</developerName>
+    <name>tribalArea</name>
+    <questionCategory>Demographic</questionCategory>
+</AssessmentQuestion>
