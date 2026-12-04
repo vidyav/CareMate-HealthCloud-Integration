@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reopened</fullName>
+    <columns>Name</columns>
+    <columns>Patient</columns>
+    <columns>Reopen_Reason__c</columns>
+    <columns>Appointment_Start__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Scheduling_Status__c</field>
+        <operation>equals</operation>
+        <value>REOPENED</value>
+    </filters>
+    <label>Reopened</label>
+</ListView>

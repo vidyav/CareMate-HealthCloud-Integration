@@ -1733,6 +1733,7 @@
     <types>
         <members>Appointment_Management</members>
         <members>Learning_Home</members>
+        <members>Referral_Desk</members>
         <members>standard__AIWorkbench</members>
         <members>standard__AdvancedTherapyManagement</members>
         <members>standard__AgentforceStudio</members>
@@ -2025,6 +2026,8 @@
         <members>WorkTypeAssetType.External_ID__c</members>
         <members>WorkTypeCareSpecialty.External_ID__c</members>
         <members>WorkTypeCodeSetBundle.External_ID__c</members>
+        <members>ClinicalServiceRequest.Banner_Seen_Report__c</members>
+        <members>ClinicalServiceRequest.Days_To_Booking__c</members>
         <name>CustomField</name>
     </types>
     <types>
@@ -3794,6 +3797,7 @@
         <members>SectionBlock__c</members>
         <members>Section__c</members>
         <members>Test</members>
+        <members>Referral_Desk_Dashboard</members>
         <name>CustomTab</name>
     </types>
     <types>
@@ -3812,6 +3816,8 @@
         <members>prm_winter24_dashboardsSPLIT1780894847772/</members>
         <members>prm_winter24_dashboardsSPLIT1780894847772/cmc_spring_24_cmc_home_dashboard</members>
         <members>prm_winter24_dashboardsSPLIT1780894847772/prm_winter24_ch_sales_dashboardSPLIT1780894847772</members>
+        <members>Referral_Desk_Dashboards</members>
+        <members>Referral_Desk_Dashboards/Referral_Desk_Dashboard</members>
         <name>Dashboard</name>
     </types>
     <types>
@@ -4086,6 +4092,7 @@
         <members>Utilization_Management_Case_Record_Page</members>
         <members>Utilization_Management_Home_Page</members>
         <members>Visit_Record_Page</members>
+        <members>Referral_Desk_Dashboard</members>
         <name>FlexiPage</name>
     </types>
     <types>
@@ -5852,6 +5859,11 @@
         <members>WorkTypeStepLdTimeOvride.All_WorkTypeStepLdTimeOvrides</members>
         <members>WorkTypeSvcTerrSchdPrio.All_WorkTypeSvcTerrSchdPrios</members>
         <members>WorkerCompCoverageClass.All_WorkerCompCoverageClasses</members>
+        <members>ClinicalServiceRequest.All_Open_Referrals</members>
+        <members>ClinicalServiceRequest.Awaiting_Scheduling</members>
+        <members>ClinicalServiceRequest.Booked</members>
+        <members>ClinicalServiceRequest.Needs_Staff</members>
+        <members>ClinicalServiceRequest.Reopened</members>
         <name>ListView</name>
     </types>
     <types>
@@ -6015,6 +6027,7 @@
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <members>sfdcInternalInt__sfdc_slack</members>
         <members>sfdc_aiplanner_service_permset</members>
+        <members>Referral_Desk_User</members>
         <name>PermissionSet</name>
     </types>
     <types>
@@ -6318,6 +6331,13 @@
         <members>unfiled$public/flow_orchestration_step_run_ootb_report_two_four_eight</members>
         <members>unfiled$public/flow_orchestration_work_item_ootb_report_two_four_eight</members>
         <members>unfiled$public/flow_screen_prebuilt_report</members>
+        <members>Referral_Desk_Reports</members>
+        <members>Referral_Desk_Reports/RD_Referrals_by_Status</members>
+        <members>Referral_Desk_Reports/RD_Needs_Staff_by_Reason</members>
+        <members>Referral_Desk_Reports/RD_Banner_Seen_vs_Not</members>
+        <members>Referral_Desk_Reports/RD_Average_Days_to_Booking</members>
+        <members>Referral_Desk_Reports/RD_Booked_Completed_Reopened</members>
+        <members>Referral_Desk_Reports/RD_Open_Cases_in_Referral_Followup</members>
         <name>Report</name>
     </types>
     <types>
@@ -6342,6 +6362,7 @@
         <members>prm_total_portal_login_crt</members>
         <members>prm_unique_portal_crt</members>
         <members>screen_flows_prebuilt_crt</members>
+        <members>Referral_Desk_Referrals</members>
         <name>ReportType</name>
     </types>
     <types>

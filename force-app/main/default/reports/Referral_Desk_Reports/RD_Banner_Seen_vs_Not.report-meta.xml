@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>ClinicalServiceRequest$Name</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Patient</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Specialty_Display__c</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Priority</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Scheduling_Status__c</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Banner_Seen_At__c</field>
+    </columns>
+    <description>Referrals grouped by whether Banner Seen At is set (Seen / Not seen).</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <field>ClinicalServiceRequest$Banner_Seen_Report__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Banner Seen vs Not</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Referral_Desk_Referrals__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>ClinicalServiceRequest$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

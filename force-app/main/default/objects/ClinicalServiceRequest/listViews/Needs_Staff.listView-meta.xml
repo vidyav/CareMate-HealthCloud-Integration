@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Needs_Staff</fullName>
+    <columns>Name</columns>
+    <columns>Patient</columns>
+    <columns>Escalation_Reason__c</columns>
+    <columns>Escalated_At__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Scheduling_Status__c</field>
+        <operation>equals</operation>
+        <value>NEEDS_STAFF,DECLINED</value>
+    </filters>
+    <label>Needs staff</label>
+</ListView>

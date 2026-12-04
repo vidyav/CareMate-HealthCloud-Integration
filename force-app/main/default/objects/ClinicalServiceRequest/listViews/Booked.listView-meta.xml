@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Booked</fullName>
+    <columns>Name</columns>
+    <columns>Patient</columns>
+    <columns>Appointment_Start__c</columns>
+    <columns>Preferred_Practitioner_Ref__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Scheduling_Status__c</field>
+        <operation>equals</operation>
+        <value>BOOKED</value>
+    </filters>
+    <label>Booked</label>
+</ListView>

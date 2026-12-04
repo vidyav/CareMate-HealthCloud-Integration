@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Awaiting_Scheduling</fullName>
+    <columns>Name</columns>
+    <columns>Patient</columns>
+    <columns>Specialty_Display__c</columns>
+    <columns>Priority</columns>
+    <columns>Scheduling_Status__c</columns>
+    <columns>Banner_Seen_At__c</columns>
+    <columns>Window_End__c</columns>
+    <columns>Appointment_Start__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Scheduling_Status__c</field>
+        <operation>equals</operation>
+        <value>AWAITING_SCHEDULING,PATIENT_NOTIFIED</value>
+    </filters>
+    <label>Awaiting scheduling</label>
+</ListView>

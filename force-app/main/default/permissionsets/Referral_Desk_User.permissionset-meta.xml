@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>Referral_Desk</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description>Access to the Referral Desk app, its dashboard tab and the dashboard formula fields.</description>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>ClinicalServiceRequest.Banner_Seen_Report__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>ClinicalServiceRequest.Days_To_Booking__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Referral Desk User</label>
+    <tabSettings>
+        <tab>Referral_Desk_Dashboard</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>

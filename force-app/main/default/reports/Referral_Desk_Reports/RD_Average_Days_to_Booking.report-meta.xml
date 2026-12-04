@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>ClinicalServiceRequest$Name</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Patient</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Scheduling_Status__c</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Window_Start__c</field>
+    </columns>
+    <columns>
+        <field>ClinicalServiceRequest$Appointment_Start__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Average</aggregateTypes>
+        <field>ClinicalServiceRequest$Days_To_Booking__c</field>
+    </columns>
+    <description>Days from Window Start to booked Appointment Start, for referrals with an appointment.</description>
+    <filter>
+        <criteriaItems>
+            <column>ClinicalServiceRequest$Days_To_Booking__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value></value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Average Days to Booking</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Referral_Desk_Referrals__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>ClinicalServiceRequest$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

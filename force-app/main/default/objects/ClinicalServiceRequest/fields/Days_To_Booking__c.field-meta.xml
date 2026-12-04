@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Days_To_Booking__c</fullName>
+    <description>Days from Window Start to the booked Appointment Start. Blank until an appointment is booked. Used by the Referral Desk dashboard.</description>
+    <externalId>false</externalId>
+    <formula>IF(OR(ISBLANK(Appointment_Start__c), ISBLANK(Window_Start__c)), NULL, DATEVALUE(Appointment_Start__c) - Window_Start__c)</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Days To Booking</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>1</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>
