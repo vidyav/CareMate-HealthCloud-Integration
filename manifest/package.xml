@@ -40,6 +40,8 @@
     <types>
         <members>CareMateGateway</members>
         <members>CareMateGatewayTest</members>
+        <members>CareMateWebhookQueueable</members>
+        <members>CareMateWebhookTest</members>
         <members>ChangePasswordController</members>
         <members>ChangePasswordControllerTest</members>
         <members>CommunitiesLandingController</members>
@@ -112,6 +114,7 @@
         <name>ApexPage</name>
     </types>
     <types>
+        <members>CareMateReferralEventTrigger</members>
         <members>RosterEntitiesCreationTrigger</members>
         <name>ApexTrigger</name>
     </types>
@@ -1779,6 +1782,7 @@
         <members>standard__Sales</members>
         <members>standard__SalesCloudMobile</members>
         <members>standard__SalesforceCMS</members>
+        <members>standard__ScaleTestApp</members>
         <members>standard__Service</members>
         <members>standard__ServiceConsole</members>
         <members>standard__Shield</members>
@@ -1822,6 +1826,25 @@
         <members>Callout_Log__c.Last_Error_c__c</members>
         <members>CareBarrier.External_ID__c</members>
         <members>CareBarrierType.External_ID__c</members>
+        <members>CareMate_Referral_Event__e.Appointment_Ref__c</members>
+        <members>CareMate_Referral_Event__e.Appointment_Start__c</members>
+        <members>CareMate_Referral_Event__e.Banner_Seen_At__c</members>
+        <members>CareMate_Referral_Event__e.Escalated_At__c</members>
+        <members>CareMate_Referral_Event__e.Escalation_Reason__c</members>
+        <members>CareMate_Referral_Event__e.Event_Id__c</members>
+        <members>CareMate_Referral_Event__e.Event_Type__c</members>
+        <members>CareMate_Referral_Event__e.Occurred_At__c</members>
+        <members>CareMate_Referral_Event__e.Patient_Ref__c</members>
+        <members>CareMate_Referral_Event__e.Preferred_Practitioner_Ref__c</members>
+        <members>CareMate_Referral_Event__e.Priority__c</members>
+        <members>CareMate_Referral_Event__e.Referral_Ref__c</members>
+        <members>CareMate_Referral_Event__e.Reopen_Reason__c</members>
+        <members>CareMate_Referral_Event__e.Scheduling_Status__c</members>
+        <members>CareMate_Referral_Event__e.Snooze_Until__c</members>
+        <members>CareMate_Referral_Event__e.Specialty_Code__c</members>
+        <members>CareMate_Referral_Event__e.Specialty_Display__c</members>
+        <members>CareMate_Referral_Event__e.Window_End__c</members>
+        <members>CareMate_Referral_Event__e.Window_Start__c</members>
         <members>CareObservation.External_ID__c</members>
         <members>CarePlan.External_ID__c</members>
         <members>CarePlanTemplate.External_ID__c</members>
@@ -1833,6 +1856,8 @@
         <members>CareTaxonomy.External_ID__c</members>
         <members>Case.External_ID__c</members>
         <members>Case.Patient_Aware__c</members>
+        <members>Case.Reason_Code__c</members>
+        <members>Case.Referral_Follow_up__c</members>
         <members>Case.Referral__c</members>
         <members>ClinicalEncounter.External_ID__c</members>
         <members>ClinicalMeasure.External_Id__c</members>
@@ -1841,15 +1866,19 @@
         <members>ClinicalServiceRequest.Appointment_Start__c</members>
         <members>ClinicalServiceRequest.Banner_Seen_At__c</members>
         <members>ClinicalServiceRequest.Escalated_At__c</members>
+        <members>ClinicalServiceRequest.Escalation_Reason__c</members>
         <members>ClinicalServiceRequest.External_ID__c</members>
+        <members>ClinicalServiceRequest.FHIR_Referral_ID__c</members>
         <members>ClinicalServiceRequest.FHIR_ServiceRequest_Id__c</members>
         <members>ClinicalServiceRequest.Last_CareMate_Update__c</members>
         <members>ClinicalServiceRequest.Preferred_Practitioner_Ref__c</members>
         <members>ClinicalServiceRequest.Reopen_Reason__c</members>
+        <members>ClinicalServiceRequest.Routine_Escalation_Hours__c</members>
         <members>ClinicalServiceRequest.Scheduling_Status__c</members>
         <members>ClinicalServiceRequest.Snooze_Until__c</members>
         <members>ClinicalServiceRequest.Specialty_Code__c</members>
         <members>ClinicalServiceRequest.Specialty_Display__c</members>
+        <members>ClinicalServiceRequest.Urgent_Escalation_Time__c</members>
         <members>ClinicalServiceRequest.Window_End__c</members>
         <members>ClinicalServiceRequest.Window_Start__c</members>
         <members>ClinicalServiceRequestDetail.External_ID__c</members>
@@ -1929,12 +1958,12 @@
         <members>MemberPlan.External_ID__c</members>
         <members>OperatingHours.External_ID__c</members>
         <members>Opportunity.External_ID__c</members>
-        <!--<members>Opportunity__hd.Amount__c</members>
+        <members>Opportunity__hd.Amount__c</members>
         <members>Opportunity__hd.CloseDate__c</members>
         <members>Opportunity__hd.ForecastCategoryName__c</members>
         <members>Opportunity__hd.NextStep__c</members>
         <members>Opportunity__hd.Probability__c</members>
-        <members>Opportunity__hd.StageName__c</members>-->
+        <members>Opportunity__hd.StageName__c</members>
         <members>Page__c.Active__c</members>
         <members>Page__c.Type__c</members>
         <members>PersonLanguage.External_ID__c</members>
@@ -1953,6 +1982,9 @@
         <members>RegulatoryAuthority.External_ID__c</members>
         <members>RegulatoryAuthorizationType.External_ID__c</members>
         <members>RegulatoryCode.External_ID__c</members>
+        <members>Scheduling_Config_Time__c.Routine_Escalation_Hours__c</members>
+        <members>Scheduling_Config_Time__c.Urgent_Escalation_Hours__c</members>
+        <members>Scheduling_Config__mdt.Urgent_Escalation_Hours__c</members>
         <members>SectionBlock__c.Block__c</members>
         <members>SectionBlock__c.Order_Sequence__c</members>
         <members>SectionBlock__c.Section__c</members>
@@ -1964,6 +1996,7 @@
         <members>Section__c.Video_Link__c</members>
         <members>ServiceAppointment.FHIR_Appointment_Id__c</members>
         <members>ServiceAppointment.FHIR_Status__c</members>
+        <members>ServiceAppointment.FHIR_Version__c</members>
         <members>ServiceAppointment.Location_Display__c</members>
         <members>ServiceAppointment.Practitioner_Display__c</members>
         <members>ServiceAppointment.Referral__c</members>
@@ -2226,6 +2259,7 @@
         <members>CareGapCampaign</members>
         <members>CareGapCriteriaResult</members>
         <members>CareInterventionType</members>
+        <members>CareMate_Referral_Event__e</members>
         <members>CareMetricTarget</members>
         <members>CareObservation</members>
         <members>CareObservationComponent</members>
@@ -2998,6 +3032,8 @@
         <members>SchedulingConstraint</members>
         <members>SchedulingWorkspace</members>
         <members>SchedulingWorkspaceTerritory</members>
+        <members>Scheduling_Config_Time__c</members>
+        <members>Scheduling_Config__mdt</members>
         <members>Scorecard</members>
         <members>ScorecardAssociation</members>
         <members>ScorecardMetric</members>
@@ -3244,6 +3280,7 @@
         <members>AssignedResource-zh_TW</members>
         <members>Block__c-en_US</members>
         <members>Callout_Log__c-en_US</members>
+        <members>CareMate_Referral_Event__e-en_US</members>
         <members>DynamicLink__c-en_US</members>
         <members>FSL__Criteria__c-bg</members>
         <members>FSL__Criteria__c-cs</members>
@@ -3602,6 +3639,8 @@
         <members>ResourceAbsence-vi</members>
         <members>ResourceAbsence-zh_CN</members>
         <members>ResourceAbsence-zh_TW</members>
+        <members>Scheduling_Config_Time__c-en_US</members>
+        <members>Scheduling_Config__mdt-en_US</members>
         <members>SectionBlock__c-en_US</members>
         <members>Section__c-en_US</members>
         <members>ServiceAppointment-bg</members>
@@ -3968,6 +4007,7 @@
         <name>ExternalClientApplication</name>
     </types>
     <types>
+        <members>CareMate_Webhook_Auth</members>
         <members>MCG</members>
         <name>ExternalCredential</name>
     </types>
@@ -4049,12 +4089,16 @@
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>CSR_Reopened</members>
+        <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
         <members>Create_Assessment_Metadata_Library_Document_Flow</members>
         <members>Create_Billable_Product_Details_Flow</members>
         <members>Create_Home_Visit_Dependency</members>
         <members>Create_Referral_Edit</members>
         <members>Create_Report_Flow</members>
+        <members>Escalate_Now_Add_Need_staff</members>
+        <members>Escalation_Refferal_Flow</members>
         <members>HLS_Home_Health_Custom_Benefit</members>
         <members>HLS_Home_Health_Custom_Quote</members>
         <members>HomeHealth_Add_Patient_Medication_for_Home_Visits</members>
@@ -4069,22 +4113,29 @@
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referral_Scheduling_Events</members>
+        <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
+        <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>
         <name>Flow</name>
     </types>
     <types>
+        <members>CSR_Reopened</members>
+        <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
         <members>Create_Assessment_Metadata_Library_Document_Flow</members>
         <members>Create_Billable_Product_Details_Flow</members>
         <members>Create_Home_Visit_Dependency</members>
         <members>Create_Referral_Edit</members>
         <members>Create_Report_Flow</members>
+        <members>Escalate_Now_Add_Need_staff</members>
+        <members>Escalation_Refferal_Flow</members>
         <members>HLS_Home_Health_Custom_Benefit</members>
         <members>HLS_Home_Health_Custom_Quote</members>
         <members>HomeHealth_Add_Patient_Medication_for_Home_Visits</members>
@@ -4099,10 +4150,13 @@
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referral_Scheduling_Events</members>
+        <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
+        <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>
@@ -4736,6 +4790,7 @@
         <members>SchedulingRule-Scheduling Rule Layout</members>
         <members>SchedulingWorkspace-Scheduling Workspace Layout</members>
         <members>SchedulingWorkspaceTerritory-Scheduling Workspace Territory Layout</members>
+        <members>Scheduling_Config__mdt-Scheduling_Config Layout</members>
         <members>ScoreCategory-Score Category Layout</members>
         <members>Scorecard-Scorecard Layout</members>
         <members>ScorecardAssociation-Scorecard Association Layout</members>
@@ -5079,6 +5134,7 @@
         <members>Case.HLS_UM_MD_Review_Case</members>
         <members>Case.MyCases</members>
         <members>Case.MyOpenCases</members>
+        <members>Case.Referral_Followup_Case</members>
         <members>Case.Roster_Cases</members>
         <members>CaseGatewayRequest.All_CaseGatewayRequests</members>
         <members>CaseParticipant.All_CaseParticipants</members>
@@ -5870,6 +5926,7 @@
         <name>ModerationRule</name>
     </types>
     <types>
+        <members>CareMate_Webhook</members>
         <members>IAMNameCredential</members>
         <members>MCG</members>
         <members>cerner</members>
@@ -6062,6 +6119,7 @@
         <members>HLS_UM_Clinical_Review</members>
         <members>HLS_UM_Intake</members>
         <members>HLS_UM_MD_Review</members>
+        <members>Referral_Followup</members>
         <name>Queue</name>
     </types>
     <types>
@@ -6073,6 +6131,7 @@
         <members>Case.CloseCaseLightning</members>
         <members>Case.LogACall</members>
         <members>Case.NewChildCase</members>
+        <members>ClinicalServiceRequest.Escalate_Now</members>
         <members>CollaborationGroup.NewGroupMember</members>
         <members>CollaborationGroup.NewGroupRecord</members>
         <members>FeedItem.NewTaskFromFeedItem</members>
@@ -6127,6 +6186,7 @@
         <members>Case.HomeHealth</members>
         <members>Case.PreAuthorization</members>
         <members>Case.Public_Health_Case</members>
+        <members>Case.Referral_Follow_up</members>
         <members>Case.Roster</members>
         <members>Contract.Provider</members>
         <members>DynamicLink__c.APINamePage</members>
@@ -7676,12 +7736,16 @@
         <name>WorkflowFieldUpdate</name>
     </types>
     <types>
+        <members>CSR_Reopened</members>
+        <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
         <members>Create_Assessment_Metadata_Library_Document_Flow</members>
         <members>Create_Billable_Product_Details_Flow</members>
         <members>Create_Home_Visit_Dependency</members>
         <members>Create_Referral_Edit</members>
         <members>Create_Report_Flow</members>
+        <members>Escalate_Now_Add_Need_staff</members>
+        <members>Escalation_Refferal_Flow</members>
         <members>HLS_Home_Health_Custom_Benefit</members>
         <members>HLS_Home_Health_Custom_Quote</members>
         <members>HomeHealth_Add_Patient_Medication_for_Home_Visits</members>
@@ -7696,10 +7760,13 @@
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referral_Scheduling_Events</members>
+        <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
+        <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>

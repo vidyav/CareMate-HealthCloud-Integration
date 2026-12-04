@@ -70,6 +70,10 @@
                 <behavior>Edit</behavior>
                 <field>Location_Display__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>FHIR_Version__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>

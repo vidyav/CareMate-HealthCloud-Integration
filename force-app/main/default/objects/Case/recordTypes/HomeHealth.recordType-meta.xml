@@ -58,6 +58,45 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>Reason_Code__c</picklist>
+        <values>
+            <fullName>BOOKING_FAILED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOT_BOOKED_IN_TIME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO_SCHEDULE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO_SLOTS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OUT_OF_SCOPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PATIENT_AWARE_UNBOOKED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PATIENT_DECLINED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PATIENT_PREFERS_CALL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REVOKED_BY_CLINICIAN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>Type</picklist>
         <values>
             <fullName>Feature Request</fullName>

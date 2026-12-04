@@ -26,4 +26,8 @@
         <masterLabel>NOSHOW</masterLabel>
         <translation><!-- NOSHOW --></translation>
     </picklistValues>
+    <picklistValues>
+        <masterLabel>Scheduled</masterLabel>
+        <translation><!-- Scheduled --></translation>
+    </picklistValues>
 </CustomFieldTranslation>

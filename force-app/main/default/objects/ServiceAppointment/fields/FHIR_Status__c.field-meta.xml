@@ -39,6 +39,11 @@
                 <default>false</default>
                 <label>ENTERED_IN_ERROR</label>
             </value>
+            <value>
+                <fullName>Scheduled</fullName>
+                <default>false</default>
+                <label>Scheduled</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
