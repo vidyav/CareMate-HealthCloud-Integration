@@ -134,18 +134,26 @@
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>
         <customTabListAdditionalFields>PreviousClaimPayoutPlan</customTabListAdditionalFields>
         <customTabListAdditionalFields>Claim</customTabListAdditionalFields>
+        <customTabListAdditionalFields>PaymentType</customTabListAdditionalFields>
+        <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedDate</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedBy</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>PreviousClaimPayoutPlan</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>Claim</lookupDialogsAdditionalFields>
+        <lookupDialogsAdditionalFields>PaymentType</lookupDialogsAdditionalFields>
+        <lookupDialogsAdditionalFields>Status</lookupDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedDate</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedBy</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>PreviousClaimPayoutPlan</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>Claim</lookupPhoneDialogsAdditionalFields>
+        <lookupPhoneDialogsAdditionalFields>PaymentType</lookupPhoneDialogsAdditionalFields>
+        <lookupPhoneDialogsAdditionalFields>Status</lookupPhoneDialogsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedDate</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>PreviousClaimPayoutPlan</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Claim</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>PaymentType</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>Status</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

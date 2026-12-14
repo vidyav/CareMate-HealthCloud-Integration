@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        <content>Contact_Center_Person_Account_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>Account</pageOrSobjectType>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        <content>Referral_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>ClinicalServiceRequest</pageOrSobjectType>
+    </actionOverrides>
     <brand>
         <headerColor>#0070D2</headerColor>
         <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
@@ -12,23 +30,41 @@
     <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
     <label>Referral Desk</label>
     <navType>Console</navType>
-    <tabs>standard-ClinicalServiceRequest</tabs>
-    <tabs>standard-Case</tabs>
-    <tabs>standard-Account</tabs>
+    <profileActionOverrides>
+        <actionName>View</actionName>
+        <content>Person_Account_Record_Page_IAM</content>
+        <formFactor>Large</formFactor>
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        <recordType>PersonAccount.PersonAccount</recordType>
+        <type>Flexipage</type>
+        <profile>Standard</profile>
+    </profileActionOverrides>
+    <profileActionOverrides>
+        <actionName>View</actionName>
+        <content>Person_Account_Record_Page_IAM</content>
+        <formFactor>Large</formFactor>
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        <recordType>PersonAccount.PersonAccount</recordType>
+        <type>Flexipage</type>
+        <profile>Admin</profile>
+    </profileActionOverrides>
     <tabs>Referral_Desk_Dashboard</tabs>
+    <tabs>Referral_Account</tabs>
+    <tabs>Referrals</tabs>
+    <tabs>Referral_Followup_Cases</tabs>
     <uiType>Lightning</uiType>
     <workspaceConfig>
         <mappings>
-            <tab>standard-ClinicalServiceRequest</tab>
-        </mappings>
-        <mappings>
-            <tab>standard-Case</tab>
-        </mappings>
-        <mappings>
-            <tab>standard-Account</tab>
+            <tab>Referral_Account</tab>
         </mappings>
         <mappings>
             <tab>Referral_Desk_Dashboard</tab>
+        </mappings>
+        <mappings>
+            <tab>Referral_Followup_Cases</tab>
+        </mappings>
+        <mappings>
+            <tab>Referrals</tab>
         </mappings>
     </workspaceConfig>
 </CustomApplication>

@@ -33,6 +33,8 @@
     <enableSolutionInlineCategory>true</enableSolutionInlineCategory>
     <enableSolutionShortSummary>true</enableSolutionShortSummary>
     <enableSuggestedSolutions>true</enableSuggestedSolutions>
+    <enableSwarmContributionAnalysis>false</enableSwarmContributionAnalysis>
+    <enableSwarmSummarization>false</enableSwarmSummarization>
     <escalateCaseBefore>false</escalateCaseBefore>
     <hidePublicInCaseComment>false</hidePublicInCaseComment>
     <keepRecordTypeOnAssignmentRule>true</keepRecordTypeOnAssignmentRule>

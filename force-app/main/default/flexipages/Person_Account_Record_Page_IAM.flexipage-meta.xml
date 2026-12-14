@@ -128,6 +128,16 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
+                <componentName>force:detailPanel</componentName>
+                <identifier>force_detailPanel</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>detailTabContent</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
                 <componentInstanceProperties>
                     <name>displayOption</name>
                     <value>BOTH</value>
@@ -228,6 +238,16 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
+                <componentName>forceChatter:recordFeedContainer</componentName>
+                <identifier>forceChatter_recordFeedContainer</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>feedTabContent</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
                 <componentInstanceProperties>
                     <name>active</name>
                     <value>true</value>
@@ -265,6 +285,77 @@
         <itemInstances>
             <componentInstance>
                 <componentInstanceProperties>
+                    <name>allowMultiSlot</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>appointmentGuidanceLabel</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>assetResultFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>assetSearchFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>autoStartApptGuidance</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>distanceUnit</name>
+                    <value>Miles</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>flowName</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>hideAdvancedSearch</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isGroupSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isMultiResourceSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isRecurringSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isTimeZoneManagementEnabled</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>providerResultFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>providerSearchFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>schedulingOptions</name>
+                    <value>Provider</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>showAppointmentList</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>showProviderBadge</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>splashScreen</name>
+                </componentInstanceProperties>
+                <componentName>healthcloud:appointmentConsole</componentName>
+                <identifier>healthcloud_appointmentConsole2</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
                     <name>label</name>
                     <value>Tabs</value>
                 </componentInstanceProperties>
@@ -292,26 +383,6 @@
         </itemInstances>
         <name>main</name>
         <type>Region</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentName>force:detailPanel</componentName>
-                <identifier>force_detailPanel</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>detailTabContent</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentName>forceChatter:recordFeedContainer</componentName>
-                <identifier>forceChatter_recordFeedContainer</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>feedTabContent</name>
-        <type>Facet</type>
     </flexiPageRegions>
     <masterLabel>Person Account Record Page (IAM)</masterLabel>
     <sobjectType>Account</sobjectType>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AbsenceCategory</fullName>
+    <inlineHelpText>Extends the possible options for the user to select the type of the resource absence, for In-office and In-field. This value should add the notion of movable / unmovable to the user and how the engine will treat it from scheduling perspective.</inlineHelpText>
+    <trackHistory>false</trackHistory>
+</CustomField>

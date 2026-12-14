@@ -18,9 +18,22 @@
     <columns>
         <field>ClinicalServiceRequest$Banner_Seen_At__c</field>
     </columns>
+    <customDetailFormulas>
+        <calculatedFormula>&quot;Total&quot;</calculatedFormula>
+        <dataType>Text</dataType>
+        <developerName>CDF1</developerName>
+        <label>All Referals</label>
+        <scale>2</scale>
+    </customDetailFormulas>
     <description>Referrals grouped by whether Banner Seen At is set (Seen / Not seen).</description>
     <format>Summary</format>
     <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>CDF1</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
         <field>ClinicalServiceRequest$Banner_Seen_Report__c</field>
         <sortOrder>Asc</sortOrder>
     </groupingsDown>

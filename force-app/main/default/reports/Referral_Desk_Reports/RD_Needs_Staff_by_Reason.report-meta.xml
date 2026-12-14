@@ -28,10 +28,15 @@
     </filter>
     <format>Summary</format>
     <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
         <field>Case.Reason_Code__c</field>
         <sortOrder>Asc</sortOrder>
     </groupingsDown>
     <name>Needs Staff by Reason</name>
+    <params>
+        <name>units</name>
+        <value>m</value>
+    </params>
     <params>
         <name>co</name>
         <value>1</value>

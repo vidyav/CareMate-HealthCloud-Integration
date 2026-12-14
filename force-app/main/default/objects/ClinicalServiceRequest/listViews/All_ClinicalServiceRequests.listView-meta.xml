@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_ClinicalServiceRequests</fullName>
+    <columns>Name</columns>
+    <columns>Patient</columns>
+    <columns>RequestCode</columns>
+    <columns>Encounter</columns>
+    <columns>Status</columns>
+    <columns>Type</columns>
+    <columns>Priority</columns>
+    <columns>Scheduling_Status__c</columns>
+    <columns>CreatedDate</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Clinical Service Requests</label>
+</ListView>

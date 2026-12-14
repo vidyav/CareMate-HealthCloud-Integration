@@ -149,42 +149,20 @@
         <connector>
             <targetReference>Publish_CareMate_Event</targetReference>
         </connector>
-        <filterLogic>(1 OR 2 OR 3 OR  4 ) AND 5</filterLogic>
-        <filters>
-            <field>Scheduling_Status__c</field>
-            <operator>EqualTo</operator>
-            <value>
-                <stringValue>AWAITING_SCHEDULING</stringValue>
-            </value>
-        </filters>
-        <filters>
-            <field>Scheduling_Status__c</field>
-            <operator>EqualTo</operator>
-            <value>
-                <stringValue>REOPENED</stringValue>
-            </value>
-        </filters>
-        <filters>
-            <field>Scheduling_Status__c</field>
-            <operator>EqualTo</operator>
-            <value>
-                <stringValue>CANCELLED</stringValue>
-            </value>
-        </filters>
-        <filters>
-            <field>Scheduling_Status__c</field>
-            <operator>EqualTo</operator>
-            <value>
-                <stringValue>BOOKING_IN_PROGRESS</stringValue>
-            </value>
-        </filters>
-        <filters>
-            <field>Scheduling_Status__c</field>
-            <operator>IsChanged</operator>
-            <value>
-                <booleanValue>true</booleanValue>
-            </value>
-        </filters>
+        <filterFormula>AND(
+  OR(
+    ISNEW(),
+    ISCHANGED({!$Record.Scheduling_Status__c})
+  ),
+  OR(
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;AWAITING_SCHEDULING&quot;),
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;REOPENED&quot;),
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;CANCELLED&quot;),
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;BOOKING_IN_PROGRESS&quot;),
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;ON_HOLD&quot;),
+    ISPICKVAL({!$Record.Scheduling_Status__c}, &quot;NEEDS_STAFF&quot;)
+  )
+)</filterFormula>
         <object>ClinicalServiceRequest</object>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>

@@ -4,7 +4,6 @@
     <description>Days from Window Start to the booked Appointment Start. Blank until an appointment is booked. Used by the Referral Desk dashboard.</description>
     <externalId>false</externalId>
     <formula>IF(OR(ISBLANK(Appointment_Start__c), ISBLANK(Window_Start__c)), NULL, DATEVALUE(Appointment_Start__c) - Window_Start__c)</formula>
-    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
     <label>Days To Booking</label>
     <precision>18</precision>
     <required>false</required>

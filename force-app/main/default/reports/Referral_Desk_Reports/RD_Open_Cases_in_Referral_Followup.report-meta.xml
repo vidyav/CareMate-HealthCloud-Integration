@@ -7,9 +7,6 @@
         <field>SUBJECT</field>
     </columns>
     <columns>
-        <field>STATUS</field>
-    </columns>
-    <columns>
         <field>Case.Reason_Code__c</field>
     </columns>
     <columns>
@@ -25,7 +22,7 @@
             <columnToColumn>false</columnToColumn>
             <isUnlocked>true</isUnlocked>
             <operator>equals</operator>
-            <value>False</value>
+            <value>0</value>
         </criteriaItems>
         <criteriaItems>
             <column>OWNER</column>
@@ -36,8 +33,17 @@
         </criteriaItems>
         <language>en_US</language>
     </filter>
-    <format>Tabular</format>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>STATUS</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
     <name>Open Cases in Referral Followup</name>
+    <params>
+        <name>units</name>
+        <value>m</value>
+    </params>
     <params>
         <name>co</name>
         <value>1</value>

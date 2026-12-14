@@ -1,0 +1,5 @@
+<apex:page standardController="ClinicalServiceRequest">
+    <script>
+        window.top.location.href = '/lightning/r/ClinicalServiceRequest/{!ClinicalServiceRequest.Id}/view';
+    </script>
+</apex:page>

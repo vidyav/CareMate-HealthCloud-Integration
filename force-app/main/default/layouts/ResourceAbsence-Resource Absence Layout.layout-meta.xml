@@ -37,6 +37,10 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Required</behavior>
+                <field>AbsenceCategory</field>
+            </layoutItems>
+            <layoutItems>
+                <behavior>Required</behavior>
                 <field>Type</field>
             </layoutItems>
         </layoutColumns>

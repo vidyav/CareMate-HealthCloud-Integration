@@ -1274,7 +1274,7 @@ private static void upsertCareServiceVisit(
         newCase.Reason = reasonCode;
         newCase.AccountId = csr.PatientId;
         newCase.Reason_Code__c = reasonCode;
-
+        newCase.Clinical_Service_Request__c = csr.Id;
         newCase.Description =
             'Referral requires staff intervention.\n' +
             'ServiceRequest ID: ' +

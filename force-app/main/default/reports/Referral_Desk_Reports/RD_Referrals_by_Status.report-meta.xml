@@ -21,6 +21,7 @@
     <description>Referrals grouped by Scheduling Status.</description>
     <format>Summary</format>
     <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
         <field>ClinicalServiceRequest$Scheduling_Status__c</field>
         <sortOrder>Asc</sortOrder>
     </groupingsDown>

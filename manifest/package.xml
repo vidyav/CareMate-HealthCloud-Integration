@@ -38,6 +38,8 @@
         <name>ActionPlanTemplate</name>
     </types>
     <types>
+        <members>CSRAwaitingSchedulingPublisherForInitial</members>
+        <members>CareMateAppointmentNotifier</members>
         <members>CareMateGateway</members>
         <members>CareMateGatewayTest</members>
         <members>CareMateWebhookQueueable</members>
@@ -104,6 +106,7 @@
         <members>InMaintenance</members>
         <members>MicrobatchSelfReg</members>
         <members>MyProfilePage</members>
+        <members>RefreshRecordCSR</members>
         <members>SiteLogin</members>
         <members>SiteRegister</members>
         <members>SiteRegisterConfirm</members>
@@ -1639,12 +1642,14 @@
         <members>Default2</members>
         <members>Default3</members>
         <members>Default4</members>
+        <members>Default5</members>
         <members>Guest_User</members>
         <name>Audience</name>
     </types>
     <types>
         <members>forgotPassword</members>
         <members>loginForm</members>
+        <members>refreshRecordView</members>
         <members>selfRegister</members>
         <members>setExpId</members>
         <members>setStartUrl</members>
@@ -1657,8 +1662,11 @@
     </types>
     <types>
         <members>ProviderSearchOwnerUpdate_00DWs00000QTlm9</members>
+        <members>ProviderSearchOwnerUpdate_00DkO000000u7y5</members>
         <members>ProviderSearchUpdateDefinition_00DWs00000QTlm9</members>
+        <members>ProviderSearchUpdateDefinition_00DkO000000u7y5</members>
         <members>ProviderSearch_00DWs00000QTlm9</members>
+        <members>ProviderSearch_00DkO000000u7y5</members>
         <name>BatchCalcJobDefinition</name>
     </types>
     <types>
@@ -1668,6 +1676,11 @@
     <types>
         <members>Disease_Surveillance_Agent.v1</members>
         <name>BotVersion</name>
+    </types>
+    <types>
+        <members>sb_blood_donation_1_e2e186ef_5a7d_434c_bcc5_e5c6e89e5153</members>
+        <members>sb_blood_donation_3_43f90404_bfbd_417d_bfe9_37c388d60fdc</members>
+        <name>BrandingSet</name>
     </types>
     <types>
         <members>Case.Healthcare Process</members>
@@ -1708,11 +1721,15 @@
     </types>
     <types>
         <members>Case.CaseHighlightsPanel</members>
+        <members>ClinicalServiceRequest.Referral_Compact_Layout</members>
         <name>CompactLayout</name>
     </types>
     <types>
+        <members>X24715</members>
+        <members>X320900P9AAKH844</members>
         <members>arrows</members>
         <members>background</members>
+        <members>blooddonor</members>
         <members>crm_analytics_icon</members>
         <members>crm_analytics_icon_small</members>
         <members>expand_icon</members>
@@ -1792,6 +1809,7 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Account.Account_Link__c</members>
         <members>Account.External_ID__c</members>
         <members>Account.FHIR_Patient_ID__c</members>
         <members>ActionPlanTemplateAssignment.External_ID__c</members>
@@ -1827,6 +1845,7 @@
         <members>Callout_Log__c.Last_Error_c__c</members>
         <members>CareBarrier.External_ID__c</members>
         <members>CareBarrierType.External_ID__c</members>
+        <members>CareMate_Integration_Secret__mdt.Secret_Key__c</members>
         <members>CareMate_Referral_Event__e.Appointment_Ref__c</members>
         <members>CareMate_Referral_Event__e.Appointment_Start__c</members>
         <members>CareMate_Referral_Event__e.Banner_Seen_At__c</members>
@@ -1846,6 +1865,14 @@
         <members>CareMate_Referral_Event__e.Specialty_Display__c</members>
         <members>CareMate_Referral_Event__e.Window_End__c</members>
         <members>CareMate_Referral_Event__e.Window_Start__c</members>
+        <members>CareMate_Webhook_Log__c.Attempt__c</members>
+        <members>CareMate_Webhook_Log__c.Error__c</members>
+        <members>CareMate_Webhook_Log__c.Event_Id__c</members>
+        <members>CareMate_Webhook_Log__c.Job_Id__c</members>
+        <members>CareMate_Webhook_Log__c.Request_Body__c</members>
+        <members>CareMate_Webhook_Log__c.Response_Body__c</members>
+        <members>CareMate_Webhook_Log__c.Status_Code__c</members>
+        <members>CareMate_Webhook_Log__c.Success__c</members>
         <members>CareObservation.External_ID__c</members>
         <members>CarePlan.External_ID__c</members>
         <members>CarePlanTemplate.External_ID__c</members>
@@ -1855,6 +1882,8 @@
         <members>CareRequestItem.External_ID__c</members>
         <members>CareSpecialty.External_ID__c</members>
         <members>CareTaxonomy.External_ID__c</members>
+        <members>Case.Case_Link__c</members>
+        <members>Case.Clinical_Service_Request__c</members>
         <members>Case.External_ID__c</members>
         <members>Case.Patient_Aware__c</members>
         <members>Case.Reason_Code__c</members>
@@ -1866,6 +1895,9 @@
         <members>ClinicalServiceRequest.Appointment_Ref__c</members>
         <members>ClinicalServiceRequest.Appointment_Start__c</members>
         <members>ClinicalServiceRequest.Banner_Seen_At__c</members>
+        <members>ClinicalServiceRequest.Banner_Seen_Report__c</members>
+        <members>ClinicalServiceRequest.CSR_LINK__c</members>
+        <members>ClinicalServiceRequest.Days_To_Booking__c</members>
         <members>ClinicalServiceRequest.Escalated_At__c</members>
         <members>ClinicalServiceRequest.Escalation_Reason__c</members>
         <members>ClinicalServiceRequest.External_ID__c</members>
@@ -2026,8 +2058,6 @@
         <members>WorkTypeAssetType.External_ID__c</members>
         <members>WorkTypeCareSpecialty.External_ID__c</members>
         <members>WorkTypeCodeSetBundle.External_ID__c</members>
-        <members>ClinicalServiceRequest.Banner_Seen_Report__c</members>
-        <members>ClinicalServiceRequest.Days_To_Booking__c</members>
         <name>CustomField</name>
     </types>
     <types>
@@ -2035,6 +2065,7 @@
         <name>CustomLabels</name>
     </types>
     <types>
+        <members>CareMate_Integration_Secret.CareMate_Webhook</members>
         <members>Setup_Page_Map.Network</members>
         <members>Setup_Page_Map.PermissionSet</members>
         <members>Setup_Page_Map.PermissionSetGroup</members>
@@ -2262,7 +2293,9 @@
         <members>CareGapCampaign</members>
         <members>CareGapCriteriaResult</members>
         <members>CareInterventionType</members>
+        <members>CareMate_Integration_Secret__mdt</members>
         <members>CareMate_Referral_Event__e</members>
+        <members>CareMate_Webhook_Log__c</members>
         <members>CareMetricTarget</members>
         <members>CareObservation</members>
         <members>CareObservationComponent</members>
@@ -2330,16 +2363,22 @@
         <members>ChannelProgramMember</members>
         <members>ChatterActivity</members>
         <members>Claim</members>
+        <members>ClaimCompPlanAllocation</members>
+        <members>ClaimCompensationPlan</members>
         <members>ClaimCovPaymentAdjustment</members>
         <members>ClaimCovReserveAdjustment</members>
         <members>ClaimCoverage</members>
         <members>ClaimCoveragePaymentDetail</members>
         <members>ClaimCoverageReserveDetail</members>
+        <members>ClaimFinclReserveLimit</members>
+        <members>ClaimFinclRsrvConsumption</members>
+        <members>ClaimFinclRsrvLimitChgLog</members>
         <members>ClaimItem</members>
         <members>ClaimItemRelatedObject</members>
         <members>ClaimParticipant</members>
         <members>ClaimPaymentSummary</members>
         <members>ClaimPayoutPlan</members>
+        <members>ClaimPayoutPlanSchedule</members>
         <members>ClaimRecovery</members>
         <members>ClaimReserveAdjustment</members>
         <members>ClaimTeamMember</members>
@@ -2423,9 +2462,6 @@
         <members>DataCommCapActvTarget</members>
         <members>DataCommunicationCap</members>
         <members>DataGraph</members>
-        <members>DataGuidance</members>
-        <members>DataGuidanceStep</members>
-        <members>DataGuidanceStepGroup</members>
         <members>DataHarmonizedUserFdbk</members>
         <members>DataKitDeploymentLog</members>
         <members>DataKnowledgeRsrchRpt</members>
@@ -2454,6 +2490,7 @@
         <members>DevopsEnvDeployment</members>
         <members>DevopsEnvDeploymentMbr</members>
         <members>DevopsEnvironment</members>
+        <members>DevopsManifest</members>
         <members>DevopsPipeline</members>
         <members>DevopsPipelineEnvironment</members>
         <members>DevopsPipelineStage</members>
@@ -3111,6 +3148,14 @@
         <members>SuggestedAssessmentDef</members>
         <members>SuggestedAssessmentReason</members>
         <members>Surcharge</members>
+        <members>Survey</members>
+        <members>SurveyInvitation</members>
+        <members>SurveyPage</members>
+        <members>SurveyQuestionChoice</members>
+        <members>SurveyQuestionResponse</members>
+        <members>SurveyResponse</members>
+        <members>SurveySubject</members>
+        <members>SurveyVersion</members>
         <members>SvcInfoRelatedQuestionnaire</members>
         <members>SvcInfoRespCoverageDetail</members>
         <members>SvcProcProdCatgProdExtrc</members>
@@ -3283,7 +3328,9 @@
         <members>AssignedResource-zh_TW</members>
         <members>Block__c-en_US</members>
         <members>Callout_Log__c-en_US</members>
+        <members>CareMate_Integration_Secret__mdt-en_US</members>
         <members>CareMate_Referral_Event__e-en_US</members>
+        <members>CareMate_Webhook_Log__c-en_US</members>
         <members>DynamicLink__c-en_US</members>
         <members>FSL__Criteria__c-bg</members>
         <members>FSL__Criteria__c-cs</members>
@@ -3778,6 +3825,7 @@
         <name>CustomObjectTranslation</name>
     </types>
     <types>
+        <members>Blood_Donation</members>
         <members>Home_Health_Patient_Portal</members>
         <members>Integrated_Care_Management</members>
         <members>Provider_Network_Management_Portal</members>
@@ -3794,16 +3842,21 @@
         <members>Learning_Application_Details_Page</members>
         <members>Page__c</members>
         <members>Provider_Search</members>
+        <members>Referral_Account</members>
+        <members>Referral_Desk_Dashboard</members>
+        <members>Referral_Followup_Cases</members>
+        <members>Referrals</members>
         <members>SectionBlock__c</members>
         <members>Section__c</members>
         <members>Test</members>
-        <members>Referral_Desk_Dashboard</members>
         <name>CustomTab</name>
     </types>
     <types>
         <members>CompanyDashboards/</members>
         <members>CompanyDashboards/AdoptionDashboard</members>
         <members>CompanyDashboards/CompanyPerformanceDashboard</members>
+        <members>Referral_Desk_Dashboards/</members>
+        <members>Referral_Desk_Dashboards/Referral_Desk_Dashboard</members>
         <members>SfdcServiceCloudDashboards/</members>
         <members>SfdcServiceCloudDashboards/SfdcCaseManagementAndRepMetrics</members>
         <members>SfdcServiceCloudDashboards/SfdcIVRVoiceMetrics</members>
@@ -3816,8 +3869,6 @@
         <members>prm_winter24_dashboardsSPLIT1780894847772/</members>
         <members>prm_winter24_dashboardsSPLIT1780894847772/cmc_spring_24_cmc_home_dashboard</members>
         <members>prm_winter24_dashboardsSPLIT1780894847772/prm_winter24_ch_sales_dashboardSPLIT1780894847772</members>
-        <members>Referral_Desk_Dashboards</members>
-        <members>Referral_Desk_Dashboards/Referral_Desk_Dashboard</members>
         <name>Dashboard</name>
     </types>
     <types>
@@ -3907,6 +3958,8 @@
     </types>
     <types>
         <members>SlaEmailTemplateFolder</members>
+        <members>SlaEmailTemplateFolder/Embed_a_Survey_Link</members>
+        <members>SlaEmailTemplateFolder/Embed_a_Survey_Question</members>
         <members>SlaEmailTemplateFolder/SlaEmailAlertActionEmailTemplate</members>
         <members>unfiled$public</members>
         <members>unfiled$public/AppointmentManagementAuthenticatedEmailTemplate</members>
@@ -3939,6 +3992,7 @@
         <members>unfiled$public/SUPPORTWebtoCaseemailresponseSAMPLE</members>
         <members>unfiled$public/SalesforceSchedulerCancelApptEmailTemplate</members>
         <members>unfiled$public/SalesforceSchedulerCreateApptEmailTemplate</members>
+        <members>unfiled$public/SalesforceSchedulerDropInApptEmailTemplate</members>
         <members>unfiled$public/SalesforceSchedulerGroupApptEmailTemplate</members>
         <members>unfiled$public/SalesforceSchedulerModifyApptEmailTemplate</members>
         <members>unfiled$public/SchedulerPaymentApptCancellationEmailTemplate</members>
@@ -3961,6 +4015,7 @@
         <name>EscalationRules</name>
     </types>
     <types>
+        <members>Blood_Donation1</members>
         <members>Home_Health_Patient_Portal1</members>
         <members>Integrated_Care_Management1</members>
         <members>Provider_Network_Management_Portal1</members>
@@ -4055,9 +4110,11 @@
         <members>Account_Record_Page1</members>
         <members>Account_Record_Page2</members>
         <members>Account_Record_Page3</members>
+        <members>Account_Record_Page4</members>
         <members>Appointment_Management_UtilityBar</members>
         <members>Assessment_Task_Record_Page</members>
         <members>CareManagement_Person_Account_Page</members>
+        <members>Case_Record_Page</members>
         <members>Clinical_Service_Request_Referral_Page</members>
         <members>CommandCenterApp_UtilityBar</members>
         <members>ContactCenter_UtilityBar</members>
@@ -4086,16 +4143,22 @@
         <members>Provider_Search</members>
         <members>PublicSectorInspectionManagement_UtilityBar</members>
         <members>Public_Health_Visit_Record_Page</members>
+        <members>Referral_Account</members>
+        <members>Referral_Desk_Dashboard</members>
+        <members>Referral_Followup_List_Case</members>
+        <members>Referral_Record_Page</members>
+        <members>Referrals</members>
         <members>SalesCloudMobile_UtilityBar</members>
         <members>SalesforceContracts_UtilityBar</members>
         <members>Test</members>
+        <members>Test_Email_Template</members>
         <members>Utilization_Management_Case_Record_Page</members>
         <members>Utilization_Management_Home_Page</members>
         <members>Visit_Record_Page</members>
-        <members>Referral_Desk_Dashboard</members>
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>Accounts_List</members>
         <members>CSR_Reopened</members>
         <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
@@ -4117,22 +4180,30 @@
         <members>HypertensionMeasureFlow</members>
         <members>IAM_Appointment_Guidance</members>
         <members>IAM_Appointment_Prerequisites</members>
+        <members>Manual_Provider_Search_Sync</members>
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referal_Flow_Desk_Pagination</members>
+        <members>Referral_Case_List</members>
         <members>Referral_Scheduling_Events</members>
         <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
+        <members>ServiceAppointment_CareMate_Portal_Notification</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
         <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>
+        <members>blood_donation</members>
+        <members>customer_satisfaction</members>
+        <members>net_promoter_score</members>
         <name>Flow</name>
     </types>
     <types>
+        <members>Accounts_List</members>
         <members>CSR_Reopened</members>
         <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
@@ -4154,20 +4225,31 @@
         <members>HypertensionMeasureFlow</members>
         <members>IAM_Appointment_Guidance</members>
         <members>IAM_Appointment_Prerequisites</members>
+        <members>Manual_Provider_Search_Sync</members>
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referal_Flow_Desk_Pagination</members>
+        <members>Referral_Case_List</members>
         <members>Referral_Scheduling_Events</members>
         <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
+        <members>ServiceAppointment_CareMate_Portal_Notification</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
         <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>
+        <members>blood_donation</members>
+        <members>customer_satisfaction</members>
+        <members>net_promoter_score</members>
         <name>FlowDefinition</name>
+    </types>
+    <types>
+        <members>Manual_Provider_Search_Sync_test1</members>
+        <name>FlowTest</name>
     </types>
     <types>
         <members>OpportunityAmount</members>
@@ -4194,8 +4276,15 @@
         <name>GenAiPlannerBundle</name>
     </types>
     <types>
+        <members>Apollo_Heart_Institute_Kochi_Territory</members>
+        <members>Aster_Neuro_Care_IAM_Demo3</members>
+        <members>Calicut</members>
         <members>FIELD_SERVICE_Default</members>
         <members>Home_Health_San_Francisco_Territory</members>
+        <members>IAB_Test_Clinic</members>
+        <members>Kochi_Care_Hospital_IAM_Test</members>
+        <members>Kochin</members>
+        <members>Referral_Scheduling_Team</members>
         <members>San_Francisco_Training_Center</members>
         <name>Group</name>
     </types>
@@ -4225,6 +4314,7 @@
         <name>IntegrationProviderDef</name>
     </types>
     <types>
+        <members>Blood Donation.Banned</members>
         <members>Home Health Patient Portal.Banned</members>
         <members>Integrated Care Management.Banned</members>
         <members>Provider Network Management Portal.Banned</members>
@@ -4356,6 +4446,8 @@
         <members>CareGapCriteriaResult-Care Gap Criteria Result Layout</members>
         <members>CareInterventionType-Care Intervention Type Layout</members>
         <members>CareLimitType-Care Limit Type Layout</members>
+        <members>CareMate_Integration_Secret__mdt-CareMate Integration Secret Layout</members>
+        <members>CareMate_Webhook_Log__c-CareMate Webhook Log Layout</members>
         <members>CareMetricTarget-Care Metric Target Layout</members>
         <members>CareObservation-Care Observation Layout</members>
         <members>CareObservationComponent-Care Observation Component Layout</members>
@@ -4632,6 +4724,7 @@
         <members>Lead-Lead Layout</members>
         <members>LegalEntity-Legal Entity Layout</members>
         <members>LegalEntyAccountingPeriod-Legal Entity Accounting Period Layout</members>
+        <members>ListEmail-List Email Layout</members>
         <members>LiveChatTranscriptActive-Chat Transcript %28In Progress%29 Layout</members>
         <members>LiveChatTranscriptWaiting-Chat Transcript %28Waiting%29 Layout</members>
         <members>Location-Location Layout</members>
@@ -4858,6 +4951,9 @@
         <members>SuggestedAssessmentDef-Suggested Assessment Definition Layout</members>
         <members>SuggestedAssessmentReason-Suggested Assessment Reason Layout</members>
         <members>Surcharge-Surcharge Layout</members>
+        <members>Survey-Survey Layout</members>
+        <members>SurveyInvitation-Survey Invitation Layout</members>
+        <members>SurveyVersion-Survey Version Layout</members>
         <members>SvcInfoRelatedQuestionnaire-Service Information Related Questionnaire Layout</members>
         <members>SvcInfoRespCoverageDetail-Service Information Response Coverage Detail Layout</members>
         <members>Swarm-Swarm Layout</members>
@@ -4936,6 +5032,7 @@
         <members>features</members>
         <members>linkComponent</members>
         <members>parentLWC</members>
+        <members>readOnlySchedulingPath</members>
         <members>releaseNote</members>
         <members>reorderableList</members>
         <members>rightContainer</members>
@@ -5180,6 +5277,11 @@
         <members>ClinicalMeasureCriteria.All_ClinicalMeasureCriterias</members>
         <members>ClinicalMeasureCriteriaGrp.All_ClinicalMeasureCriteriaGrps</members>
         <members>ClinicalServiceRequest.All_ClinicalServiceRequests</members>
+        <members>ClinicalServiceRequest.All_Open_Referrals</members>
+        <members>ClinicalServiceRequest.Awaiting_Scheduling</members>
+        <members>ClinicalServiceRequest.Booked</members>
+        <members>ClinicalServiceRequest.Needs_Staff</members>
+        <members>ClinicalServiceRequest.Reopened</members>
         <members>ClinicalServiceRequestDetail.All_ClinicalServiceRequestDetails</members>
         <members>CodeSet.All_CodeSets</members>
         <members>CodeSetBundle.All_CodeSetBundles</members>
@@ -5763,6 +5865,8 @@
         <members>SuggestedAssessmentDef.All_SuggestedAssessmentDefs</members>
         <members>SuggestedAssessmentReason.All_SuggestedAssessmentReasons</members>
         <members>Surcharge.All_Surcharges</members>
+        <members>Survey.All_Surveys</members>
+        <members>Survey.My_Surveys</members>
         <members>SvcInfoRelatedQuestionnaire.All_SvcInfoRelatedQuestionnaires</members>
         <members>Swarm.My_Swarms</members>
         <members>SwarmMember.My_SwarmMembers</members>
@@ -5859,11 +5963,6 @@
         <members>WorkTypeStepLdTimeOvride.All_WorkTypeStepLdTimeOvrides</members>
         <members>WorkTypeSvcTerrSchdPrio.All_WorkTypeSvcTerrSchdPrios</members>
         <members>WorkerCompCoverageClass.All_WorkerCompCoverageClasses</members>
-        <members>ClinicalServiceRequest.All_Open_Referrals</members>
-        <members>ClinicalServiceRequest.Awaiting_Scheduling</members>
-        <members>ClinicalServiceRequest.Booked</members>
-        <members>ClinicalServiceRequest.Needs_Staff</members>
-        <members>ClinicalServiceRequest.Reopened</members>
         <name>ListView</name>
     </types>
     <types>
@@ -5873,6 +5972,7 @@
         <name>ManagedContentType</name>
     </types>
     <types>
+        <members>Blood Donation</members>
         <members>Home Health Patient Portal</members>
         <members>Integrated Care Management</members>
         <members>Provider Network Management Portal</members>
@@ -5910,6 +6010,11 @@
         <name>MilestoneType</name>
     </types>
     <types>
+        <members>Blood Donation.Block_banned_keywords</members>
+        <members>Blood Donation.Flag_banned</members>
+        <members>Blood Donation.Freeze_for_frequent_posting</members>
+        <members>Blood Donation.Replace_banned</members>
+        <members>Blood Donation.Review_the_first_post</members>
         <members>Home Health Patient Portal.Block_banned_keywords</members>
         <members>Home Health Patient Portal.Flag_banned</members>
         <members>Home Health Patient Portal.Freeze_for_frequent_posting</members>
@@ -5948,6 +6053,7 @@
         <members>Default_User_Profile_Menu</members>
         <members>Provider_Authenticated</members>
         <members>Provider_Guest</members>
+        <members>SFDC_Default_Navigation_Blood_Donation</members>
         <members>SFDC_Default_Navigation_Home_Health_Patient_Portal</members>
         <members>SFDC_Default_Navigation_Integrated_Care_Management</members>
         <members>SFDC_Default_Navigation_Provider_Network_Management_Portal</members>
@@ -5956,6 +6062,7 @@
         <name>NavigationMenu</name>
     </types>
     <types>
+        <members>Blood Donation</members>
         <members>Home Health Patient Portal</members>
         <members>Integrated Care Management</members>
         <members>Provider Network Management Portal</members>
@@ -5964,6 +6071,7 @@
         <name>Network</name>
     </types>
     <types>
+        <members>cbBlood_Donation</members>
         <members>cbHome_Health_Patient_Portal</members>
         <members>cbIntegrated_Care_Management</members>
         <members>cbProvider_Network_Management_Portal</members>
@@ -6000,9 +6108,15 @@
         <name>OmniScript</name>
     </types>
     <types>
+        <members>Referral_Scheduling_Path</members>
+        <name>PathAssistant</name>
+    </types>
+    <types>
         <members>Agent_Access_AEA</members>
+        <members>CareMate_Callout_WebHook</members>
         <members>CareMate_Integration</members>
         <members>Custom_Action_Plans</members>
+        <members>Email_Template_Builder</members>
         <members>FSL_AIAgent_Permissions</members>
         <members>FSL_Admin_Permissions</members>
         <members>FSL_Agent_Permissions</members>
@@ -6019,6 +6133,7 @@
         <members>Industries_Assessment_Authenticated_User</members>
         <members>MCG_Permission_Set</members>
         <members>OmniStudio_Guest_User</members>
+        <members>Referral_Desk_User</members>
         <members>Salesforce_Scheduler_Resource</members>
         <members>sfdcInternalInt__sfdc_chatbot</members>
         <members>sfdcInternalInt__sfdc_fieldservice</members>
@@ -6027,7 +6142,6 @@
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <members>sfdcInternalInt__sfdc_slack</members>
         <members>sfdc_aiplanner_service_permset</members>
-        <members>Referral_Desk_User</members>
         <name>PermissionSet</name>
     </types>
     <types>
@@ -6083,6 +6197,7 @@
         <members>Admin</members>
         <members>Analytics Cloud Integration User</members>
         <members>Analytics Cloud Security User</members>
+        <members>Blood Donation Profile</members>
         <members>Chatter External User</members>
         <members>Chatter Free User</members>
         <members>Chatter Moderator User</members>
@@ -6105,6 +6220,7 @@
         <members>Minimum Access - Salesforce</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
+        <members>Provider</members>
         <members>Provider Network Management Portal Profile</members>
         <members>Provider Search Profile</members>
         <members>Sales Insights Integration User</members>
@@ -6144,7 +6260,6 @@
         <members>Case.CloseCaseLightning</members>
         <members>Case.LogACall</members>
         <members>Case.NewChildCase</members>
-        <members>ClinicalServiceRequest.Escalate_Now</members>
         <members>CollaborationGroup.NewGroupMember</members>
         <members>CollaborationGroup.NewGroupRecord</members>
         <members>FeedItem.NewTaskFromFeedItem</members>
@@ -6239,6 +6354,13 @@
         <name>RemoteSiteSetting</name>
     </types>
     <types>
+        <members>Referral_Desk_Reports/</members>
+        <members>Referral_Desk_Reports/RD_Average_Days_to_Booking</members>
+        <members>Referral_Desk_Reports/RD_Banner_Seen_vs_Not</members>
+        <members>Referral_Desk_Reports/RD_Booked_Completed_Reopened</members>
+        <members>Referral_Desk_Reports/RD_Needs_Staff_by_Reason</members>
+        <members>Referral_Desk_Reports/RD_Open_Cases_in_Referral_Followup</members>
+        <members>Referral_Desk_Reports/RD_Referrals_by_Status</members>
         <members>SfdcAgentforceServiceAgentVoiceReports/</members>
         <members>SfdcIVRReports/</members>
         <members>SfdcIVRReports/SfdcIVRVoiceCalls</members>
@@ -6331,18 +6453,12 @@
         <members>unfiled$public/flow_orchestration_step_run_ootb_report_two_four_eight</members>
         <members>unfiled$public/flow_orchestration_work_item_ootb_report_two_four_eight</members>
         <members>unfiled$public/flow_screen_prebuilt_report</members>
-        <members>Referral_Desk_Reports</members>
-        <members>Referral_Desk_Reports/RD_Referrals_by_Status</members>
-        <members>Referral_Desk_Reports/RD_Needs_Staff_by_Reason</members>
-        <members>Referral_Desk_Reports/RD_Banner_Seen_vs_Not</members>
-        <members>Referral_Desk_Reports/RD_Average_Days_to_Booking</members>
-        <members>Referral_Desk_Reports/RD_Booked_Completed_Reopened</members>
-        <members>Referral_Desk_Reports/RD_Open_Cases_in_Referral_Followup</members>
         <name>Report</name>
     </types>
     <types>
         <members>MDF_Claim_Request_Crt</members>
         <members>Opportunities_with_Historical_Trending</members>
+        <members>Referral_Desk_Referrals</members>
         <members>SfdcRepWorkReportType</members>
         <members>SfdcRepWorkWithCasesReportType</members>
         <members>SfdcServiceRepWorkBySkill</members>
@@ -6362,7 +6478,6 @@
         <members>prm_total_portal_login_crt</members>
         <members>prm_unique_portal_crt</members>
         <members>screen_flows_prebuilt_crt</members>
-        <members>Referral_Desk_Referrals</members>
         <name>ReportType</name>
     </types>
     <types>
@@ -6769,6 +6884,7 @@
         <members>CareDeterminantType</members>
         <members>CareEpisodeDetail</members>
         <members>CareInterventionType</members>
+        <members>CareMate_Webhook_Log__c</members>
         <members>CareMetricTarget</members>
         <members>CarePlanActivityDetail</members>
         <members>CarePlanTemplate</members>
@@ -6796,6 +6912,7 @@
         <members>ChannelProgram</members>
         <members>Claim</members>
         <members>ClaimCoverage</members>
+        <members>ClaimFinclReserveLimit</members>
         <members>ClaimRecovery</members>
         <members>ClinicalAlert</members>
         <members>ClinicalEncounter</members>
@@ -6855,6 +6972,7 @@
         <members>DelegatedAccount</members>
         <members>DevopsActivityLog</members>
         <members>DevopsEnvironment</members>
+        <members>DevopsManifest</members>
         <members>DevopsPipeline</members>
         <members>DevopsPipelineStageTrigger</members>
         <members>DevopsProject</members>
@@ -7178,6 +7296,9 @@
         <members>SuggestedAssessmentDef</members>
         <members>SuggestedAssessmentReason</members>
         <members>Surcharge</members>
+        <members>Survey</members>
+        <members>SurveyEngagementContext</members>
+        <members>SurveyInvitation</members>
         <members>SvcInfoRelatedQuestionnaire</members>
         <members>SvcProcProdCatgProdExtrc</members>
         <members>Swarm</members>
@@ -7252,6 +7373,7 @@
         <name>SharingSet</name>
     </types>
     <types>
+        <members>Blood_Donation1</members>
         <members>Home_Health_Patient_Portal1</members>
         <members>Integrated_Care_Management1</members>
         <members>Provider_Network_Management_Portal1</members>
@@ -7363,6 +7485,7 @@
         <members>WorkOrderLineItemStatus</members>
         <members>WorkOrderPriority</members>
         <members>WorkOrderStatus</members>
+        <members>WorkTypeDefApptType</members>
         <name>StandardValueSet</name>
     </types>
     <types>
@@ -7404,6 +7527,7 @@
     </types>
     <types>
         <members>SNA_6XUEx_sf_default_cdn_SelfService1</members>
+        <members>SNA_7loKr_sf_default_cdn_Blood_Donation1</members>
         <members>SNA_OBG7h_sf_default_cdn_Provider_Search1</members>
         <members>SNA_PKNWM_sf_default_cdn_Integrated_Care_Management1</members>
         <members>SNA_x3yTR_sf_default_cdn_Home_Health_Patient_Portal1</members>
@@ -7461,6 +7585,7 @@
         <members>BusinessType</members>
         <members>Callout_Log__c</members>
         <members>Campaign</members>
+        <members>CareMate_Webhook_Log__c</members>
         <members>CarePlan</members>
         <members>CarePlanTemplate</members>
         <members>CarePlanTemplateBenefit</members>
@@ -7582,6 +7707,10 @@
         <members>SuggestedAssessmentDef</members>
         <members>SuggestedAssessmentReason</members>
         <members>Surcharge</members>
+        <members>Survey</members>
+        <members>SurveyQuestion</members>
+        <members>SurveyQuestionChoice</members>
+        <members>SurveyQuestionResponse</members>
         <members>Task</members>
         <members>TimeSheet</members>
         <members>TimeSheetEntry</members>
@@ -7613,8 +7742,10 @@
         <members>Account_Record_Page1</members>
         <members>Account_Record_Page2</members>
         <members>Account_Record_Page3</members>
+        <members>Account_Record_Page4</members>
         <members>Assessment_Task_Record_Page</members>
         <members>CareManagement_Person_Account_Page</members>
+        <members>Case_Record_Page</members>
         <members>Clinical_Service_Request_Referral_Page</members>
         <members>Contact_Center_Person_Account_Record_Page</members>
         <members>DiseaseSurveillance_Person_Account_Page</members>
@@ -7625,12 +7756,20 @@
         <members>Person_Account_Record_Page_IAM</members>
         <members>Provider_Search</members>
         <members>Public_Health_Visit_Record_Page</members>
+        <members>Referral_Account</members>
+        <members>Referral_Desk_Dashboard</members>
+        <members>Referral_Followup_List_Case</members>
+        <members>Referral_Record_Page</members>
+        <members>Referrals</members>
         <members>Test</members>
         <members>Utilization_Management_Case_Record_Page</members>
         <members>Visit_Record_Page</members>
         <name>UiViewDefinition</name>
     </types>
     <types>
+        <members>Blood Donation.Customer_Members</members>
+        <members>Blood Donation.Members_without_contribution</members>
+        <members>Blood Donation.Partner_and_Customer_members</members>
         <members>Home Health Patient Portal.Customer_Members</members>
         <members>Home Health Patient Portal.Members_without_contribution</members>
         <members>Home Health Patient Portal.Partner_and_Customer_members</members>
@@ -7730,6 +7869,9 @@
         <members>Account.YahooMaps</members>
         <members>Campaign.ViewAllCampaignMembers</members>
         <members>Campaign.ViewCampaignInfluenceReport</members>
+        <members>ClinicalServiceRequest.Cancel_Referal</members>
+        <members>ClinicalServiceRequest.Escalate_Now</members>
+        <members>ClinicalServiceRequest.On_Hold</members>
         <members>Contact.GoogleMaps</members>
         <members>Contact.GoogleSearch</members>
         <members>Contact.SendGmail</members>
@@ -7757,6 +7899,7 @@
         <name>WorkflowFieldUpdate</name>
     </types>
     <types>
+        <members>Accounts_List</members>
         <members>CSR_Reopened</members>
         <members>Calculating_Escalation_time</members>
         <members>Caller_Identity_Verification</members>
@@ -7778,19 +7921,26 @@
         <members>HypertensionMeasureFlow</members>
         <members>IAM_Appointment_Guidance</members>
         <members>IAM_Appointment_Prerequisites</members>
+        <members>Manual_Provider_Search_Sync</members>
         <members>Notify_Patients_About_Home_Visits</members>
         <members>Order_To_Billing_Schedule_Flow</members>
         <members>Patient_Waitlist_Book_Appointment</members>
+        <members>Referal_Flow_Desk_Pagination</members>
+        <members>Referral_Case_List</members>
         <members>Referral_Scheduling_Events</members>
         <members>Referral_Snoozed</members>
         <members>Reschedule_Home_Healthcare_Visit</members>
         <members>Schedule_Home_Healthcare_Visit</members>
         <members>Send_Assessment_Envelope_Email</members>
+        <members>ServiceAppointment_CareMate_Portal_Notification</members>
         <members>Start_Billing_Process_on_Work_Order_Completion</members>
         <members>Update_Clinical_Service_Request_Enroll_Now</members>
         <members>Update_Home_Health_New_Patient_Tasks</members>
         <members>Update_Visits_for_Care_Professional_Absense</members>
         <members>WoundCare</members>
+        <members>blood_donation</members>
+        <members>customer_satisfaction</members>
+        <members>net_promoter_score</members>
         <name>WorkflowFlowAutomation</name>
     </types>
     <version>68.0</version>

@@ -268,4 +268,12 @@
         <name>CareMate_Integration</name>
         <type>ExternalClientApplication</type>
     </appMenuItems>
+    <appMenuItems>
+        <name>Referral_Desk</name>
+        <type>CustomApplication</type>
+    </appMenuItems>
+    <appMenuItems>
+        <name>Blood Donation</name>
+        <type>Network</type>
+    </appMenuItems>
 </AppMenu>

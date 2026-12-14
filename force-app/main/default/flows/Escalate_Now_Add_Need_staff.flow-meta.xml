@@ -15,7 +15,7 @@
             <name>No_Existing_Case</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Case</leftValueReference>
+                <leftValueReference>Get_Exist_Case</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -72,6 +72,12 @@
             <field>OwnerId</field>
             <value>
                 <elementReference>Get_Refferal_Que.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Reason_Code__c</field>
+            <value>
+                <elementReference>$Record.Escalation_Reason__c</elementReference>
             </value>
         </inputAssignments>
         <inputAssignments>
@@ -141,9 +147,16 @@
         <filterLogic>and</filterLogic>
         <filters>
             <field>Referral_Follow_up__c</field>
-            <operator>IsNull</operator>
+            <operator>EqualTo</operator>
             <value>
-                <booleanValue>true</booleanValue>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
             </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>

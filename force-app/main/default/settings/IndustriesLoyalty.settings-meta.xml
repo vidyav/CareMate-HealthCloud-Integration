@@ -10,6 +10,7 @@
     <enableLoyaltyRedeemedPointsExpirationInfoPref>false</enableLoyaltyRedeemedPointsExpirationInfoPref>
     <enableLoyaltyRulesVerifyCdpMemberSegment>false</enableLoyaltyRulesVerifyCdpMemberSegment>
     <enableLoyaltyServiceExcellence>false</enableLoyaltyServiceExcellence>
+    <enableMbrEngagementAttributeRetainProgress>false</enableMbrEngagementAttributeRetainProgress>
     <enableNQPRealTimePointBalance>true</enableNQPRealTimePointBalance>
     <enableNegativePointBalance>false</enableNegativePointBalance>
     <enableNonQualifyingPointsConsolidation>true</enableNonQualifyingPointsConsolidation>

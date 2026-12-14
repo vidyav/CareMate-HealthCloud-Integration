@@ -1,0 +1,26 @@
+<template>
+    <lightning-card>
+        <div class="slds-p-horizontal_medium slds-p-vertical_x-small">
+            <!-- Exception Badge: Only shows when status is Cancelled, On Hold, Snoozed, or Declined -->
+            <template if:true={isException}>
+                <div class="slds-notify slds-notify_alert slds-alert_warning slds-m-bottom_x-small" role="alert">
+                    <span class="slds-assistive-text">Warning</span>
+                    <h2>Scheduling Exception: <strong>{currentStepLabel}</strong></h2>
+                </div>
+            </template>
+
+            <!-- Standard Path Bar: Only shows active progression steps -->
+            <template if:true={steps.length}>
+                <lightning-progress-indicator current-step={currentStep} type="path" variant="base">
+                    <template for:each={steps} for:item="step">
+                        <lightning-progress-step 
+                            key={step.value} 
+                            label={step.label} 
+                            value={step.value}>
+                        </lightning-progress-step>
+                    </template>
+                </lightning-progress-indicator>
+            </template>
+        </div>
+    </lightning-card>
+</template>

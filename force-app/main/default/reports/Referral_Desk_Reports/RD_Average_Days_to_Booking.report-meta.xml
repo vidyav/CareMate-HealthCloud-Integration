@@ -7,9 +7,6 @@
         <field>ClinicalServiceRequest$Patient</field>
     </columns>
     <columns>
-        <field>ClinicalServiceRequest$Scheduling_Status__c</field>
-    </columns>
-    <columns>
         <field>ClinicalServiceRequest$Window_Start__c</field>
     </columns>
     <columns>
@@ -30,7 +27,12 @@
         </criteriaItems>
         <language>en_US</language>
     </filter>
-    <format>Tabular</format>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>ClinicalServiceRequest$Scheduling_Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
     <name>Average Days to Booking</name>
     <params>
         <name>co</name>

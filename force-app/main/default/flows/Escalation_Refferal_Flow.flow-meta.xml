@@ -79,7 +79,7 @@
             <name>Outcome_1_of_Decision_4</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>Get_Existing_Case.Id</leftValueReference>
+                <leftValueReference>Get_Existing_Case</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -184,6 +184,12 @@
             </value>
         </inputAssignments>
         <inputAssignments>
+            <field>Reason_Code__c</field>
+            <value>
+                <elementReference>$Record.Escalation_Reason__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
             <field>RecordTypeId</field>
             <value>
                 <elementReference>Get_Case_Record_Type.Id</elementReference>
@@ -250,9 +256,16 @@
         <filterLogic>and</filterLogic>
         <filters>
             <field>Referral_Follow_up__c</field>
-            <operator>IsNull</operator>
+            <operator>EqualTo</operator>
             <value>
-                <booleanValue>true</booleanValue>
+                <elementReference>$Record.OriginalRequestId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
             </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>
@@ -296,6 +309,18 @@
             <targetReference>If_Status_is_Need_Staff</targetReference>
         </connector>
         <inputAssignments>
+            <field>Appointment_Ref__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Appointment_Start__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Escalated_At__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
             <field>Scheduling_Status__c</field>
             <value>
                 <stringValue>NEEDS_STAFF</stringValue>
@@ -311,6 +336,18 @@
         <connector>
             <targetReference>If_Status_is_Need_Staff</targetReference>
         </connector>
+        <inputAssignments>
+            <field>Appointment_Ref__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Appointment_Start__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Escalated_At__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </inputAssignments>
         <inputAssignments>
             <field>Scheduling_Status__c</field>
             <value>

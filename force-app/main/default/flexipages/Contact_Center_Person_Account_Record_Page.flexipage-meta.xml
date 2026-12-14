@@ -121,6 +121,16 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
+                <componentName>force:detailPanel</componentName>
+                <identifier>force_detailPanel</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>detailTabContent</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
                 <componentInstanceProperties>
                     <name>exposedAttributes</name>
                     <value>{&quot;DecisionTableName&quot;:&quot;ICM_Decision_Table&quot;,&quot;IsRegionSmall&quot;:false,&quot;MaxCptsSelectionCount&quot;:&quot;3&quot;,&quot;IntegrationDefinition&quot;:&quot;&quot;,&quot;IsDefaultMcgAssessment&quot;:false}</value>
@@ -134,6 +144,81 @@
             </componentInstance>
         </itemInstances>
         <name>Facet-561b0dbd-acf4-492a-bb08-219a3eda1ab7</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>allowMultiSlot</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>appointmentGuidanceLabel</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>assetResultFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>assetSearchFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>autoStartApptGuidance</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>distanceUnit</name>
+                    <value>Miles</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>flowName</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>hideAdvancedSearch</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isGroupSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isMultiResourceSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isRecurringSchedulingEnabled</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>isTimeZoneManagementEnabled</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>providerResultFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>providerSearchFields</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>schedulingOptions</name>
+                    <value>Provider</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>showAppointmentList</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>showProviderBadge</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>splashScreen</name>
+                </componentInstanceProperties>
+                <componentName>healthcloud:appointmentConsole</componentName>
+                <identifier>healthcloud_appointmentConsole2</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>Facet-f10d119a-ffcc-4b54-adba-a5707487167f</name>
         <type>Facet</type>
     </flexiPageRegions>
     <flexiPageRegions>
@@ -284,6 +369,16 @@
             </componentInstance>
         </itemInstances>
         <name>Facet-00zij2u94b59</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentName>healthcloud:benefitsVerificationContainer</componentName>
+                <identifier>healthcloud_benefitsVerificationContainer</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>Facet-6963dfe1-c746-4b31-9e46-72e859b6ff34</name>
         <type>Facet</type>
     </flexiPageRegions>
     <flexiPageRegions>
@@ -643,6 +738,24 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>body</name>
+                    <value>Facet-f10d119a-ffcc-4b54-adba-a5707487167f</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>title</name>
+                    <value>IAM</value>
+                </componentInstanceProperties>
+                <componentName>flexipage:tab</componentName>
+                <identifier>flexipage_tab4</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>active</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>body</name>
                     <value>Facet-56a08e4d-e39a-46c8-a9d4-135836bb6dd8</value>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
@@ -757,6 +870,16 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
+                <componentName>forceChatter:recordFeedContainer</componentName>
+                <identifier>forceChatter_recordFeedContainer</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>feedTabContent</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
                 <componentInstanceProperties>
                     <name>active</name>
                     <value>true</value>
@@ -853,36 +976,6 @@
         </itemInstances>
         <name>rightsidebar</name>
         <type>Region</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentName>force:detailPanel</componentName>
-                <identifier>force_detailPanel</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>detailTabContent</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentName>healthcloud:benefitsVerificationContainer</componentName>
-                <identifier>healthcloud_benefitsVerificationContainer</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>Facet-6963dfe1-c746-4b31-9e46-72e859b6ff34</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentName>forceChatter:recordFeedContainer</componentName>
-                <identifier>forceChatter_recordFeedContainer</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>feedTabContent</name>
-        <type>Facet</type>
     </flexiPageRegions>
     <masterLabel>Contact Center - Person Account Record Page</masterLabel>
     <sobjectType>Account</sobjectType>

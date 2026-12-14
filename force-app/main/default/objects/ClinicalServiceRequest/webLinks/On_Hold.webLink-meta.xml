@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>On_Hold</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Put On Hold</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>/flow/Update_Clinical_Service_Request_Enroll_Now?recordId={!ClinicalServiceRequest.Id}&amp;targetStatus=On_Hold&amp;retURL=/apex/RefreshRecordCSR%3Fid%3D{!ClinicalServiceRequest.Id}</url>
+</WebLink>

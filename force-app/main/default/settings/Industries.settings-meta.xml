@@ -2,7 +2,8 @@
 <IndustriesSettings xmlns="http://soap.sforce.com/2006/04/metadata">
     <allowBenefitAssignmentWithInactiveProgramEnrollment>false</allowBenefitAssignmentWithInactiveProgramEnrollment>
     <allowMultipleProducersToWorkOnSamePolicy>false</allowMultipleProducersToWorkOnSamePolicy>
-    <appointmentDistributionOrgPref>false</appointmentDistributionOrgPref>
+    <appointmentDistributionOrgPref>true</appointmentDistributionOrgPref>
+    <captureResourceUtilizationOrgPref>false</captureResourceUtilizationOrgPref>
     <collDialerCampaignPref>false</collDialerCampaignPref>
     <collectionAsaAgentPref>false</collectionAsaAgentPref>
     <enableAIAccelerator>false</enableAIAccelerator>
@@ -69,7 +70,9 @@
     <enableDisplaySummaryOnTimeline>false</enableDisplaySummaryOnTimeline>
     <enableDontSharePartyprofWPortalOrgPref>false</enableDontSharePartyprofWPortalOrgPref>
     <enableDpeProviderSearchSettingsOrgPref>true</enableDpeProviderSearchSettingsOrgPref>
-    <enableDropInAppointmentsOrgPref>false</enableDropInAppointmentsOrgPref>
+    <enableDropInAppointmentsOrgPref>true</enableDropInAppointmentsOrgPref>
+    <enableDropInFallbackMechOrgPref>false</enableDropInFallbackMechOrgPref>
+    <enableDropInSkillMatchingOrgPref>false</enableDropInSkillMatchingOrgPref>
     <enableDupePriorAuthDetectionSetting>false</enableDupePriorAuthDetectionSetting>
     <enableEGPTInsuranceCmpntPref>false</enableEGPTInsuranceCmpntPref>
     <enableEinsteinDocReader>false</enableEinsteinDocReader>
@@ -79,7 +82,7 @@
     <enableEpcDeleteAccess>false</enableEpcDeleteAccess>
     <enableEventManagementOrgPref>true</enableEventManagementOrgPref>
     <enableEventMgmtBudgetEvntTypeFilter>false</enableEventMgmtBudgetEvntTypeFilter>
-    <enableEventWriteOrgPref>false</enableEventWriteOrgPref>
+    <enableEventWriteOrgPref>true</enableEventWriteOrgPref>
     <enableExistingHealthCloudOrg>false</enableExistingHealthCloudOrg>
     <enableFSCInsuranceReport>false</enableFSCInsuranceReport>
     <enableFSCInsuranceServiceConsole>false</enableFSCInsuranceServiceConsole>
@@ -96,6 +99,7 @@
     <enableHlsFhirSubscriptionSetting>false</enableHlsFhirSubscriptionSetting>
     <enableHlsUmDtrSetting>true</enableHlsUmDtrSetting>
     <enableHomeHealth>true</enableHomeHealth>
+    <enableHomeHlthDurationBasedAuthorization>false</enableHomeHlthDurationBasedAuthorization>
     <enableHomeHlthOpenEndedRcrVisits>false</enableHomeHlthOpenEndedRcrVisits>
     <enableHomeHlthRschdFlowRcntVer>true</enableHomeHlthRschdFlowRcntVer>
     <enableIAMPatchModifyPref>false</enableIAMPatchModifyPref>
@@ -138,7 +142,7 @@
     <enablePrimaryProviderRestriction>false</enablePrimaryProviderRestriction>
     <enableProviderSearchForGuestUser>true</enableProviderSearchForGuestUser>
     <enableProviderSearchPreciseMatch>false</enableProviderSearchPreciseMatch>
-    <enableProviderSearchSyncOrgPref>true</enableProviderSearchSyncOrgPref>
+    <enableProviderSearchSyncOrgPref>false</enableProviderSearchSyncOrgPref>
     <enableRecordAlertCustomSharingPref>false</enableRecordAlertCustomSharingPref>
     <enableRecordAlertDCFAccess>false</enableRecordAlertDCFAccess>
     <enableReferralManagementApp>true</enableReferralManagementApp>

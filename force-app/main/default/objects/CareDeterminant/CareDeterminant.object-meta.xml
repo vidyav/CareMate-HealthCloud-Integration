@@ -134,18 +134,22 @@
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>
         <customTabListAdditionalFields>Patient</customTabListAdditionalFields>
         <customTabListAdditionalFields>CareDeterminantType</customTabListAdditionalFields>
+        <customTabListAdditionalFields>SurveyResponse</customTabListAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedDate</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedBy</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>Patient</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>CareDeterminantType</lookupDialogsAdditionalFields>
+        <lookupDialogsAdditionalFields>SurveyResponse</lookupDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedDate</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedBy</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>Patient</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>CareDeterminantType</lookupPhoneDialogsAdditionalFields>
+        <lookupPhoneDialogsAdditionalFields>SurveyResponse</lookupPhoneDialogsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedDate</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Patient</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>CareDeterminantType</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>SurveyResponse</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>Private</sharingModel>
 </CustomObject>

@@ -8,6 +8,31 @@
             <stringValue>{&quot;location&quot;:&quot;top&quot;,&quot;type&quot;:&quot;simple&quot;}</stringValue>
         </value>
     </customProperties>
+    <decisions>
+        <name>Is_Need_Staff</name>
+        <label>Is Need Staff</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Copy_1_of_Update_Clinical_Service_Request</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Yes</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>targetStatus</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Needs_staff</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Clinical_Service_Request</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
     <ends>
         <name>END_ELEMENT_1</name>
         <locationX>0</locationX>
@@ -36,8 +61,8 @@
     </processMetadataValues>
     <processType>Flow</processType>
     <recordUpdates>
-        <name>Update_Clinical_Service_Request</name>
-        <label>Update Clinical Service Request</label>
+        <name>Copy_1_of_Update_Clinical_Service_Request</name>
+        <label>Not Need staffUpdate Clinical Service Request</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <connector>
@@ -54,7 +79,37 @@
         <inputAssignments>
             <field>Scheduling_Status__c</field>
             <value>
-                <stringValue>NEEDS_STAFF</stringValue>
+                <elementReference>targetStatus</elementReference>
+            </value>
+        </inputAssignments>
+        <object>ClinicalServiceRequest</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Clinical_Service_Request</name>
+        <label>Update Clinical Service Request</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_1</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Appointment_Ref__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Appointment_Start__c</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Scheduling_Status__c</field>
+            <value>
+                <elementReference>targetStatus</elementReference>
             </value>
         </inputAssignments>
         <object>ClinicalServiceRequest</object>
@@ -63,7 +118,7 @@
         <locationX>0</locationX>
         <locationY>0</locationY>
         <connector>
-            <targetReference>Update_Clinical_Service_Request</targetReference>
+            <targetReference>Is_Need_Staff</targetReference>
         </connector>
     </start>
     <status>Active</status>
@@ -76,5 +131,12 @@
         <value>
             <stringValue>255</stringValue>
         </value>
+    </variables>
+    <variables>
+        <name>targetStatus</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
     </variables>
 </Flow>

@@ -93,4 +93,12 @@
         </columns>
         <masterLabel>Referrals</masterLabel>
     </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>CSR_LINK__c</field>
+            <table>ClinicalServiceRequest</table>
+        </columns>
+        <masterLabel>Clinical Service Requests</masterLabel>
+    </sections>
 </ReportType>

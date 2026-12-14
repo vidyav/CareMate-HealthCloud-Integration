@@ -34,6 +34,10 @@
                 <behavior>Edit</behavior>
                 <field>Referral_Follow_up__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Clinical_Service_Request__c</field>
+            </layoutItems>
         </layoutColumns>
         <style>OneColumn</style>
     </layoutSections>
