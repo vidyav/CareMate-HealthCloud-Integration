@@ -147,6 +147,22 @@
         <object>CareMate_Referral_Event__e</object>
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordCreates>
+    <recordUpdates>
+        <name>Update_CSR</name>
+        <label>Update CSR</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Publish_Caremate_Event</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Scheduling_Status__c</field>
+            <value>
+                <stringValue>AWAITING_SCHEDULING</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
     <start>
         <locationX>0</locationX>
         <locationY>0</locationY>
@@ -167,7 +183,7 @@
         <scheduledPaths>
             <name>Snoozed_Until</name>
             <connector>
-                <targetReference>Publish_Caremate_Event</targetReference>
+                <targetReference>Update_CSR</targetReference>
             </connector>
             <label>Snoozed Until</label>
             <offsetNumber>0</offsetNumber>

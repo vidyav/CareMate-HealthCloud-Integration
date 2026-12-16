@@ -614,7 +614,7 @@ private static void handleReferralIngestion(
     // Create/update ServiceAppointment and CareServiceVisit
     // ================================================================
 
-    private static void handleBooking(
+    /*private static void handleBooking(
         RestRequest req,
         RestResponse res
     ) {
@@ -755,6 +755,193 @@ private static void handleReferralIngestion(
                 )
             ));
 
+        } catch (DmlException ex) {
+            Database.rollback(sp);
+            sendError(res, 400, 'VALIDATION_ERROR',
+                ex.getDmlMessage(0));
+        } catch (Exception ex) {
+            Database.rollback(sp);
+            sendError(res, 500, 'INTERNAL_ERROR', ex.getMessage());
+        }
+    }*/
+
+    private static void handleBooking(
+        RestRequest req,
+        RestResponse res
+    ) {
+        String referralRef = getRouteId(req.requestURI);
+    
+        BookingRequest payload;
+    
+        try {
+            // Replace reserved Apex keyword "end" before deserializing
+            String sanitizedJson = req.requestBody.toString()
+                .replaceAll('"end"\\s*:', '"end_x":');
+    
+            payload = (BookingRequest) JSON.deserialize(
+                sanitizedJson,
+                BookingRequest.class
+            );
+        } catch (Exception ex) {
+            sendError(res, 400, 'VALIDATION_ERROR',
+                'Invalid booking payload: ' + ex.getMessage());
+            return;
+        }
+    
+        String rawStart = String.isNotBlank(payload?.start)
+            ? payload.start
+            : payload?.appointment_start;
+    
+        String rawEnd = String.isNotBlank(payload?.end_x)
+            ? payload.end_x
+            : payload?.appointment_end;
+    
+        if (payload == null ||
+            String.isBlank(payload.appointment_ref) ||
+            String.isBlank(rawStart) ||
+            String.isBlank(rawEnd)) {
+            sendError(res, 400, 'VALIDATION_ERROR',
+                'appointment_ref, start (or appointment_start) and end (or appointment_end) are required.');
+            return;
+        }
+    
+        Datetime startTime;
+        Datetime endTime;
+    
+        try {
+            startTime = parseIsoDatetime(rawStart);
+            endTime = parseIsoDatetime(rawEnd);
+        } catch (Exception ex) {
+            sendError(res, 400, 'VALIDATION_ERROR', ex.getMessage());
+            return;
+        }
+    
+        if (endTime <= startTime) {
+            sendError(res, 400, 'VALIDATION_ERROR',
+                'end must be after start.');
+            return;
+        }
+    
+        Savepoint sp = Database.setSavepoint();
+    
+        try {
+            List<ClinicalServiceRequest> referrals = [
+                SELECT Id, FHIR_ServiceRequest_Id__c,
+                       PatientId, Patient.PersonContactId,
+                       Scheduling_Status__c
+                FROM ClinicalServiceRequest
+                WHERE FHIR_ServiceRequest_Id__c = :referralRef
+                LIMIT 1
+                FOR UPDATE
+            ];
+    
+            if (referrals.isEmpty()) {
+                sendError(res, 404, 'REFERRAL_NOT_FOUND',
+                    'Referral not found: ' + referralRef);
+                return;
+            }
+    
+            ClinicalServiceRequest csr = referrals[0];
+    
+            List<ServiceAppointment> appointments = [
+                SELECT Id, FHIR_Appointment_Id__c,
+                       Referral__c, FHIR_Status__c,
+                       FHIR_Version__c, Practitioner_Display__c,
+                       Location_Display__c, SchedStartTime,
+                       SchedEndTime, Status, ParentRecordId, ContactId
+                FROM ServiceAppointment
+                WHERE FHIR_Appointment_Id__c = :payload.appointment_ref
+                LIMIT 1
+                FOR UPDATE
+            ];
+    
+            ServiceAppointment appointment;
+    
+            if (appointments.isEmpty()) {
+                appointment = new ServiceAppointment();
+                appointment.FHIR_Appointment_Id__c = payload.appointment_ref;
+                appointment.ParentRecordId = csr.PatientId;
+                appointment.Status = 'None';
+            } else {
+                appointment = appointments[0];
+            }
+    
+            if (csr.Patient != null && csr.Patient.PersonContactId != null) {
+                appointment.ContactId = csr.Patient.PersonContactId;
+            }
+    
+            appointment.Referral__c = csr.Id;
+            appointment.FHIR_Status__c = 'BOOKED';
+            appointment.EarliestStartTime = startTime;
+            appointment.DueDate = endTime;
+            appointment.SchedStartTime = startTime;
+            appointment.SchedEndTime = endTime;
+            appointment.ArrivalWindowStartTime = startTime;
+            appointment.ArrivalWindowEndTime = endTime;
+    
+            String practitionerName = String.isNotBlank(payload.practitioner_display)
+                ? payload.practitioner_display
+                : payload.practitioner_ref;
+            appointment.Practitioner_Display__c = practitionerName;
+            appointment.Subject = practitionerName;
+    
+            String locationValue = String.isNotBlank(payload.location_display)
+                ? payload.location_display
+                : (String.isNotBlank(payload.location) ? payload.location : payload.location_ref);
+            appointment.Location_Display__c = locationValue;
+    
+            if (String.isNotBlank(payload.fhir_version)) {
+                validateNumericVersion(payload.fhir_version);
+                appointment.FHIR_Version__c = payload.fhir_version;
+            }
+    
+            if (appointment.Id == null) {
+                insert appointment;
+            } else {
+                update appointment;
+            }
+    
+            upsertCareServiceVisit(
+                csr,
+                appointment.Id,
+                payload.visit_type
+            );
+    
+            csr.Service_Appointment__c = appointment.Id;
+            csr.Appointment_Ref__c = payload.appointment_ref;
+            csr.Appointment_Start__c = startTime;
+            csr.Scheduling_Status__c = 'BOOKED';
+            update csr;
+    
+            // Close any open coordinator Case linked to this referral
+            List<Case> openCases = [
+                SELECT Id, Status, Service_Appointment__c
+                FROM Case
+                WHERE IsClosed = false
+                  AND (Clinical_Service_Request__c = :csr.Id
+                       OR Referral_Follow_up__c = :csr.Id
+                       OR Referral__c = :csr.Id)
+            ];
+            for (Case c : openCases) {
+                c.Service_Appointment__c = appointment.Id;
+                c.Status = 'Closed';
+            }
+            if (!openCases.isEmpty()) {
+                update openCases;
+            }
+    
+            res.statusCode = 200;
+            res.responseBody = Blob.valueOf(JSON.serialize(
+                new BookingResponse(
+                    csr.FHIR_ServiceRequest_Id__c,
+                    appointment.FHIR_Appointment_Id__c,
+                    appointment.Id,
+                    'BOOKED',
+                    startTime,
+                    endTime
+                )
+            ));
+    
         } catch (DmlException ex) {
             Database.rollback(sp);
             sendError(res, 400, 'VALIDATION_ERROR',
@@ -1497,12 +1684,27 @@ private static void upsertCareServiceVisit(
         public String occurred_at;
     }
 
-    global class BookingRequest {
+    /*global class BookingRequest {
         public String appointment_ref;
         public String appointment_start;
         public String appointment_end;
         public String practitioner_ref;
         public String location;
+        public String fhir_version;
+        public String visit_type;
+    }*/
+    global class BookingRequest {
+        public String appointment_ref;
+        public String start;
+        public String end_x; // Populated by replacing "end" before JSON.deserialize
+        public String appointment_start;
+        public String appointment_end;
+        public String practitioner_ref;
+        public String practitioner_display;
+        public String location_ref;
+        public String location_display;
+        public String location;
+        public String booked_via;
         public String fhir_version;
         public String visit_type;
     }

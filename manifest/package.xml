@@ -1889,6 +1889,7 @@
         <members>Case.Reason_Code__c</members>
         <members>Case.Referral_Follow_up__c</members>
         <members>Case.Referral__c</members>
+        <members>Case.Service_Appointment__c</members>
         <members>ClinicalEncounter.External_ID__c</members>
         <members>ClinicalMeasure.External_Id__c</members>
         <members>ClinicalMeasureCriteria.External_Id__c</members>
@@ -1908,6 +1909,7 @@
         <members>ClinicalServiceRequest.Reopen_Reason__c</members>
         <members>ClinicalServiceRequest.Routine_Escalation_Hours__c</members>
         <members>ClinicalServiceRequest.Scheduling_Status__c</members>
+        <members>ClinicalServiceRequest.Service_Appointment__c</members>
         <members>ClinicalServiceRequest.Snooze_Until__c</members>
         <members>ClinicalServiceRequest.Specialty_Code__c</members>
         <members>ClinicalServiceRequest.Specialty_Display__c</members>
@@ -1974,6 +1976,7 @@
         <members>HealthcareFacility.External_ID__c</members>
         <members>HealthcareFacilityNetwork.External_ID__c</members>
         <members>HealthcarePayerNetwork.External_ID__c</members>
+        <members>HealthcarePractitionerFacility.Accepting_New_Patients__c</members>
         <members>HealthcarePractitionerFacility.External_ID__c</members>
         <members>HealthcareProvider.External_ID__c</members>
         <members>HealthcareProviderNpi.External_ID__c</members>
@@ -4099,7 +4102,7 @@
     </types>
     <types>
         <members>CareProviderSearchableField.AggregCriteriaProvider_Search</members>
-        <members>CareProviderSearchableField.ParsingCare_Provider_Searchable_F</members>
+        <members>CareProviderSearchableField.Parsing11skO000000CCJx</members>
         <members>CareProviderSearchableField.SearchCriteriaProvider_Search</members>
         <members>CareProviderSearchableField.SortinCriteriaProvider_Search</members>
         <members>User.PersonalInfo_EPIM</members>
@@ -4277,15 +4280,20 @@
     </types>
     <types>
         <members>Apollo_Heart_Institute_Kochi_Territory</members>
+        <members>Aster_Medcity_Clinic</members>
         <members>Aster_Neuro_Care_IAM_Demo3</members>
         <members>Calicut</members>
+        <members>CareMate_EHR_Clinic</members>
         <members>FIELD_SERVICE_Default</members>
         <members>Home_Health_San_Francisco_Territory</members>
         <members>IAB_Test_Clinic</members>
         <members>Kochi_Care_Hospital_IAM_Test</members>
         <members>Kochin</members>
+        <members>Lotus_Kids_Clinic_IAM_Demo5</members>
         <members>Referral_Scheduling_Team</members>
         <members>San_Francisco_Training_Center</members>
+        <members>Sunrise_Neuro_Care_Center</members>
+        <members>Sunrise_Ortho_Care_IAM_Demo4</members>
         <name>Group</name>
     </types>
     <types>

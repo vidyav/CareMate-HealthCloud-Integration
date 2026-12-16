@@ -99,6 +99,11 @@
             <field>CSR_LINK__c</field>
             <table>ClinicalServiceRequest</table>
         </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Service_Appointment__c</field>
+            <table>ClinicalServiceRequest</table>
+        </columns>
         <masterLabel>Clinical Service Requests</masterLabel>
     </sections>
 </ReportType>

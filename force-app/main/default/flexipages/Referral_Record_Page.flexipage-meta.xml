@@ -131,6 +131,16 @@
                 <identifier>RecordSpecialty_Display_cField</identifier>
             </fieldInstance>
         </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Service_Appointment__c</fieldItem>
+                <identifier>RecordService_Appointment__cField</identifier>
+            </fieldInstance>
+        </itemInstances>
         <name>Facet-6ce2e04c-842a-4a64-abab-104449f956fa</name>
         <type>Facet</type>
     </flexiPageRegions>
@@ -307,6 +317,16 @@
         <type>Facet</type>
     </flexiPageRegions>
     <flexiPageRegions>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Preferred_Practitioner_Ref__c</fieldItem>
+                <identifier>RecordPreferred_Practitioner_Ref_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
         <itemInstances>
             <fieldInstance>
                 <fieldInstanceProperties>

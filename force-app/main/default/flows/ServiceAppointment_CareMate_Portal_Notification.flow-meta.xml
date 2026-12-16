@@ -190,12 +190,69 @@
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordLookups>
     <recordUpdates>
+        <name>Update_and_Close_Related_Referral_Case</name>
+        <label>Update and Close Related Referral Case</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_5</targetReference>
+        </connector>
+        <filterLogic>(1 OR 2 OR 3) AND 4</filterLogic>
+        <filters>
+            <field>Referral__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Open_Clinical_Service_Request.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Referral_Follow_up__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Open_Clinical_Service_Request.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Clinical_Service_Request__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Open_Clinical_Service_Request.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <stringValue>Appointment booked ({!$Record.AppointmentNumber}); referral case closed automatically.</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Service_Appointment__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Closed</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+    </recordUpdates>
+    <recordUpdates>
         <name>Update_Clinical_Service_Request</name>
         <label>Update Clinical Service Request</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <connector>
-            <targetReference>END_ELEMENT_5</targetReference>
+            <targetReference>Update_and_Close_Related_Referral_Case</targetReference>
         </connector>
         <filterLogic>and</filterLogic>
         <filters>
@@ -227,6 +284,12 @@
             <field>Scheduling_Status__c</field>
             <value>
                 <stringValue>BOOKED</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Service_Appointment__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
             </value>
         </inputAssignments>
         <object>ClinicalServiceRequest</object>

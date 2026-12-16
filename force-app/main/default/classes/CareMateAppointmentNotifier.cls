@@ -25,7 +25,7 @@ public with sharing class CareMateAppointmentNotifier {
 
     @InvocableMethod(
         label='Notify CareMate Portal of Appointment'
-        description='Sends full IAM appointment, doctor, facility, and patient details to CareMate_Webhook.'
+        description='Sends full IAM appointment, doctor name, HAPI EHR references, facility, and patient details to CareMate_Webhook.'
         callout=true
     )
     public static List<NotificationResponse> sendAppointmentNotification(List<NotificationRequest> requests) {
@@ -44,21 +44,24 @@ public with sharing class CareMateAppointmentNotifier {
         String secret = getSecret();
 
         Map<Id, ServiceAppointment> apptMap = new Map<Id, ServiceAppointment>([
-            SELECT Id, AppointmentNumber, Status,
+            SELECT Id, AppointmentNumber, Status, Subject,
                    SchedStartTime, SchedEndTime,
                    EarliestStartTime, DueDate,
                    ParentRecordId,
+                   FHIR_Appointment_Id__c, SourceSystemIdentifier,
+                   Practitioner_Display__c, Location_Display__c,
                    AccountId, Account.Name, Account.PersonEmail,
                    Account.FHIR_Patient_ID__c,
                    WorkTypeId, WorkType.Name,
                    EngagementChannelType.Name,
-                   ServiceTerritory.Name
+                   ServiceTerritoryId, ServiceTerritory.Name
             FROM ServiceAppointment
             WHERE Id IN :saIds
         ]);
 
         Set<Id> parentCaseIds = new Set<Id>();
         Set<Id> accountIds = new Set<Id>();
+        Set<Id> territoryIds = new Set<Id>();
         for (ServiceAppointment sa : apptMap.values()) {
             if (sa.ParentRecordId != null && sa.ParentRecordId.getSObjectType() == Case.SObjectType) {
                 parentCaseIds.add(sa.ParentRecordId);
@@ -66,9 +69,12 @@ public with sharing class CareMateAppointmentNotifier {
             if (sa.AccountId != null) {
                 accountIds.add(sa.AccountId);
             }
+            if (sa.ServiceTerritoryId != null) {
+                territoryIds.add(sa.ServiceTerritoryId);
+            }
         }
 
-        // 1. Query ClinicalServiceRequest linked to Patient Account for FHIR_ServiceRequest_Id__c & Scheduling_Status__c
+        // 1. Query ClinicalServiceRequest linked to Patient Account
         Map<Id, ClinicalServiceRequest> csrByPatient = new Map<Id, ClinicalServiceRequest>();
         if (!accountIds.isEmpty()) {
             for (ClinicalServiceRequest csr : [
@@ -109,27 +115,54 @@ public with sharing class CareMateAppointmentNotifier {
             }
         }
 
-        // 3. Primary clinical lookup: CarePractnFacilityAppt (Doctor & Facility)
+        // 3. Primary clinical lookup: CarePractnFacilityAppt (HAPI Practitioner & Location IDs + Names)
         Map<Id, CarePractnFacilityAppt> clinicalMap = new Map<Id, CarePractnFacilityAppt>();
         for (CarePractnFacilityAppt cpfa : [
             SELECT Id, ServiceAppointmentId,
+                   HealthcarePractitionerFacility.External_ID__c,
+                   HealthcarePractitionerFacility.SourceSystemIdentifier,
+                   HealthcarePractitionerFacility.PractitionerId,
                    HealthcarePractitionerFacility.Practitioner.Name,
-                   HealthcarePractitionerFacility.HealthcareFacility.Name
+                   HealthcarePractitionerFacility.HealthcareFacilityId,
+                   HealthcarePractitionerFacility.HealthcareFacility.Name,
+                   HealthcarePractitionerFacility.HealthcareFacility.SourceSystemIdentifier
             FROM CarePractnFacilityAppt
             WHERE ServiceAppointmentId IN :saIds
         ]) {
             clinicalMap.put(cpfa.ServiceAppointmentId, cpfa);
         }
 
-        // 4. Fallback clinical lookup: AssignedResource (IAM ServiceResource)
-        Map<Id, String> assignedDoctorMap = new Map<Id, String>();
+        // 4. Fallback clinical lookup: AssignedResource (IAM ServiceResource.External_ID__c & Name)
+        Map<Id, AssignedResource> assignedResourceMap = new Map<Id, AssignedResource>();
         for (AssignedResource ar : [
-            SELECT ServiceAppointmentId, ServiceResource.Name
+            SELECT ServiceAppointmentId, ServiceResourceId,
+                   ServiceResource.Name, ServiceResource.External_ID__c
             FROM AssignedResource
             WHERE ServiceAppointmentId IN :saIds
         ]) {
-            if (ar.ServiceResource != null && String.isNotBlank(ar.ServiceResource.Name)) {
-                assignedDoctorMap.put(ar.ServiceAppointmentId, ar.ServiceResource.Name);
+            if (!assignedResourceMap.containsKey(ar.ServiceAppointmentId)) {
+                assignedResourceMap.put(ar.ServiceAppointmentId, ar);
+            }
+        }
+
+        // 5. Fallback lookup by ServiceTerritoryId (for real-time UI bookings before CPFA/AR commit)
+        Map<Id, HealthcarePractitionerFacility> hpfByTerritory = new Map<Id, HealthcarePractitionerFacility>();
+        if (!territoryIds.isEmpty()) {
+            for (HealthcarePractitionerFacility hpf : [
+                SELECT Id, External_ID__c, SourceSystemIdentifier,
+                       PractitionerId, Practitioner.Name,
+                       HealthcareFacilityId, HealthcareFacility.Name,
+                       HealthcareFacility.SourceSystemIdentifier,
+                       ServiceTerritoryMember.ServiceTerritoryId
+                FROM HealthcarePractitionerFacility
+                WHERE ServiceTerritoryMember.ServiceTerritoryId IN :territoryIds
+                  AND IsActive = true
+                ORDER BY External_ID__c DESC NULLS LAST, LastModifiedDate DESC
+            ]) {
+                Id tId = hpf.ServiceTerritoryMember.ServiceTerritoryId;
+                if (tId != null && !hpfByTerritory.containsKey(tId)) {
+                    hpfByTerritory.put(tId, hpf);
+                }
             }
         }
 
@@ -147,33 +180,105 @@ public with sharing class CareMateAppointmentNotifier {
                 ? caseById.get(sa.ParentRecordId)
                 : latestCaseByAccount.get(sa.AccountId);
 
-            // Resolve Doctor Name & Facility Name from CarePractnFacilityAppt, with IAM & CSR fallbacks
             CarePractnFacilityAppt cpfa = clinicalMap.get(sa.Id);
+            AssignedResource ar = assignedResourceMap.get(sa.Id);
+
             String practitionerName = null;
             String facilityName = null;
+            String practitionerRef = null;
+            String locationRef = null;
+
+            // Resolve HAPI Practitioner ID, HAPI Location ID, and Display Names from HealthcarePractitionerFacility
             if (cpfa != null && cpfa.HealthcarePractitionerFacility != null) {
-                if (cpfa.HealthcarePractitionerFacility.Practitioner != null) {
-                    practitionerName = cpfa.HealthcarePractitionerFacility.Practitioner.Name;
+                HealthcarePractitionerFacility hpf = cpfa.HealthcarePractitionerFacility;
+                if (hpf.Practitioner != null) {
+                    practitionerName = hpf.Practitioner.Name;
                 }
-                if (cpfa.HealthcarePractitionerFacility.HealthcareFacility != null) {
-                    facilityName = cpfa.HealthcarePractitionerFacility.HealthcareFacility.Name;
+                if (String.isNotBlank(hpf.External_ID__c)) {
+                    practitionerRef = hpf.External_ID__c;
+                } else if (String.isNotBlank(hpf.SourceSystemIdentifier)) {
+                    practitionerRef = hpf.SourceSystemIdentifier;
+                } else if (hpf.PractitionerId != null) {
+                    practitionerRef = String.valueOf(hpf.PractitionerId);
+                }
+
+                if (hpf.HealthcareFacility != null) {
+                    facilityName = hpf.HealthcareFacility.Name;
+                    if (String.isNotBlank(hpf.HealthcareFacility.SourceSystemIdentifier)) {
+                        locationRef = hpf.HealthcareFacility.SourceSystemIdentifier;
+                    }
+                }
+                if (String.isBlank(locationRef) && hpf.HealthcareFacilityId != null) {
+                    locationRef = String.valueOf(hpf.HealthcareFacilityId);
                 }
             }
-            if (String.isBlank(practitionerName)) {
-                practitionerName = assignedDoctorMap.get(sa.Id);
+
+            // Fallback to AssignedResource (ServiceResource.External_ID__c & Name)
+            if (ar != null && ar.ServiceResource != null) {
+                if (String.isBlank(practitionerName)) {
+                    practitionerName = ar.ServiceResource.Name;
+                }
+                if (String.isBlank(practitionerRef)) {
+                    practitionerRef = String.isNotBlank(ar.ServiceResource.External_ID__c)
+                        ? ar.ServiceResource.External_ID__c
+                        : String.valueOf(ar.ServiceResourceId);
+                }
+            }
+
+            // Fallback to HealthcarePractitionerFacility via ServiceTerritoryId (handles async CPFA/AR commit timing)
+            if ((String.isBlank(practitionerRef) || String.isBlank(locationRef)) && sa.ServiceTerritoryId != null) {
+                HealthcarePractitionerFacility fallbackHpf = hpfByTerritory.get(sa.ServiceTerritoryId);
+                if (fallbackHpf != null) {
+                    if (String.isBlank(practitionerRef)) {
+                        practitionerRef = String.isNotBlank(fallbackHpf.External_ID__c)
+                            ? fallbackHpf.External_ID__c
+                            : fallbackHpf.SourceSystemIdentifier;
+                    }
+                    if (String.isBlank(practitionerName) && fallbackHpf.Practitioner != null) {
+                        practitionerName = fallbackHpf.Practitioner.Name;
+                    }
+                    if (String.isBlank(locationRef) && fallbackHpf.HealthcareFacility != null) {
+                        locationRef = fallbackHpf.HealthcareFacility.SourceSystemIdentifier;
+                    }
+                    if (String.isBlank(facilityName) && fallbackHpf.HealthcareFacility != null) {
+                        facilityName = fallbackHpf.HealthcareFacility.Name;
+                    }
+                }
+            }
+
+            if (String.isBlank(practitionerRef) && csr != null && String.isNotBlank(csr.Preferred_Practitioner_Ref__c)) {
+                practitionerRef = csr.Preferred_Practitioner_Ref__c;
+            }
+
+            // Display & Territory fallbacks from ServiceAppointment
+            if (String.isBlank(practitionerName) && String.isNotBlank(sa.Practitioner_Display__c)) {
+                practitionerName = sa.Practitioner_Display__c;
+            }
+            if (String.isBlank(practitionerName) && String.isNotBlank(sa.Subject)) {
+                practitionerName = sa.Subject;
             }
             if (String.isBlank(practitionerName) && csr != null && String.isNotBlank(csr.Preferred_Practitioner_Ref__c)) {
                 practitionerName = csr.Preferred_Practitioner_Ref__c;
             }
+            if (String.isBlank(facilityName) && String.isNotBlank(sa.Location_Display__c)) {
+                facilityName = sa.Location_Display__c;
+            }
             if (String.isBlank(facilityName) && sa.ServiceTerritory != null) {
                 facilityName = sa.ServiceTerritory.Name;
             }
+            if (String.isBlank(locationRef) && sa.ServiceTerritoryId != null) {
+                locationRef = String.valueOf(sa.ServiceTerritoryId);
+            }
+
+            // Resolve HAPI Slot ID from ServiceAppointment
+            String slotRef = String.isNotBlank(sa.SourceSystemIdentifier)
+                ? sa.SourceSystemIdentifier
+                : sa.FHIR_Appointment_Id__c;
 
             Long epochSeconds = Datetime.now().getTime() / 1000L;
             String ts = String.valueOf(epochSeconds);
             String evtType = eventTypeMap.get(sa.Id);
 
-            // Map scheduling_status to CareMate's expected ClinicalServiceRequest picklist values
             String schedulingStatus;
             if (evtType == 'CANCELLED' || sa.Status == 'Canceled') {
                 schedulingStatus = 'Canceled';
@@ -183,7 +288,6 @@ public with sharing class CareMateAppointmentNotifier {
                 schedulingStatus = 'Booked';
             }
 
-            // Prioritize FHIR_ServiceRequest_Id__c from ClinicalServiceRequest, fallback to CaseNumber or AppointmentNumber
             String referralRef;
             if (csr != null && String.isNotBlank(csr.FHIR_ServiceRequest_Id__c)) {
                 referralRef = csr.FHIR_ServiceRequest_Id__c;
@@ -243,7 +347,7 @@ public with sharing class CareMateAppointmentNotifier {
                 'window_end'                 => windowEnd,
                 'appointment_ref'            => sa.AppointmentNumber,
                 'appointment_start'          => apptStart,
-                'preferred_practitioner_ref' => practitionerName,
+                'preferred_practitioner_ref' => String.isNotBlank(practitionerRef) ? practitionerRef : practitionerName,
                 'escalation_reason'          => null,
                 'banner_seen_at'             => null,
                 'escalated_at'               => null,
@@ -251,8 +355,12 @@ public with sharing class CareMateAppointmentNotifier {
                 'reopen_reason'              => null,
 
                 // ------------------------------------------------------------------
-                // 2. Additional Appointment, Patient & Facility Details (Non-Duplicate)
+                // 2. Doctor Name, HAPI EHR References & Additional Appointment Details
                 // ------------------------------------------------------------------
+                'practitioner_name'          => practitionerName,
+                'practitioner_ref'           => practitionerRef,
+                'location_ref'               => locationRef,
+                'slot_ref'                   => slotRef,
                 'event_type'                 => evtType,
                 'appointment_id'             => sa.Id,
                 'appointment_status'         => sa.Status,

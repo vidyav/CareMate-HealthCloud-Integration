@@ -333,6 +333,32 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>providerSearchFields</name>
+                    <valueList>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;ProviderName&quot;,&quot;label&quot;:&quot;Provider Name&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;true&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;Specialty&quot;,&quot;label&quot;:&quot;Specialty&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;always&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;SubSpecialty&quot;,&quot;label&quot;:&quot;Subspecialty&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;false&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;PlanType&quot;,&quot;label&quot;:&quot;Plan Type&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;false&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;FacilityName&quot;,&quot;label&quot;:&quot;Facility Name&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;true&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;FacilityAddress&quot;,&quot;label&quot;:&quot;Facility Address&quot;,&quot;section&quot;:&quot;BASIC&quot;,&quot;isRequired&quot;:&quot;never&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;NationalProviderIdentifier&quot;,&quot;label&quot;:&quot;National Provider Identifier&quot;,&quot;section&quot;:&quot;ADV&quot;,&quot;isRequired&quot;:&quot;false&quot;}</value>
+                        </valueListItems>
+                        <valueListItems>
+                            <value>{&quot;name&quot;:&quot;ProviderType&quot;,&quot;label&quot;:&quot;Provider Type&quot;,&quot;section&quot;:&quot;ADV&quot;,&quot;isRequired&quot;:&quot;false&quot;}</value>
+                        </valueListItems>
+                    </valueList>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>schedulingOptions</name>

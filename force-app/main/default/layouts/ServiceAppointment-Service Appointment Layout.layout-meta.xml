@@ -283,6 +283,23 @@
         <fields>Status</fields>
         <relatedList>ClinicalEncounters</relatedList>
     </relatedLists>
+    <relatedLists>
+        <fields>Name</fields>
+        <fields>Patient</fields>
+        <fields>RequestCode</fields>
+        <fields>Encounter</fields>
+        <fields>Status</fields>
+        <fields>Type</fields>
+        <fields>Priority</fields>
+        <relatedList>ClinicalServiceRequest.Service_Appointment__c</relatedList>
+    </relatedLists>
+    <relatedLists>
+        <fields>CASES.CASE_NUMBER</fields>
+        <fields>CASES.SUBJECT</fields>
+        <fields>CASES.CREATED_DATE</fields>
+        <fields>CASES.PRIORITY</fields>
+        <relatedList>Case.Service_Appointment__c</relatedList>
+    </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
     <showSubmitAndAttachButton>false</showSubmitAndAttachButton>

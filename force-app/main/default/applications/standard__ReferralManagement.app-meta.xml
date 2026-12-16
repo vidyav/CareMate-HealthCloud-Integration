@@ -18,7 +18,7 @@
     <navType>Console</navType>
     <profileActionOverrides>
         <actionName>View</actionName>
-        <content>Contact_Center_Person_Account_Record_Page</content>
+        <content>Person_Account_Record_Page_IAM</content>
         <formFactor>Large</formFactor>
         <pageOrSobjectType>Account</pageOrSobjectType>
         <recordType>PersonAccount.PersonAccount</recordType>

@@ -2,7 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Case_Link__c</fullName>
     <externalId>false</externalId>
-    <formula>HYPERLINK(&quot;/&quot; &amp; Id, &quot;Edit&quot;, &quot;_blank&quot;)</formula>
+    <formula>HYPERLINK(&quot;/&quot; &amp; Id, &quot;View&quot;, &quot;_blank&quot;)</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
     <label>Case Link</label>
     <required>false</required>

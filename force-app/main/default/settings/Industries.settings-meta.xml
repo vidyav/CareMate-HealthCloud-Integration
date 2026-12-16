@@ -152,7 +152,7 @@
     <enableSchedulerPaymentsPref>false</enableSchedulerPaymentsPref>
     <enableScoringFrameworkCRMAPref>false</enableScoringFrameworkCRMAPref>
     <enableScoringFrameworkOrgPref>false</enableScoringFrameworkOrgPref>
-    <enableShareSaWithArOrgPref>false</enableShareSaWithArOrgPref>
+    <enableShareSaWithArOrgPref>true</enableShareSaWithArOrgPref>
     <enableStageAssignmentRulesReEvaluation>false</enableStageAssignmentRulesReEvaluation>
     <enableSuggRespForInternalAssmt>true</enableSuggRespForInternalAssmt>
     <enableSuggestedAssessmentSetting>true</enableSuggestedAssessmentSetting>

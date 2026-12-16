@@ -59,6 +59,10 @@
                 <behavior>Edit</behavior>
                 <field>HealthcareProviderId</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Accepting_New_Patients__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
